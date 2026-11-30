@@ -1,8 +1,8 @@
 # 求人データの定期更新ルール
 
 ## 更新対象
-- main の jobs.json のみ書き換える。index.html、app.js、style.css、user_data.json は変更しない。
-- 実行開始時に最新の jobs.json と user_data.json を両方取得する。user_data.json の取得・検証に失敗したら更新を中止する。
+- main の jobs.json（福岡・通勤圏）と remote_jobs.json（全国フルリモート）のみ書き換える。index.html、remote.html、app.js、style.css、user_data.json、UPDATE_RULES.md は変更しない。
+- 実行開始時に最新の jobs.json、remote_jobs.json、user_data.json を取得する。user_data.json の取得・検証に失敗したら更新を中止する。
 - user_data.json は version 1 または 2、jobs は求人IDをキーとするオブジェクト。既存の求人IDは順位・URLの変更でも維持する。
 
 ## 削除済み求人
@@ -14,3 +14,9 @@
 - excluded が false に戻った求人は再び調査対象にできる。
 - 掲載終了は closed フラグで管理し、除外とは区別する。
 - 既存求人のID、その他のデータ、個人情報を保護し、変更後のJSONとIDの一意性を検証する。公開データに個人を特定できる情報や認証情報を含めない。
+
+## 全国フルリモート求人
+- remote_jobs.json は {updatedAt: YYYY-MM-DD（未調査時は null）, jobs: []}。基本項目は jobs.json と同じ。新規には fullRemote: true, remote: true, remotePolicy（出社・研修・居住地等の条件の要約）, remoteEvidence（求人票で確認した根拠・確認日）を追加。area は「全国」、location は「全国・完全在宅」等の公開勤務地。推測で数値を設定しない。不明の時間・残業・休日は null とし表示用ラベルに要確認と書く。
+- 福岡在住で就業でき、入社時を含め必須の出社・現地研修・定例出張を必要としないことを個別の求人票で確認する。ハイブリッド、単なる在宅勤務可、将来的にリモート可、特定地域への居住必須、条件不明は新規掲載しない。任意出社は可。条件変更で完全在宅でなくなった既存求人は削除せず closed にして理由を明示。
+- 両ファイルと user_data.json の全ID・除外記録・求人URL・企業/職種/勤務地を横断照合。新しいリモート専用IDは job-remote-0001 形式で未使用の番号を採番。福岡側に既に同じ求人がある場合は同一性を確認し同じ既存IDを使用する（同一求人のユーザー状態を共有）。別求人に同じIDを使わない。各ファイル内のIDは一意。削除済みは新規追加・新着通知せず、既存レコードを復元用に残す。
+- 各ページの順位・適合度・NEW・調査日を独立管理。両ファイルの新規を通知する場合はページを明記し、同一求人を重複通知しない。更新はそれぞれ最新blob SHAを使い、競合を上書きしない。個別コミット後に再取得し、各ページの公開JSONへの反映を検証する。
