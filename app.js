@@ -205,7 +205,7 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
         if(f==="favorite"&&!u.favorite || f==="unread"&&u.viewed || f==="closed"&&!job.closed)return false;
         if (query && !searchable(job).includes(query)) return false;
         if (state.newOnly && !job.isNew) return false;
-        if (state.area !== "all" && job.area !== state.area && job.additionalArea !== state.area) return false;
+        if (state.area !== "all" && (remotePage ? (state.area==="zero" ? job.fullRemote!==true : job.officeDaysPerMonth!==1) : (job.area !== state.area && job.additionalArea !== state.area))) return false;
         if (state.employment !== "all" && job.employment !== state.employment) return false;
         if (Number.isFinite(state.maxHours) && (job.weeklyHours === null || job.weeklyHours > state.maxHours)) return false;
         if (job.holidays < state.minHolidays) return false;
@@ -251,7 +251,7 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
               <span class="tag">${escapeHTML(job.employment)}</span>
               <span class="tag">${escapeHTML(job.area)}</span>
               ${statusTag(job)}
-              ${job.fullRemote===true?'<span class="tag remote-tag">完全在宅</span>':""}
+              ${job.fullRemote===true?'<span class="tag remote-tag">完全在宅</span>':job.officeDaysPerMonth===1?'<span class="tag remote-tag">月1回以下出社</span>':""}
               ${job.commute?.includes("要確認") ? '<span class="tag warn">通勤要確認</span>' : ""}
               ${riskTag(job)}
               ${job.verified.includes("未確認") || job.verified.includes("要") ? '<span class="tag warn">要確認項目あり</span>' : ""}
@@ -386,7 +386,7 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
       document.querySelector("#job-summary").textContent="今回追加"+newCount+"件・掲載終了"+visible.filter(j=>j.closed).length+"件・削除"+(jobs.length-visible.length)+"件";
       document.querySelector("#research-date").textContent="調査基準日："+(report.updatedAt||"初回調査前");
       document.querySelector("#research-eyebrow").textContent=(remotePage?"REMOTE JOB RESEARCH":"FUKUOKA JOB RESEARCH")+" / "+(report.updatedAt?report.updatedAt.replaceAll("-","."):"初回調査前");
-      document.querySelector("#research-lead").textContent=(remotePage?"福岡から勤務でき、原則出社不要の全国のフルリモート求人を比較。":"福岡市東区・博多区・糟屋郡と周辺の通勤可能エリアの求人を比較。")+(remotePage&&!report.updatedAt?"初回調査後に求人が表示されます。":"今回の追加は"+newCount+"件です。");
+      document.querySelector("#research-lead").textContent=(remotePage?"福岡から勤務できる全国の完全在宅・月1回以下出社の求人を比較。":"福岡市東区・博多区・糟屋郡と周辺の通勤可能エリアの求人を比較。")+(remotePage&&!report.updatedAt?"初回調査後に求人が表示されます。":"今回の追加は"+newCount+"件です。");
       const count=document.querySelector("#candidate-count");if(count)count.textContent=Math.min(active.length,15)+"件";
       const empty=document.querySelector("#empty-state p");if(remotePage&&empty)empty.textContent=!report.updatedAt?"初回の定期調査で求人を追加します。":"条件を一つ緩めるか、「条件を解除」を押してください。";
       document.querySelector("#first-wave").replaceChildren(...active.sort((a,b)=>a.rank-b.rank).slice(0,15).map(j=>{const el=document.createElement("div");el.className="first-wave-item";const name=document.createElement("strong");name.textContent=j.company;const note=document.createElement("span");note.textContent=j.priorityLabel;el.append(name,note);return el;}));
