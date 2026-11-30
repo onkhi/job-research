@@ -3,6 +3,15 @@
   "jobs": {
     "job-0001": {
       "favorite": false
+    },
+    "job-0029": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社プラス（富世グループ）",
+        "role": "インハウスWebデザイナー",
+        "location": "博多駅東1-16-6",
+        "jobUrl": "https://jp.indeed.com/viewjob?jk=1417ac35666c95cf"
+      }
     }
   }
 }
