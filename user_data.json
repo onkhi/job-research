@@ -12,6 +12,15 @@
         "location": "博多駅東1-16-6",
         "jobUrl": "https://jp.indeed.com/viewjob?jk=1417ac35666c95cf"
       }
+    },
+    "job-0057": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社ダイショー",
+        "role": "総務・人事",
+        "location": "松田1-11-17",
+        "jobUrl": "https://ricareer.jp/hellowork/40120-28665061"
+      }
     }
   }
 }
