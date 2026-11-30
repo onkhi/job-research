@@ -21,6 +21,79 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
       dialogBody: document.querySelector("#dialog-body"), dialogClose: document.querySelector("#dialog-close")
     };
 
+
+    const api = "https://api.github.com/repos/onkhi/job-research/contents/user_data.json";
+    const branch = "main";
+    const status = document.querySelector("#sync-status");
+    const statuses = ["","検討中","応募済","面接","内定","見送り"];
+    const validIds = new Set(jobs.map(j=>j.id));
+    let token = "", userData = {version:1,jobs:{}}, busy = false, loaded = false;
+    const entry = id => userData.jobs[id] || {};
+    function clean(data) {
+      if(!data || data.version !== 1 || !data.jobs || typeof data.jobs !== "object" || Array.isArray(data.jobs)) throw new Error("保存データの形式が不正です");
+      const result = {version:1,jobs:{}};
+      for(const [id,v] of Object.entries(data.jobs)) {
+        if(!/^job-[A-Za-z0-9-]+$/.test(id)||!v||typeof v!=="object"||Array.isArray(v)) throw new Error("求人データの形式が不正です");
+        const item={};
+        for(const k of ["favorite","viewed","hidden"]) if(typeof v[k]==="boolean") item[k]=v[k];
+        if(statuses.includes(v.status)) item.status=v.status;
+        if(typeof v.memo==="string") item.memo=v.memo.slice(0,1000);
+        result.jobs[id]=item;
+      }
+      return result;
+    }
+    const headers = key => ({Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",...(key?{Authorization:"Bearer "+key}:{})});
+    function decode(s){return new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,"")),c=>c.charCodeAt(0)));}
+    function encode(s){const bytes=new TextEncoder().encode(s);let b="";for(const byte of bytes)b+=String.fromCharCode(byte);return btoa(b);}
+    async function readRemote(key=token) {
+      const r=await fetch(api+"?ref="+branch,{headers:headers(key),cache:"no-store"});
+      if(!r.ok)throw new Error("GitHub 読み込み失敗 ("+r.status+")");
+      const f=await r.json();return {sha:f.sha,data:clean(JSON.parse(decode(f.content)))};
+    }
+    function mode(){document.querySelector("#connect").hidden=!!token;document.querySelector("#disconnect").hidden=!token;document.querySelector("#import-label").hidden=!token;document.querySelector("#connect").disabled=busy;document.querySelector("#disconnect").disabled=busy;document.querySelector("#refresh-user").disabled=busy;render();}
+    async function refreshUser(){if(busy)return;busy=true;mode();try{userData=(await readRemote()).data;loaded=true;status.textContent=token?"編集モード・同期済み":"閲覧専用・同期済み";}catch(e){status.textContent=e.message;}finally{busy=false;mode();}}
+    async function savePatch(patches){
+      if(!token||busy||!loaded)return false;
+      busy=true;mode();status.textContent="保存中…";
+      try{
+        for(let i=0;i<3;i++){
+          const latest=await readRemote();
+          const next=latest.data;
+          for(const [id,patch] of Object.entries(patches))next.jobs[id]={...(next.jobs[id]||{}),...patch};
+          const r=await fetch(api,{method:"PUT",headers:{...headers(token),"Content-Type":"application/json"},body:JSON.stringify({message:"Update job preferences",branch,sha:latest.sha,content:encode(JSON.stringify(next,null,2)+"\n")})});
+          if(r.status===409)continue;
+          if(!r.ok)throw new Error("保存失敗 ("+r.status+")");
+          userData=next;status.textContent="保存完了・端末間同期済み";return true;
+        }throw new Error("同時更新の競合が発生しました。再度お試しください。");
+      }catch(e){status.textContent=e.message+"（変更は未保存）";return false;}finally{busy=false;mode();}
+    }
+    function controls(job){
+      const u=entry(job.id),disabled=!token||busy||!loaded?" disabled":"";
+      return `<div class="manager-row job-manager"><button class="button favorite-toggle ${u.favorite?"selected":""}" type="button" data-favorite="${escapeHTML(job.id)}" aria-pressed="${!!u.favorite}" aria-label="お気に入り"${disabled}>${u.favorite?"★":"☆"}</button><span class="tag">${u.viewed?"既読":"未閲覧"}</span>${u.status?'<span class="tag">'+escapeHTML(u.status)+'</span>':""}<button class="button ghost" type="button" data-hide="${escapeHTML(job.id)}"${disabled}>${u.hidden?"復元":"非表示"}</button></div>`;
+    }
+    function detailControls(job){const u=entry(job.id),d=!token||busy||!loaded?" disabled":"";return `<section class="detail-section"><h3>求人管理</h3>${controls(job)}<label>応募状況<select class="control" id="job-status"${d}>${statuses.map(s=>'<option value="'+escapeHTML(s)+'"'+((u.status||"")===s?" selected":"")+'>'+escapeHTML(s||"未設定")+'</option>').join("")}</select></label><label>公開メモ<textarea class="control job-memo" id="job-memo" maxlength="1000"${d}>${escapeHTML(u.memo||"")}</textarea></label><p class="public-warning">個人情報は入力しないでください。過去のメモもコミット履歴に残ります。</p><button type="button" class="button" data-save-detail="${escapeHTML(job.id)}"${d}>応募状況・メモを保存</button><p id="detail-save-status" role="status"></p></section>`;}
+    const auth=document.querySelector("#auth-dialog");
+    document.querySelector("#connect").onclick=()=>auth.showModal();
+    document.querySelector("#auth-cancel").onclick=()=>auth.close();
+    auth.addEventListener("close",()=>{document.querySelector("#pat").value="";});
+    document.querySelector("#auth-form").onsubmit=async e=>{
+      e.preventDefault();if(busy)return;const key=document.querySelector("#pat").value.trim();document.querySelector("#pat").value="";auth.close();busy=true;mode();
+      try{const r=await fetch("https://api.github.com/repos/onkhi/job-research",{headers:headers(key),cache:"no-store"});if(!r.ok||!(await r.json()).permissions?.push)throw new Error("リポジトリの書き込み権限を確認できません");const remote=await readRemote(key);token=key;userData=remote.data;loaded=true;status.textContent="編集モード・接続済み（書き込みは初回保存時に確認）";}catch(e){status.textContent=e.message;}finally{busy=false;mode();}
+    };
+    document.querySelector("#disconnect").onclick=()=>{token="";status.textContent="閲覧専用";mode();};
+    document.querySelector("#refresh-user").onclick=refreshUser;
+    document.querySelector("#user-filter").onchange=render;
+    document.querySelector("#export-user").onclick=()=>{if(!loaded)return;const url=URL.createObjectURL(new Blob([JSON.stringify(userData,null,2)],{type:"application/json"}));const link=document.createElement("a");link.href=url;link.download="user_data.json";link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+    document.querySelector("#import-user").onchange=async e=>{const file=e.target.files[0];e.target.value="";if(!file||!token||busy)return;try{if(file.size>1000000)throw new Error("ファイルが大きすぎます");const incoming=clean(JSON.parse(await file.text()));if(confirm("取り込むデータは公開されます。個人情報が含まれないことを確認しましたか？既存データに項目単位で統合します。"))await savePatch(incoming.jobs);}catch(err){status.textContent=err.message;}};
+    document.addEventListener("click",async e=>{
+      const b=e.target.closest("[data-favorite],[data-hide],[data-save-detail]");if(!b||!token||busy)return;
+      const id=b.dataset.favorite||b.dataset.hide||b.dataset.saveDetail;if(!validIds.has(id))return;
+      const patch=b.dataset.favorite?{favorite:!entry(id).favorite}:b.dataset.hide?{hidden:!entry(id).hidden}:{status:document.querySelector("#job-status").value,memo:document.querySelector("#job-memo").value};
+      if(b.dataset.saveDetail&&patch.memo!== (entry(id).memo||"")&&!confirm("このメモは公開されます。個人情報を含まないことを確認しましたか？"))return;
+      b.disabled=true;const ok=await savePatch({[id]:patch});b.disabled=false;
+      if(els.dialog.open){if(b.dataset.saveDetail){document.querySelector("#detail-save-status").textContent=ok?"保存完了":"未保存。再度お試しください。";}else if(ok){b.textContent=b.dataset.favorite?(entry(id).favorite?"★":"☆"):(entry(id).hidden?"復元":"非表示");if(b.dataset.favorite){b.classList.toggle("selected",!!entry(id).favorite);b.setAttribute("aria-pressed",String(!!entry(id).favorite));}}}
+    });
+
     function escapeHTML(value) {
       return String(value).replace(/[&<>'"]/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[char]));
     }
@@ -52,6 +125,9 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
     function getFilteredJobs() {
       const query = state.search.trim().toLocaleLowerCase("ja");
       const result = jobs.filter(job => {
+        const u=entry(job.id),f=document.querySelector("#user-filter").value;
+        if(f==="hidden"? !u.hidden : u.hidden && f!=="favorite") return false;
+        if(f==="favorite"&&!u.favorite || f==="unread"&&u.viewed || f==="closed"&&!job.closed)return false;
         if (query && !searchable(job).includes(query)) return false;
         if (state.newOnly && !job.isNew) return false;
         if (state.area !== "all" && job.area !== state.area && job.additionalArea !== state.area) return false;
@@ -90,11 +166,11 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
           <div class="card-main">
             <div class="card-top">
               <div>
-                <span class="rank">${job.closed ? "過去の掲載" : `総合 ${job.rank}位`}</span>
+                <span class="rank">${job.closed ? "過去の掲載" : `総合 ${escapeHTML(job.rank)}位`}</span>
                 <h3 class="job-title">${escapeHTML(job.role)}</h3>
                 <p class="company">${escapeHTML(job.company)}｜${escapeHTML(job.location)}</p>
               </div>
-              <div class="grade" aria-label="適合評価 ${escapeHTML(job.grade)}">${escapeHTML(job.grade)}<small>${job.fitScore}点</small></div>
+              <div class="grade" aria-label="適合評価 ${escapeHTML(job.grade)}">${escapeHTML(job.grade)}<small>${escapeHTML(job.fitScore)}点</small></div>
             </div>
             <div class="tags">
               <span class="tag">${escapeHTML(job.employment)}</span>
@@ -104,6 +180,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
               ${riskTag(job)}
               ${job.verified.includes("未確認") || job.verified.includes("要") ? '<span class="tag warn">要確認項目あり</span>' : ""}
             </div>
+            ${controls(job)}
             ${linksTemplate(job)}
             <dl class="job-stats">
               <div class="job-stat"><dt>勤務時間</dt><dd>${escapeHTML(job.hoursLabel)}</dd></div>
@@ -125,13 +202,13 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
       return `
         <tr>
           <td>${job.closed ? "—" : job.rank}</td>
-          <td><strong>${escapeHTML(job.role)}</strong><small>${escapeHTML(job.company)}</small>${statusTag(job)}${linksTemplate(job)}</td>
+          <td><strong>${escapeHTML(job.role)}</strong><small>${escapeHTML(job.company)}</small>${statusTag(job)}${controls(job)}${linksTemplate(job)}</td>
           <td>${escapeHTML(job.location)}<small>${escapeHTML(job.area)}</small></td>
           <td>${escapeHTML(job.hoursLabel)}</td>
           <td>${escapeHTML(job.pay)}</td>
           <td>${escapeHTML(job.holidaysLabel)}</td>
           <td>${escapeHTML(job.overtimeLabel)}</td>
-          <td><strong>${escapeHTML(job.grade)}・${job.fitScore}点</strong><small>${escapeHTML(job.priorityLabel)}</small></td>
+          <td><strong>${escapeHTML(job.grade)}・${escapeHTML(job.fitScore)}点</strong><small>${escapeHTML(job.priorityLabel)}</small></td>
           <td>${escapeHTML(job.concerns[0])}</td>
           <td><button class="detail-button" type="button" data-detail="${escapeHTML(job.id)}">詳細</button></td>
         </tr>`;
@@ -166,10 +243,11 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
       const job = jobs.find(item => item.id === id);
       if (!job) return;
       els.dialogTitle.textContent = `${job.role}`;
-      els.dialogSubtitle.textContent = `${job.company}｜${job.location}｜${job.closed ? "掲載終了" : `総合${job.rank}位`}`;
+      els.dialogSubtitle.textContent = `${job.company}｜${job.location}｜${job.closed ? "掲載終了" : `総合${escapeHTML(job.rank)}位`}`;
       els.dialogBody.innerHTML = `
+        ${detailControls(job)}
         <div class="detail-hero">
-          <div class="detail-kpi"><span>適合度</span><strong>${escapeHTML(job.grade)}・${job.fitScore}点</strong></div>
+          <div class="detail-kpi"><span>適合度</span><strong>${escapeHTML(job.grade)}・${escapeHTML(job.fitScore)}点</strong></div>
           <div class="detail-kpi"><span>勤務時間</span><strong>${escapeHTML(job.hoursLabel)}</strong></div>
           <div class="detail-kpi"><span>休日</span><strong>${escapeHTML(job.holidaysLabel)}</strong></div>
           <div class="detail-kpi"><span>応募優先度</span><strong>${escapeHTML(job.priorityLabel)}</strong></div>
@@ -183,6 +261,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
         <section class="detail-section"><h3>関連リンク</h3>${linksTemplate(job)}</section>
         <section class="detail-section"><h3>調査時の補足</h3><p>${escapeHTML(job.verified)}。求人条件は変更されるため、応募前に最新の募集要項で再確認してください。</p></section>`;
       els.dialog.showModal();
+      if(token&&!busy&&!entry(job.id).viewed)void savePatch({[job.id]:{viewed:true}});
     }
 
     function syncState() {
@@ -207,6 +286,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
       els.search.value = ""; els.area.value = "all"; els.employment.value = "all";
       els.hours.value = "all"; els.holidays.value = "0"; els.sort.value = "rank";
       state.newOnly = false;
+      document.querySelector("#user-filter").value="all";
       syncState();
     });
 
@@ -229,5 +309,5 @@ document.querySelector("#research-lead").textContent = "福岡市東区・博多
 document.querySelector("#first-wave").replaceChildren(...jobs.filter(j=>!j.closed).sort((a,b)=>a.rank-b.rank).slice(0,15).map(j=>{const el=document.createElement("div");el.className="first-wave-item";const name=document.createElement("strong");name.textContent=j.company;const note=document.createElement("span");note.textContent=j.priorityLabel;el.append(name,note);return el;}));
 els.sevenHourCount.textContent = `${jobs.filter(job => !job.closed && job.dailyHours === 7).length}件`;
     render();
-  
+    void refreshUser();
 })().catch(error=>{document.querySelector("#result-count").textContent="読み込み失敗："+error.message;});
