@@ -7,22 +7,22 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#173f3a">
-  <title>全国フルリモート｜求人比較レポート</title>
+  <title>全国リモート｜求人比較レポート</title>
   <link rel="stylesheet" href="./style.css?v=3">
 </head>
 <body data-page="remote">
   <a class="skip-link" href="#jobs">求人一覧へ移動</a>
 
-  <nav class="page-nav" aria-label="求人ページ"><div class="wrap page-nav-inner"><a href="./index.html">福岡・通勤圏</a><a href="./remote.html" aria-current="page">全国フルリモート</a></div></nav>
+  <nav class="page-nav" aria-label="求人ページ"><div class="wrap page-nav-inner"><a href="./index.html">福岡・通勤圏</a><a href="./remote.html" aria-current="page">全国リモート</a></div></nav>
   <header class="hero">
     <div class="wrap hero-grid">
       <div>
         <p class="eyebrow" id="research-eyebrow">REMOTE JOB RESEARCH / 初回調査前</p>
         <h1>場所に縛られず、働く時間と仕事内容で選ぶ。</h1>
-        <p class="hero-lead" id="research-lead">福岡から勤務できる全国のフルリモート求人を比較します。</p>
+        <p class="hero-lead" id="research-lead">全国の完全在宅・月1回以下出社の求人を比較します。</p>
       </div>
       <dl class="hero-meta">
-        <div class="hero-meta-row"><dt>勤務条件</dt><dd>全国・福岡から在宅勤務可</dd></div>
+        <div class="hero-meta-row"><dt>勤務条件</dt><dd>全国・出社月1回以下</dd></div>
         <div class="hero-meta-row"><dt>第一条件</dt><dd>週30〜35時間が理想</dd></div>
         <div class="hero-meta-row"><dt>重視する仕事</dt><dd>業務改善・DX・社内IT</dd></div>
       </dl>
@@ -92,7 +92,7 @@
             <li><strong>収入：</strong>年収350万円前後以上を中心に検討。ただし短時間勤務なら給与とのバランスで評価。</li>
             <li><strong>仕事内容：</strong>営業専業を避け、業務改善・DX・情シス・データ・事務・デザインとの接続を重視。</li>
             <li><strong>負荷：</strong>不特定多数への接客や強い顧客折衝を避け、長期就業しやすさと仕事内容の実質的な意味を確認。</li>
-            <li><strong>フルリモート：</strong>福岡在住で応募・勤務可能か、入社時研修・定例出社・必須出張の有無を個別求人票で確認。単なる在宅可・ハイブリッドは対象外。地域制限・勤務時間帯・機材・会議頻度も確認。</li>
+            <li><strong>フルリモート：</strong>福岡在住で応募・勤務可能か、入社時研修・定例出社・必須出張の有無を個別求人票で確認。完全在宅を優先し、必須出社は月1回まで。出社先・交通費・研修を確認。月2回以上や頻度不明は対象外。地域制限・勤務時間帯・機材・会議頻度も確認。</li>
           </ul>
         </div>
       </section>
@@ -100,7 +100,7 @@
       <section class="section" id="jobs" aria-labelledby="jobs-title">
         <div class="section-head">
           <div>
-            <h2 id="jobs-title">フルリモート求人を比較</h2>
+            <h2 id="jobs-title">リモート求人を比較</h2>
             <p class="section-copy">条件で絞り込み、カードまたは一覧表で比較できます。「詳細を見る」から仕事内容、適合理由、懸念点、応募前の確認事項を確認できます。</p>
           </div>
         </div>
@@ -116,7 +116,7 @@
               <label for="search">キーワード</label>
               <input class="control" id="search" type="search" placeholder="例：Power Automate、データ分析、UI/UX、事務">
             </div>
-            <div class="field" hidden><label for="area">エリア</label><select class="control" id="area"><option value="all">すべて</option></select></div>
+            <div class="field"><label for="area">出社頻度</label><select class="control" id="area"><option value="all">すべて</option><option value="zero">完全在宅</option><option value="monthly">月1回以下の出社あり</option></select></div>
             <div class="field">
               <label for="employment">雇用形態</label>
               <select class="control" id="employment">
@@ -235,6 +235,6 @@
     </div>
   </footer>
 
-  <script src="./app.js?v=3" defer></script>
+  <script src="./app.js?v=4" defer></script>
 </body>
 </html>
