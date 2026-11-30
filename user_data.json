@@ -2,7 +2,7 @@
   "version": 1,
   "jobs": {
     "job-0001": {
-      "favorite": true
+      "favorite": false
     }
   }
 }
