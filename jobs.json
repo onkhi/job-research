@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "jobs": [
     {
       "id": "job-0001",
@@ -216,7 +216,7 @@
       "priority": 1,
       "priorityLabel": "優先確認・11/30紹介期限",
       "verified": "ハローワーク転載40120-22571161、9/1受付・11/30紹介期限。11/29企業公式拠点と個別転載確認。現在の受付および公式求人票は要確認",
-      "isNew": true,
+      "isNew": false,
       "companyUrl": "https://mik-net.co.jp/company/branch/",
       "jobUrl": "https://ricareer.jp/hellowork/40120-22571161/",
       "commute": "要確認｜東区松崎2丁目。車通勤可・無料駐車場あり。具体的な所要時間は出発地に応じて要確認。",
@@ -292,8 +292,57 @@
       ]
     },
     {
-      "id": "job-0007",
+      "id": "job-0045",
       "rank": 7,
+      "company": "株式会社創電",
+      "role": "業務推進・営業事務（業務改善ツール導入）",
+      "area": "中央区",
+      "location": "白金2-11-9",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "8:00〜17:00・実働8時間／週40時間",
+      "pay": "年収350〜500万円",
+      "holidays": 128,
+      "holidaysLabel": "年休128日・土日祝",
+      "overtime": 7.5,
+      "overtimeLabel": "月5〜10時間",
+      "remote": false,
+      "grade": "A",
+      "fitScore": 94,
+      "priority": 4,
+      "priorityLabel": "応募締切経過・受付要確認",
+      "verified": "11/27応募締切経過。11/28に掲載ページは確認できたが受付継続は未確認。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://www.so-den.co.jp/",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016466959/",
+      "commute": "要確認｜中央区白金2-11-9。平尾・薬院駅からの徒歩や乗換を含めると公共交通は30分を超える可能性。車での経路、朝8時着と駐車場の条件を要確認。",
+      "summary": "営業・購買事務をベースに改善ツール導入へ進める。年休128日と残業月5〜10時間が週40時間を補う。",
+      "tasks": [
+        "発注・請求・納期や保守契約の管理",
+        "技術部門の資料・CAD補助",
+        "事務フロー見直しやツール導入",
+        "電話・来客対応"
+      ],
+      "fit": [
+        "Excel・ローコードで現場の業務を整理した経験を説明しやすい",
+        "年休128日、残業月5〜10時間",
+        "受発注・事務の経験があれば応募を検討しやすい"
+      ],
+      "concerns": [
+        "8時始業のため実際の通勤と駐車場を要確認",
+        "事務経験が必須で、外部連絡もある",
+        "改善業務の時間配分は求人票に記載なし"
+      ],
+      "checks": [
+        "応募期限の時刻と選考手続き",
+        "事務作業・改善経験に関する必須要件",
+        "8時到着の通勤、取引先対応と改善業務の比率"
+      ]
+    },
+    {
+      "id": "job-0007",
+      "rank": 8,
       "company": "高砂開発株式会社",
       "role": "社内SE（物流IT・未経験可）",
       "area": "中央区",
@@ -341,7 +390,7 @@
     },
     {
       "id": "job-0008",
-      "rank": 8,
+      "rank": 9,
       "company": "サンテミナ株式会社",
       "role": "DX推進・AI活用（経理・業務改善）",
       "area": "博多区",
@@ -390,7 +439,7 @@
     },
     {
       "id": "job-0009",
-      "rank": 9,
+      "rank": 10,
       "company": "株式会社パソナ",
       "role": "Power Automate・SharePoint運用支援",
       "area": "博多区",
@@ -438,7 +487,7 @@
     },
     {
       "id": "job-0010",
-      "rank": 10,
+      "rank": 11,
       "company": "富士ソフトサービスビューロ株式会社",
       "role": "事務（営業事務チームの管理業務）",
       "area": "博多区",
@@ -486,7 +535,7 @@
     },
     {
       "id": "job-0011",
-      "rank": 11,
+      "rank": 12,
       "company": "リック株式会社",
       "role": "営業事務（福岡営業所）",
       "area": "博多区",
@@ -506,7 +555,7 @@
       "priority": 1,
       "priorityLabel": "優先確認・対人負荷次第",
       "verified": "11/29ハローワーク求人票27060-33278061、11/9受付・2027/1/31紹介期限。企業公式採用情報も確認",
-      "isNew": true,
+      "isNew": false,
       "companyUrl": "https://www.lic-net.jp/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=2706033278061&kjhyoKsNo=&screenId=GECA110020",
       "commute": "要確認｜博多駅徒歩13分。車通勤不可。出発地から駅までの移動・待ち時間を含めた所要時間は要確認。",
@@ -535,7 +584,7 @@
     },
     {
       "id": "job-0012",
-      "rank": 12,
+      "rank": 13,
       "company": "トランス・コスモス株式会社",
       "role": "公共施設修繕プロジェクトの事務・データ管理",
       "area": "博多区",
@@ -585,7 +634,7 @@
     },
     {
       "id": "job-0013",
-      "rank": 13,
+      "rank": 14,
       "company": "マンパワー",
       "role": "クラウド管理サポート事務",
       "area": "博多区",
@@ -629,54 +678,6 @@
         "派遣先、契約期間、更新上限",
         "業務のうち集計と問い合わせの比率",
         "在宅可否と正社員登用・直接雇用の可能性"
-      ]
-    },
-    {
-      "id": "job-0014",
-      "rank": 14,
-      "company": "株式会社GSタカハシ",
-      "role": "社内SE（DX推進）",
-      "area": "中央区",
-      "location": "天神",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "8:30〜17:30・実働8時間",
-      "pay": "月21〜26万円＋賞与",
-      "holidays": 125,
-      "holidaysLabel": "年休125日",
-      "overtime": 1,
-      "overtimeLabel": "月平均1時間",
-      "remote": false,
-      "grade": "A−",
-      "fitScore": 89,
-      "priority": 1,
-      "priorityLabel": "締切間近",
-      "verified": "2026/11/30応募期限。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://www.gs-takahashi.co.jp/",
-      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jgshNo=aoYLKj71oSU6xEr85BQwEw%3D%3D&kjKbn=1&kjNo=4001056893261&ksNo=&newArrived=2&screenId=GECA110020&tatZngy=",
-      "summary": "実務未経験相談可で、PC管理・Excel資料・システム導入提案を担当。残業月1時間、年休125日が強い。",
-      "tasks": [
-        "社内PC・複合機の設定、保守、管理",
-        "社内サポートデスク",
-        "業務効率化システムの導入提案",
-        "既存システムからExcel資料を作成"
-      ],
-      "fit": [
-        "基本知識と機器設定ができれば実務経験不問",
-        "現場の声を基に改善する仕事内容",
-        "残業月平均1時間、年休125日"
-      ],
-      "concerns": [
-        "月給上限でも年収目標は賞与次第",
-        "35歳以下の年齢制限あり",
-        "応募期限が2026年11月30日と近い"
-      ],
-      "checks": [
-        "年齢要件を満たすか",
-        "賞与実績と初年度想定年収",
-        "IT担当人数と問い合わせ量"
       ]
     },
     {
@@ -728,8 +729,56 @@
       ]
     },
     {
-      "id": "job-0016",
+      "id": "job-0014",
       "rank": 16,
+      "company": "株式会社GSタカハシ",
+      "role": "社内SE（DX推進）",
+      "area": "中央区",
+      "location": "天神",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "8:30〜17:30・実働8時間",
+      "pay": "月21〜26万円＋賞与",
+      "holidays": 125,
+      "holidaysLabel": "年休125日",
+      "overtime": 1,
+      "overtimeLabel": "月平均1時間",
+      "remote": false,
+      "grade": "A−",
+      "fitScore": 89,
+      "priority": 1,
+      "priorityLabel": "締切間近",
+      "verified": "2026/11/30応募期限。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://www.gs-takahashi.co.jp/",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jgshNo=aoYLKj71oSU6xEr85BQwEw%3D%3D&kjKbn=1&kjNo=4001056893261&ksNo=&newArrived=2&screenId=GECA110020&tatZngy=",
+      "summary": "実務未経験相談可で、PC管理・Excel資料・システム導入提案を担当。残業月1時間、年休125日が強い。",
+      "tasks": [
+        "社内PC・複合機の設定、保守、管理",
+        "社内サポートデスク",
+        "業務効率化システムの導入提案",
+        "既存システムからExcel資料を作成"
+      ],
+      "fit": [
+        "基本知識と機器設定ができれば実務経験不問",
+        "現場の声を基に改善する仕事内容",
+        "残業月平均1時間、年休125日"
+      ],
+      "concerns": [
+        "月給上限でも年収目標は賞与次第",
+        "35歳以下の年齢制限あり",
+        "応募期限が2026年11月30日と近い"
+      ],
+      "checks": [
+        "年齢要件を満たすか",
+        "賞与実績と初年度想定年収",
+        "IT担当人数と問い合わせ量"
+      ]
+    },
+    {
+      "id": "job-0016",
+      "rank": 17,
       "company": "西鉄情報システム株式会社",
       "role": "社内SE（Microsoft 365運用）",
       "area": "博多区",
@@ -777,7 +826,7 @@
     },
     {
       "id": "job-0017",
-      "rank": 17,
+      "rank": 18,
       "company": "TO Group株式会社",
       "role": "店舗事務スタッフ",
       "area": "博多区",
@@ -825,7 +874,7 @@
     },
     {
       "id": "job-0018",
-      "rank": 18,
+      "rank": 19,
       "company": "ノアメディカルシステム",
       "role": "社内SE／IT資産管理・システム運用",
       "area": "博多区",
@@ -873,7 +922,7 @@
     },
     {
       "id": "job-0019",
-      "rank": 19,
+      "rank": 20,
       "company": "株式会社ベガコーポレーション",
       "role": "社内SE（ネットワーク・自動化）",
       "area": "博多区",
@@ -921,7 +970,7 @@
     },
     {
       "id": "job-0020",
-      "rank": 20,
+      "rank": 21,
       "company": "COSOJI株式会社",
       "role": "営業アシスタント（不動産管理DX・データ集計）",
       "area": "博多区",
@@ -970,7 +1019,7 @@
     },
     {
       "id": "job-0021",
-      "rank": 21,
+      "rank": 22,
       "company": "日之出水道機器株式会社",
       "role": "社内SE（DX推進）",
       "area": "博多区",
@@ -1018,7 +1067,7 @@
     },
     {
       "id": "job-0022",
-      "rank": 22,
+      "rank": 23,
       "company": "キャル",
       "role": "RPA開発",
       "area": "博多区",
@@ -1065,8 +1114,56 @@
       ]
     },
     {
+      "id": "job-0046",
+      "rank": 24,
+      "company": "NX情報システム株式会社",
+      "role": "社内SE（Power Platform・ローコード）",
+      "area": "博多区",
+      "location": "下呉服町",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "標準9:00〜18:00・フレックス",
+      "pay": "年収約431〜650万円",
+      "holidays": 123,
+      "holidaysLabel": "年休123日・完全土日祝",
+      "overtime": 20,
+      "overtimeLabel": "平均月20時間を年収上限に反映",
+      "remote": true,
+      "grade": "B+",
+      "fitScore": 85,
+      "priority": 4,
+      "priorityLabel": "求人リンク取得不可・受付要確認",
+      "verified": "2026/11/23公式採用ページ掲載中。11/29個別リンク取得不可（HTTP 404）、募集継続要確認",
+      "isNew": false,
+      "companyUrl": "https://www.nx-infosys.com/",
+      "jobUrl": "https://hrmos.co/pages/nxinfosys/jobs/1001_KKI1",
+      "summary": "Power Platform・VBA・UiPathによる業務改善が明記された好求人。ただしWeb開発・上流経験が必須。",
+      "tasks": [
+        "小規模システムの企画・設計・開発",
+        "Power Platform、VBA、UiPathによる改善",
+        "導入後の保守・改善提案",
+        "BI分析、クラウドサービス導入支援"
+      ],
+      "fit": [
+        "ローコードと現場改善の方向性が一致",
+        "自社内勤務・フレックス・テレワーク対象",
+        "物流グループの実業をITで支える"
+      ],
+      "concerns": [
+        "Java等のWeb開発と要件定義経験が必須",
+        "週40時間・残業平均20時間前後",
+        "将来の管理職候補で期待水準が高い"
+      ],
+      "checks": [
+        "Power Platform実績で開発年数要件を補えるか",
+        "採用枠の経験年数レンジ",
+        "テレワーク頻度とチーム構成"
+      ]
+    },
+    {
       "id": "job-0023",
-      "rank": 23,
+      "rank": 25,
       "company": "福岡小松フォークリフト株式会社",
       "role": "経理・総務事務",
       "area": "東区",
@@ -1114,7 +1211,7 @@
     },
     {
       "id": "job-0024",
-      "rank": 24,
+      "rank": 26,
       "company": "安田株式会社",
       "role": "営業事務（建築用アルミ素材）",
       "area": "博多区",
@@ -1163,7 +1260,7 @@
     },
     {
       "id": "job-0025",
-      "rank": 25,
+      "rank": 27,
       "company": "医療法人徳隣会",
       "role": "IT・DX推進担当",
       "area": "博多区",
@@ -1211,7 +1308,7 @@
     },
     {
       "id": "job-0026",
-      "rank": 26,
+      "rank": 28,
       "company": "あおいホーム",
       "role": "総務・経理・営業事務",
       "area": "糟屋郡",
@@ -1259,7 +1356,7 @@
     },
     {
       "id": "job-0027",
-      "rank": 27,
+      "rank": 29,
       "company": "シンクロジスティクス株式会社",
       "role": "社内ITサポート・ヘルプデスク",
       "area": "中央区",
@@ -1307,7 +1404,7 @@
     },
     {
       "id": "job-0028",
-      "rank": 28,
+      "rank": 30,
       "company": "西鉄エム・テック株式会社",
       "role": "生命保険の完全内勤事務",
       "area": "中央区",
@@ -1353,101 +1450,6 @@
         "マイカー不可を踏まえた通勤",
         "提示給与・賞与の適用条件",
         "問い合わせ対応の割合と業務改善の余地"
-      ]
-    },
-    {
-      "id": "job-0029",
-      "rank": 29,
-      "company": "株式会社プラス（富世グループ）",
-      "role": "インハウスWebデザイナー",
-      "area": "博多区",
-      "location": "博多駅東1-16-6",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "9:00〜18:00・実働8時間／週40時間",
-      "pay": "年収392〜560万円",
-      "holidays": 125,
-      "holidaysLabel": "年休125日・土日祝",
-      "overtime": null,
-      "overtimeLabel": "定時退社推奨、月の実績は記載なし",
-      "remote": false,
-      "grade": "B+",
-      "fitScore": 82,
-      "priority": 2,
-      "priorityLabel": "Web実務・残業次第",
-      "verified": "Indeedの個別求人と雇用主欄を確認（11/25）。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://plus.1034.co.jp/company.html",
-      "jobUrl": "https://jp.indeed.com/viewjob?jk=1417ac35666c95cf",
-      "commute": "博多区博多駅東1-16-6。博多駅から徒歩約7分。駅までの徒歩・待ち時間を含めた所要時間を要確認。",
-      "summary": "グループ内のWebサイトや販促物を作る正社員。デザイン経験を活かす候補で、Webの実務範囲と残業実績を確認したい。",
-      "tasks": [
-        "グループのLP・Webサイトの構成とデザイン",
-        "SNS画像・バナー・チラシ制作",
-        "AIツールによる素材制作や作業の効率化"
-      ],
-      "fit": [
-        "年休125日、年収下限392万円",
-        "Webと紙の両方を扱い、制作を効率化する余地がある",
-        "活動先がグループ内の事業中心"
-      ],
-      "concerns": [
-        "Webデザイン実務3年以上が目安でポートフォリオ提出必須",
-        "Photoshop・Illustrator等のWeb制作経験が必要",
-        "残業実績の具体的な数字が非公開"
-      ],
-      "checks": [
-        "異分野のデザイン経験の評価基準",
-        "制作チームの通常月・繁忙月の残業",
-        "グループ各社との打合せ頻度"
-      ]
-    },
-    {
-      "id": "job-0030",
-      "rank": 30,
-      "company": "ユーテック九州",
-      "role": "経理事務",
-      "area": "博多区",
-      "location": "福岡市内",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "9:00〜18:00・実働8時間／週40時間",
-      "pay": "月25〜27万円",
-      "holidays": 120,
-      "holidaysLabel": "年休120日以上・完全土日祝",
-      "overtime": 0,
-      "overtimeLabel": "原則なし",
-      "remote": false,
-      "grade": "B+",
-      "fitScore": 82,
-      "priority": 2,
-      "priorityLabel": "条件付き候補",
-      "verified": "2026/11/23掲載継続確認。11/29個別リンク取得不可（HTTP 400）、募集継続要確認",
-      "isNew": false,
-      "companyUrl": "https://www.youtechq.jp/",
-      "jobUrl": "https://www.froma.com/viewjob/4a62ba2b3d31263b/",
-      "summary": "週40時間だが、月25万円以上・完全土日祝・原則残業なしで総負荷は読みやすい。",
-      "tasks": [
-        "経理事務",
-        "会計・支払関連の事務",
-        "社内書類、データの管理"
-      ],
-      "fit": [
-        "残業が原則なく、予定を立てやすい",
-        "月25〜27万円で給与は悪くない",
-        "バックオフィス経験を積める"
-      ],
-      "concerns": [
-        "実働8時間",
-        "経理寄りでDXとの接続が弱い",
-        "仕事内容の詳細とキャリア発展性が要確認"
-      ],
-      "checks": [
-        "経理経験の必須度",
-        "繁忙期も残業なしなのか",
-        "業務改善やシステム運用に関われる余地"
       ]
     },
     {
@@ -1499,727 +1501,55 @@
       ]
     },
     {
-      "id": "job-0032",
+      "id": "job-0030",
       "rank": 32,
-      "company": "株式会社double 福岡支店",
-      "role": "経理・労務事務（業務フロー改善）",
+      "company": "ユーテック九州",
+      "role": "経理事務",
       "area": "博多区",
-      "location": "博多駅東2-4-30 いわきビル506",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "10:00〜19:00・休憩60分／週40時間",
-      "pay": "月28〜34万円（年336〜408万円、賞与なし）",
-      "holidays": 123,
-      "holidaysLabel": "年休123日・土日祝",
-      "overtime": 15,
-      "overtimeLabel": "月平均15時間・固定残業15時間分",
-      "remote": false,
-      "grade": "B",
-      "fitScore": 80,
-      "priority": 3,
-      "priorityLabel": "条件確認・比較候補",
-      "verified": "ハローワーク求人番号40010-68196761の転載、11/10受付・2027/1/31期限。11/28個別転載と企業採用サイト確認。公式求人票への直接アクセス不可、受付継続要確認。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://double-recruit.jp/",
-      "jobUrl": "https://ricareer.jp/hellowork/40010-68196761/",
-      "commute": "要確認｜博多駅徒歩5分。車通勤可・駐車場なし。通勤経路・所要時間は要確認。",
-      "summary": "飲食店舗などのバックオフィスで数値管理や経理改善に関われる。給与は魅力的だが週40時間と残業月15時間が難点。",
-      "tasks": [
-        "会計データ・請求・入出金管理",
-        "決算補助と経費精算",
-        "店舗の数値集計・経理フロー改善"
-      ],
-      "fit": [
-        "Excelによる数値管理の経験を活かせる",
-        "正社員・土日祝休み",
-        "経理経験や簿記2級は歓迎条件"
-      ],
-      "concerns": [
-        "週40時間かつ月平均残業15時間",
-        "賞与なし・退職金なし",
-        "試用期間3か月は月26.5万円",
-        "在宅勤務の記載なし"
-      ],
-      "checks": [
-        "現在の応募受付と未経験者の選考可否",
-        "提示月給と有給取得実績",
-        "経理改善の比率と残業・対人負荷"
-      ]
-    },
-    {
-      "id": "job-0033",
-      "rank": 33,
-      "company": "株式会社アーリークロス",
-      "role": "企業型DCの金融事務",
-      "area": "中央区",
-      "location": "春吉・天神南",
+      "location": "福岡市内",
       "employment": "正社員",
       "dailyHours": 8,
       "weeklyHours": 40,
       "hoursLabel": "9:00〜18:00・実働8時間／週40時間",
-      "pay": "年収350〜450万円",
+      "pay": "月25〜27万円",
       "holidays": 120,
-      "holidaysLabel": "年休120日・完全土日祝",
-      "overtime": 15,
-      "overtimeLabel": "月平均15時間・固定残業45時間分",
-      "remote": true,
-      "grade": "B",
-      "fitScore": 78,
-      "priority": 3,
-      "priorityLabel": "条件付き",
-      "verified": "掲載 2026/10/1〜2026/12/23・2026/11/24確認。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://www.early-cross.com/",
-      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016075080/",
-      "summary": "未経験から制度運用の専門性を得られ、週2日在宅も可能。顧客対応量と固定残業45時間分の賃金設計は要注意。",
-      "tasks": [
-        "企業型DCの加入・異動・喪失手続き",
-        "申請書類の作成・確認・進捗管理",
-        "関係機関との連絡・調整",
-        "顧客企業からの問い合わせ、制度説明サポート"
-      ],
-      "fit": [
-        "事務・バックオフィス・顧客対応経験から応募可能",
-        "Excel関数、ピボット、クラウド・AIツール経験を歓迎",
-        "週2日在宅により通勤負荷を抑えられる"
-      ],
-      "concerns": [
-        "固定残業45時間分を含む",
-        "顧客企業との直接対応が多く、対人負荷は低くない",
-        "年休120日で上位候補より少ない"
-      ],
-      "checks": [
-        "週2日在宅を利用できる時期",
-        "実残業15時間と固定45時間の理由",
-        "1人あたりの担当社数・問い合わせ件数"
-      ]
-    },
-    {
-      "id": "job-0034",
-      "rank": 34,
-      "company": "ワークスアイディ",
-      "role": "社内SE",
-      "area": "博多区",
-      "location": "博多駅南",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "実働8時間／週40時間",
-      "pay": "年収420〜700万円",
-      "holidays": 120,
-      "holidaysLabel": "年休120日",
-      "overtime": 20,
-      "overtimeLabel": "固定残業20時間分",
-      "remote": true,
-      "grade": "B",
-      "fitScore": 78,
-      "priority": 3,
-      "priorityLabel": "条件確認",
-      "verified": "2026/11/16更新・在宅・時短制度あり。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://worksid.co.jp/",
-      "jobUrl": "https://hrmos.co/pages/worksid/jobs/2294010895475343368",
-      "summary": "社内IT、クラウド、VBAは魅力だが、8時間勤務と固定残業20時間分を慎重に評価。",
-      "tasks": [
-        "社内PC、ITインフラ管理",
-        "クラウド環境の運用",
-        "Excel VBA等の活用",
-        "社内ITサポート"
-      ],
-      "fit": [
-        "業務改善・社内ITの方向性に合う",
-        "年収帯が高い",
-        "在宅・時短の相談余地"
-      ],
-      "concerns": [
-        "固定残業20時間分を含む",
-        "週40時間",
-        "在宅・時短が制度上可能でも採用時に使えるとは限らない"
-      ],
-      "checks": [
-        "実残業の平均と固定残業超過の実績",
-        "時短・在宅を利用できる時期",
-        "配属先と客先常駐の有無"
-      ]
-    },
-    {
-      "id": "job-0035",
-      "rank": 35,
-      "company": "東京会計株式会社 福岡支店",
-      "role": "会計事務（時短正社員）",
-      "area": "中央区",
-      "location": "天神1-2-4",
-      "employment": "正社員",
-      "dailyHours": 5,
-      "weeklyHours": 25,
-      "hoursLabel": "10:00〜16:00・実働5時間／週25時間",
-      "pay": "月18.75〜28.75万円・賞与年1回実績",
-      "holidays": 121,
-      "holidaysLabel": "年休121日・土日祝",
+      "holidaysLabel": "年休120日以上・完全土日祝",
       "overtime": 0,
-      "overtimeLabel": "残業なしと記載・固定残業10時間分",
+      "overtimeLabel": "原則なし",
       "remote": false,
-      "grade": "B",
-      "fitScore": 77,
-      "priority": 3,
-      "priorityLabel": "簿記2級・収入次第",
-      "verified": "ハローワーク紹介期限2027/1/31。マイカー通勤不可。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://www.tokyokaikeigroup.com/",
-      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=4001067386561&kjhyoKsNo=&screenId=GECA110020",
-      "commute": "要確認｜中央区天神1-2-4、天神南駅から徒歩2分。10時始業に合わせた経路を確認。マイカー通勤不可。",
-      "summary": "1日5時間の時短正社員。週30〜35時間より短く、生活時間を確保しやすい一方、資格・試用時給・通勤が判断点。",
-      "tasks": [
-        "会計ソフト入力とデータ照合",
-        "書類整理・申告書提出補助",
-        "習熟後に顧問先の月次業務・訪問・年末調整"
-      ],
-      "fit": [
-        "週25時間で年休121日",
-        "資格要件を満たせば会計事務の実務経験は不問",
-        "公益法人や中小企業の会計・運営を支援"
-      ],
-      "concerns": [
-        "日商簿記2級と普通免許が必須",
-        "試用期間6か月は時給1,200〜1,500円",
-        "求人上は残業なしだが固定残業10時間分を含む"
-      ],
-      "checks": [
-        "初年度の総収入と試用後の提示額",
-        "実際の残業と固定残業代の内訳",
-        "天神南までの通勤時間と顧問先訪問の頻度"
-      ]
-    },
-    {
-      "id": "job-0036",
-      "rank": 36,
-      "company": "株式会社シード・コーポレーション",
-      "role": "社内SE（基幹システム刷新）",
-      "area": "中央区",
-      "location": "薬院",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "9:00〜18:00・実働8時間",
-      "pay": "年収506〜567万円",
-      "holidays": 125,
-      "holidaysLabel": "年休125日・完全土日祝",
-      "overtime": 10,
-      "overtimeLabel": "実残業月10時間・固定残業35時間分",
-      "remote": false,
-      "grade": "B",
-      "fitScore": 77,
-      "priority": 3,
-      "priorityLabel": "固定残業確認",
-      "verified": "再掲載 2026/11/19〜2027/2/17。11/29個別リンク取得不可（HTTP 503）、募集継続要確認",
-      "isNew": false,
-      "companyUrl": "https://seed24.jp/",
-      "jobUrl": "https://www.r-agent.com/viewjob/jkbfe2622ecefe8a43/",
-      "summary": "実残業は月10時間程度で仕事内容も良いが、固定残業35時間分を含む賃金設計は慎重に評価する。",
-      "tasks": [
-        "社内システム・アカウント管理",
-        "ヘルプデスク、トラブル対応",
-        "基幹システム刷新",
-        "ベンダー管理と業務改善"
-      ],
-      "fit": [
-        "自社内で業務理解から改善・上流へ進める",
-        "年休125日、年収500万円超",
-        "開発は外注で、現場とITの橋渡し型"
-      ],
-      "concerns": [
-        "固定残業35時間分を含む",
-        "アプリ開発・運用管理経験が要件",
-        "週40時間"
-      ],
-      "checks": [
-        "固定残業と実残業の直近実績",
-        "応募要件の実務経験年数",
-        "基幹刷新後のキャリアと担当範囲"
-      ]
-    },
-    {
-      "id": "job-0037",
-      "rank": 37,
-      "company": "ミカサ",
-      "role": "施設運営管理",
-      "area": "東区",
-      "location": "名島",
-      "employment": "正社員",
-      "dailyHours": 7.75,
-      "weeklyHours": 38.75,
-      "hoursLabel": "8:30〜17:15・実働7時間45分",
-      "pay": "月23〜30万円",
-      "holidays": 120,
-      "holidaysLabel": "年休120日",
-      "overtime": 12,
-      "overtimeLabel": "要確認",
-      "remote": false,
-      "grade": "B",
-      "fitScore": 77,
-      "priority": 3,
-      "priorityLabel": "対人負荷次第",
-      "verified": "2026/11/23掲載継続確認・未経験可。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://mikasakk.co.jp/",
-      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=4001066794461&kjhyoKsNo=&screenId=GECA110020",
-      "summary": "デスクと現場のバランスは良いが、スタッフ・顧客との調整が多く、顧客・スタッフとの調整頻度が判断点。",
-      "tasks": [
-        "施設スタッフの勤怠管理",
-        "点検スケジュール管理",
-        "現場立会い",
-        "顧客・スタッフとの調整"
-      ],
-      "fit": [
-        "座りっぱなしではなく現場業務がある",
-        "月23〜30万円",
-        "施設運営という実体のある仕事"
-      ],
-      "concerns": [
-        "対人調整が多い",
-        "突発対応の可能性",
-        "年休120日で上位より少ない"
-      ],
-      "checks": [
-        "1日のデスク・現場・対人対応の比率",
-        "突発対応と休日出勤の頻度",
-        "実残業時間"
-      ]
-    },
-    {
-      "id": "job-0038",
-      "rank": 38,
-      "company": "アーキヤマデ",
-      "role": "営業事務",
-      "area": "博多区",
-      "location": "榎田2-1-12",
-      "employment": "正社員",
-      "dailyHours": 7.5,
-      "weeklyHours": 37.5,
-      "hoursLabel": "9:00〜17:30・実働7.5時間／週37.5時間",
-      "pay": "月19.1〜22.58万円・賞与4か月実績",
-      "holidays": 125,
-      "holidaysLabel": "年休125日",
-      "overtime": 10,
-      "overtimeLabel": "月10時間程度",
-      "remote": false,
-      "grade": "B",
-      "fitScore": 75,
-      "priority": 3,
-      "priorityLabel": "比較候補",
-      "verified": "求人の検索情報は一致。11/25は個別ページの現況を確認できず、受付状況は要確認。11/29個別リンク取得不可（HTTP 503）、募集継続要確認",
-      "isNew": false,
-      "companyUrl": "https://www.a-yamade.co.jp/",
-      "jobUrl": "https://townwork.net/viewjob/jobid_46c206a472f01344/",
-      "summary": "時間と休日は良いが、月給が希望水準を下回る。賞与を含む総年収で判断。",
-      "tasks": [
-        "受発注を含む営業事務",
-        "資料・データ作成",
-        "社内外の連絡、営業支援"
-      ],
-      "fit": [
-        "週37.5時間、年休125日",
-        "賞与4か月実績",
-        "東比恵周辺で通勤しやすい"
-      ],
-      "concerns": [
-        "月給が低め",
-        "営業支援・電話対応の比率",
-        "DX・業務改善との接続が薄い"
-      ],
-      "checks": [
-        "賞与を含む初年度想定年収",
-        "電話・顧客対応の量",
-        "改善提案やシステム運用の機会"
-      ]
-    },
-    {
-      "id": "job-0039",
-      "rank": 39,
-      "company": "新日本製薬株式会社",
-      "role": "社内SE（ローコード・RPA・業務システム）",
-      "area": "中央区",
-      "location": "大手門",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "8:50〜17:50・実働8時間／週40時間",
-      "pay": "年収400〜500万円",
-      "holidays": 125,
-      "holidaysLabel": "年休125日・完全土日祝・有休取得率84.7%",
-      "overtime": 25,
-      "overtimeLabel": "実績記載なし・固定残業25時間分",
-      "remote": false,
-      "grade": "B−",
-      "fitScore": 74,
-      "priority": 3,
-      "priorityLabel": "開発経験次第",
-      "verified": "更新 2026/11/17・掲載終了予定 2027/1/27。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://corporate.shinnihonseiyaku.co.jp/",
-      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016282646/",
-      "summary": "ローコード・ノーコード・RPAと業務改善の方向性は強く一致。システム開発・導入経験の必須要件と実残業が判断点。",
-      "tasks": [
-        "EC・物流・販売管理・会計等の業務システム保守・改善",
-        "SaaS・ローコードによる企画・設計・開発・導入",
-        "ベンダー管理と利用部門の要件整理",
-        "IT投資計画に基づくシステム更改・業務改善"
-      ],
-      "fit": [
-        "Power Automate等のローコード経験と業務改善志向が合う",
-        "年休125日、有休取得率84.7%",
-        "大手門は都市高速利用も検討可能"
-      ],
-      "concerns": [
-        "システム開発または導入プロジェクト経験が必須",
-        "固定残業25時間分を含み実残業が非公開",
-        "利用部門・ベンダーとの調整が多い"
-      ],
-      "checks": [
-        "Power Platform導入経験の評価基準",
-        "月平均の実残業",
-        "内製化チームでの担当範囲と教育体制"
-      ]
-    },
-    {
-      "id": "job-0040",
-      "rank": 40,
-      "company": "西日本空輸",
-      "role": "情報システム・総務",
-      "area": "東区",
-      "location": "奈多",
-      "employment": "正社員",
-      "dailyHours": 7.75,
-      "weeklyHours": 38.75,
-      "hoursLabel": "実働7時間45分／週38時間45分",
-      "pay": "月23〜40万円・賞与5か月超＋決算賞与実績",
-      "holidays": 125,
-      "holidaysLabel": "年休125日・有休平均14.1日",
-      "overtime": 28,
-      "overtimeLabel": "総務部門 月28時間",
-      "remote": false,
-      "grade": "B−",
-      "fitScore": 74,
-      "priority": 3,
-      "priorityLabel": "残業確認後",
-      "verified": "2026/11/23掲載継続確認・担当本人の残業は未確認。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://www.nishiku.co.jp/",
-      "jobUrl": "https://recruit.fukuoka-airport.jp/fiac/AE1102859745/CDdetail.htm?from=list",
-      "summary": "仕事内容、勤務地、待遇はトップ級だが、総務部門の残業月28時間が現在条件と衝突。",
-      "tasks": [
-        "社内IT、情報セキュリティ",
-        "Microsoft 365、IT機器管理",
-        "ベンダー調整、社内ヘルプデスク",
-        "総務・人事の一部、社内環境改善"
-      ],
-      "fit": [
-        "専門開発は外注で、社内IT＋業務改善型",
-        "東区奈多で通勤しやすい",
-        "給与、賞与、休日は強い"
-      ],
-      "concerns": [
-        "総務部門の残業月28時間",
-        "ヘルプデスクと総務の対人負荷",
-        "一人情シスに近い広い担当範囲の可能性"
-      ],
-      "checks": [
-        "情報システム担当本人の月平均残業",
-        "担当人数とオンコールの有無",
-        "総務・人事業務の比率"
-      ]
-    },
-    {
-      "id": "job-0041",
-      "rank": 41,
-      "company": "JR九州ビジネスパートナーズ株式会社",
-      "role": "経理・財務（業務効率化・DX）",
-      "area": "博多区",
-      "location": "博多駅前・祇園",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "フルフレックス・標準9:00〜18:00／実働8時間",
-      "pay": "年収450〜550万円",
-      "holidays": 122,
-      "holidaysLabel": "年休122日・完全土日祝",
-      "overtime": 15,
-      "overtimeLabel": "月10〜20時間程度・繁忙期は月40時間の場合あり",
-      "remote": true,
-      "grade": "B",
-      "fitScore": 73,
-      "priority": 3,
-      "priorityLabel": "経理経験次第",
-      "verified": "2026/11/23新着・掲載終了予定 2027/2/21。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://www.jrbp.co.jp/",
-      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016475374/",
-      "summary": "高待遇、フルフレックス、在宅可で、将来は経理業務のDXにも関われる。経理・財務または月次・年次決算の実務経験が必要。",
-      "tasks": [
-        "JR九州グループ各社の会計・税務業務",
-        "月次・四半期・連結決算",
-        "税務相談・申告、会計基準対応",
-        "業務効率化のシステム導入提案"
-      ],
-      "fit": [
-        "経理処理だけでなく標準化・効率化を推進",
-        "フルフレックス、テレワーク可",
-        "博多駅前・祇園で通勤しやすい"
-      ],
-      "concerns": [
-        "経理・財務または月次・年次決算の実務経験が必須",
-        "決算期は残業が月40時間程度に増える場合あり",
-        "DXは将来的な業務で、入社直後の中心は経理"
-      ],
-      "checks": [
-        "経理経験の必須要件",
-        "配属部署の通常月・繁忙月の残業",
-        "DX提案へ移るまでの目安期間"
-      ]
-    },
-    {
-      "id": "job-0042",
-      "rank": 42,
-      "company": "LEAD SAIL",
-      "role": "一般事務・総務",
-      "area": "博多区",
-      "location": "福岡市内",
-      "employment": "正社員",
-      "dailyHours": 7,
-      "weeklyHours": 35,
-      "hoursLabel": "10:00〜18:00・実働7時間／週35時間",
-      "pay": "月23〜35万円＋賞与",
-      "holidays": 125,
-      "holidaysLabel": "年休125日以上・2025年実績130日",
-      "overtime": 20,
-      "overtimeLabel": "固定残業20時間分",
-      "remote": false,
-      "grade": "B−",
-      "fitScore": 72,
-      "priority": 3,
-      "priorityLabel": "実残業確認",
-      "verified": "2026/11/23掲載継続確認・固定残業代3万円。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://leadsail.co.jp/",
-      "jobUrl": "https://jp.indeed.com/viewjob?jk=f9aa8871938b0990",
-      "summary": "表面条件は強いが、7時間勤務に固定残業20時間分が併存。実残業を確認できるまで評価を上げない。",
-      "tasks": [
-        "一般事務、総務",
-        "社内書類・データ管理",
-        "バックオフィス支援"
-      ],
-      "fit": [
-        "週35時間",
-        "年間休日が多い",
-        "月23万円以上＋賞与"
-      ],
-      "concerns": [
-        "固定残業20時間分を含む",
-        "短時間を訴求しながら残業前提の設計",
-        "仕事内容の具体性が不足"
-      ],
-      "checks": [
-        "直近6か月の実残業平均",
-        "固定残業を下回った月の扱い",
-        "具体的な担当業務と人員体制"
-      ]
-    },
-    {
-      "id": "job-0043",
-      "rank": 43,
-      "company": "イワタ工業株式会社",
-      "role": "消防設備事業の一般事務",
-      "area": "東区",
-      "location": "箱崎ふ頭6-7-9",
-      "employment": "正社員",
-      "dailyHours": null,
-      "weeklyHours": null,
-      "hoursLabel": "8:30〜17:30・休憩あり／時短相談可",
-      "pay": "月20.93〜22.54万円＋賞与実績3か月",
-      "holidays": null,
-      "holidaysLabel": "10〜6月は隔週土曜休・2027年6月から年休120日以上予定",
-      "overtime": 10,
-      "overtimeLabel": "月平均約10時間・固定残業10時間分",
-      "remote": false,
-      "grade": "B−",
-      "fitScore": 70,
-      "priority": 3,
-      "priorityLabel": "近さ・時短を優先する場合",
-      "verified": "2026/11/24公開・掲載予定2027/1/18まで。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://www.iwatakk.com/",
-      "jobUrl": "https://www.simplyhired.jp/job/vUKOD4v3RBHqditLTOMmMPfR2SiqnhL6_eagCfwo6VyH3TJYscS_vg",
-      "commute": "東区箱崎ふ頭6-7-9。車通勤可で箱崎ランプから約3分という求人記載。都市高速の出入口には方向制限があるため、出退勤それぞれの経路を確認。",
-      "summary": "東区で車通勤可、未経験から応募でき、時短を相談できる事務。給与水準と2027年6月までの土曜勤務を確認したい。",
-      "tasks": [
-        "売上などのPC入力・伝票整理",
-        "消防設備点検関連の書類作成",
-        "電話対応と社内事務"
-      ],
-      "fit": [
-        "消防設備の維持管理を事務で支える",
-        "車通勤可・転勤なし・時短相談可",
-        "事務未経験から応募可"
-      ],
-      "concerns": [
-        "希望年収に届きにくい月給帯",
-        "10〜6月は隔週土曜勤務。年休120日以上は2027年6月から",
-        "公開求人に休憩の分数の明記なし"
-      ],
-      "checks": [
-        "入社時に設定できる実働・週日数と給与",
-        "普通免許の使用頻度",
-        "最新の年間カレンダーと駐車場利用条件"
-      ]
-    },
-    {
-      "id": "job-0044",
-      "rank": 44,
-      "company": "フィールドアップITN",
-      "role": "一般事務",
-      "area": "博多区",
-      "location": "福岡市内",
-      "employment": "正社員",
-      "dailyHours": 7,
-      "weeklyHours": 35,
-      "hoursLabel": "10:00〜18:00・実働7時間／週35時間",
-      "pay": "月23〜30万円",
-      "holidays": 125,
-      "holidaysLabel": "年休125日",
-      "overtime": 23.5,
-      "overtimeLabel": "固定残業21〜26時間分",
-      "remote": false,
-      "grade": "B−",
-      "fitScore": 70,
-      "priority": 3,
-      "priorityLabel": "実残業確認",
-      "verified": "2026/11/23掲載継続確認・固定残業5〜6万円。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "http://fieldupitn.com/",
-      "jobUrl": "https://en-gage.net/user/search/desc/3841621/",
-      "summary": "Excel・改善志向は合うが、固定残業の大きさが短時間勤務の利点を損なう可能性。",
-      "tasks": [
-        "一般事務",
-        "Excel、PowerPointによる資料作成",
-        "業務改善の提案・支援"
-      ],
-      "fit": [
-        "週35時間",
-        "業務改善を考えられる人を歓迎",
-        "年休125日"
-      ],
-      "concerns": [
-        "固定残業21〜26時間分",
-        "実際の退勤時間が読みづらい",
-        "固定残業の金額が基本給に対して大きい"
-      ],
-      "checks": [
-        "実残業の月平均と分布",
-        "基本給と固定残業代の内訳",
-        "改善業務に使える時間と権限"
-      ]
-    },
-    {
-      "id": "job-0045",
-      "rank": 45,
-      "company": "株式会社創電",
-      "role": "業務推進・営業事務（業務改善ツール導入）",
-      "area": "中央区",
-      "location": "白金2-11-9",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "8:00〜17:00・実働8時間／週40時間",
-      "pay": "年収350〜500万円",
-      "holidays": 128,
-      "holidaysLabel": "年休128日・土日祝",
-      "overtime": 7.5,
-      "overtimeLabel": "月5〜10時間",
-      "remote": false,
-      "grade": "A",
-      "fitScore": 94,
-      "priority": 4,
-      "priorityLabel": "応募締切経過・受付要確認",
-      "verified": "11/27応募締切経過。11/28に掲載ページは確認できたが受付継続は未確認。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
-      "isNew": false,
-      "companyUrl": "https://www.so-den.co.jp/",
-      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016466959/",
-      "commute": "要確認｜中央区白金2-11-9。平尾・薬院駅からの徒歩や乗換を含めると公共交通は30分を超える可能性。車での経路、朝8時着と駐車場の条件を要確認。",
-      "summary": "営業・購買事務をベースに改善ツール導入へ進める。年休128日と残業月5〜10時間が週40時間を補う。",
-      "tasks": [
-        "発注・請求・納期や保守契約の管理",
-        "技術部門の資料・CAD補助",
-        "事務フロー見直しやツール導入",
-        "電話・来客対応"
-      ],
-      "fit": [
-        "Excel・ローコードで現場の業務を整理した経験を説明しやすい",
-        "年休128日、残業月5〜10時間",
-        "受発注・事務の経験があれば応募を検討しやすい"
-      ],
-      "concerns": [
-        "8時始業のため実際の通勤と駐車場を要確認",
-        "事務経験が必須で、外部連絡もある",
-        "改善業務の時間配分は求人票に記載なし"
-      ],
-      "checks": [
-        "応募期限の時刻と選考手続き",
-        "事務作業・改善経験に関する必須要件",
-        "8時到着の通勤、取引先対応と改善業務の比率"
-      ]
-    },
-    {
-      "id": "job-0046",
-      "rank": 46,
-      "company": "NX情報システム株式会社",
-      "role": "社内SE（Power Platform・ローコード）",
-      "area": "博多区",
-      "location": "下呉服町",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "標準9:00〜18:00・フレックス",
-      "pay": "年収約431〜650万円",
-      "holidays": 123,
-      "holidaysLabel": "年休123日・完全土日祝",
-      "overtime": 20,
-      "overtimeLabel": "平均月20時間を年収上限に反映",
-      "remote": true,
       "grade": "B+",
-      "fitScore": 85,
-      "priority": 4,
-      "priorityLabel": "求人リンク取得不可・受付要確認",
-      "verified": "2026/11/23公式採用ページ掲載中。11/29個別リンク取得不可（HTTP 404）、募集継続要確認",
+      "fitScore": 82,
+      "priority": 2,
+      "priorityLabel": "条件付き候補",
+      "verified": "2026/11/23掲載継続確認。11/29個別リンク取得不可（HTTP 400）、募集継続要確認",
       "isNew": false,
-      "companyUrl": "https://www.nx-infosys.com/",
-      "jobUrl": "https://hrmos.co/pages/nxinfosys/jobs/1001_KKI1",
-      "summary": "Power Platform・VBA・UiPathによる業務改善が明記された好求人。ただしWeb開発・上流経験が必須。",
+      "companyUrl": "https://www.youtechq.jp/",
+      "jobUrl": "https://www.froma.com/viewjob/4a62ba2b3d31263b/",
+      "summary": "週40時間だが、月25万円以上・完全土日祝・原則残業なしで総負荷は読みやすい。",
       "tasks": [
-        "小規模システムの企画・設計・開発",
-        "Power Platform、VBA、UiPathによる改善",
-        "導入後の保守・改善提案",
-        "BI分析、クラウドサービス導入支援"
+        "経理事務",
+        "会計・支払関連の事務",
+        "社内書類、データの管理"
       ],
       "fit": [
-        "ローコードと現場改善の方向性が一致",
-        "自社内勤務・フレックス・テレワーク対象",
-        "物流グループの実業をITで支える"
+        "残業が原則なく、予定を立てやすい",
+        "月25〜27万円で給与は悪くない",
+        "バックオフィス経験を積める"
       ],
       "concerns": [
-        "Java等のWeb開発と要件定義経験が必須",
-        "週40時間・残業平均20時間前後",
-        "将来の管理職候補で期待水準が高い"
+        "実働8時間",
+        "経理寄りでDXとの接続が弱い",
+        "仕事内容の詳細とキャリア発展性が要確認"
       ],
       "checks": [
-        "Power Platform実績で開発年数要件を補えるか",
-        "採用枠の経験年数レンジ",
-        "テレワーク頻度とチーム構成"
+        "経理経験の必須度",
+        "繁忙期も残業なしなのか",
+        "業務改善やシステム運用に関われる余地"
       ]
     },
     {
       "id": "job-0047",
-      "rank": 47,
+      "rank": 33,
       "company": "株式会社タイキ",
       "role": "営業事務・経理補助",
       "area": "早良区",
@@ -2267,8 +1597,57 @@
       ]
     },
     {
+      "id": "job-0032",
+      "rank": 34,
+      "company": "株式会社double 福岡支店",
+      "role": "経理・労務事務（業務フロー改善）",
+      "area": "博多区",
+      "location": "博多駅東2-4-30 いわきビル506",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "10:00〜19:00・休憩60分／週40時間",
+      "pay": "月28〜34万円（年336〜408万円、賞与なし）",
+      "holidays": 123,
+      "holidaysLabel": "年休123日・土日祝",
+      "overtime": 15,
+      "overtimeLabel": "月平均15時間・固定残業15時間分",
+      "remote": false,
+      "grade": "B",
+      "fitScore": 80,
+      "priority": 3,
+      "priorityLabel": "条件確認・比較候補",
+      "verified": "ハローワーク求人番号40010-68196761の転載、11/10受付・2027/1/31期限。11/28個別転載と企業採用サイト確認。公式求人票への直接アクセス不可、受付継続要確認。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://double-recruit.jp/",
+      "jobUrl": "https://ricareer.jp/hellowork/40010-68196761/",
+      "commute": "要確認｜博多駅徒歩5分。車通勤可・駐車場なし。通勤経路・所要時間は要確認。",
+      "summary": "飲食店舗などのバックオフィスで数値管理や経理改善に関われる。給与は魅力的だが週40時間と残業月15時間が難点。",
+      "tasks": [
+        "会計データ・請求・入出金管理",
+        "決算補助と経費精算",
+        "店舗の数値集計・経理フロー改善"
+      ],
+      "fit": [
+        "Excelによる数値管理の経験を活かせる",
+        "正社員・土日祝休み",
+        "経理経験や簿記2級は歓迎条件"
+      ],
+      "concerns": [
+        "週40時間かつ月平均残業15時間",
+        "賞与なし・退職金なし",
+        "試用期間3か月は月26.5万円",
+        "在宅勤務の記載なし"
+      ],
+      "checks": [
+        "現在の応募受付と未経験者の選考可否",
+        "提示月給と有給取得実績",
+        "経理改善の比率と残業・対人負荷"
+      ]
+    },
+    {
       "id": "job-0048",
-      "rank": 48,
+      "rank": 35,
       "company": "i-PRO株式会社",
       "role": "社内SE（SAP運用・製造DX）",
       "area": "東区",
@@ -2315,8 +1694,293 @@
       ]
     },
     {
+      "id": "job-0056",
+      "company": "株式会社サニックスホールディングス",
+      "role": "社内SE（アプリ・要件定義）",
+      "area": "博多区",
+      "location": "博多駅東2-1-23",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "8:30〜17:30・実働8時間",
+      "pay": "予定年収430〜540万円",
+      "holidays": 120,
+      "holidaysLabel": "年休120日＋計画有給5日・特別休暇5日で最大130日",
+      "overtime": null,
+      "overtimeLabel": "実残業時間は要確認",
+      "remote": false,
+      "grade": "B+",
+      "fitScore": 80,
+      "priority": 3,
+      "priorityLabel": "経験・残業条件次第",
+      "verified": "doda掲載予定2026/9/17〜12/9、11/10更新。12/1検索で確認、個別ページの再取得は不可のため受付要確認",
+      "isNew": true,
+      "companyUrl": "https://hd.sanix.jp/",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015987153/",
+      "summary": "基幹システム刷新に携われる上流工程の求人。勤務時間と経験要件が判断点。",
+      "tasks": [
+        "ERP・販売管理システムの刷新",
+        "要件整理・外部開発会社との調整"
+      ],
+      "fit": [
+        "業務改善とシステム企画に接続",
+        "年収水準と休暇制度"
+      ],
+      "concerns": [
+        "実働8時間・残業実績不明",
+        "システム導入やベンダー管理等の経験要件"
+      ],
+      "checks": [
+        "応募資格の詳細",
+        "残業と休暇の取得実績",
+        "在宅勤務の適用条件"
+      ],
+      "commute": "博多駅徒歩3分との掲載。通勤時間は要確認。",
+      "rank": 36
+    },
+    {
+      "id": "job-0033",
+      "rank": 37,
+      "company": "株式会社アーリークロス",
+      "role": "企業型DCの金融事務",
+      "area": "中央区",
+      "location": "春吉・天神南",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:00〜18:00・実働8時間／週40時間",
+      "pay": "年収350〜450万円",
+      "holidays": 120,
+      "holidaysLabel": "年休120日・完全土日祝",
+      "overtime": 15,
+      "overtimeLabel": "月平均15時間・固定残業45時間分",
+      "remote": true,
+      "grade": "B",
+      "fitScore": 78,
+      "priority": 3,
+      "priorityLabel": "条件付き",
+      "verified": "掲載 2026/10/1〜2026/12/23・2026/11/24確認。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://www.early-cross.com/",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016075080/",
+      "summary": "未経験から制度運用の専門性を得られ、週2日在宅も可能。顧客対応量と固定残業45時間分の賃金設計は要注意。",
+      "tasks": [
+        "企業型DCの加入・異動・喪失手続き",
+        "申請書類の作成・確認・進捗管理",
+        "関係機関との連絡・調整",
+        "顧客企業からの問い合わせ、制度説明サポート"
+      ],
+      "fit": [
+        "事務・バックオフィス・顧客対応経験から応募可能",
+        "Excel関数、ピボット、クラウド・AIツール経験を歓迎",
+        "週2日在宅により通勤負荷を抑えられる"
+      ],
+      "concerns": [
+        "固定残業45時間分を含む",
+        "顧客企業との直接対応が多く、対人負荷は低くない",
+        "年休120日で上位候補より少ない"
+      ],
+      "checks": [
+        "週2日在宅を利用できる時期",
+        "実残業15時間と固定45時間の理由",
+        "1人あたりの担当社数・問い合わせ件数"
+      ]
+    },
+    {
+      "id": "job-0034",
+      "rank": 38,
+      "company": "ワークスアイディ",
+      "role": "社内SE",
+      "area": "博多区",
+      "location": "博多駅南",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "実働8時間／週40時間",
+      "pay": "年収420〜700万円",
+      "holidays": 120,
+      "holidaysLabel": "年休120日",
+      "overtime": 20,
+      "overtimeLabel": "固定残業20時間分",
+      "remote": true,
+      "grade": "B",
+      "fitScore": 78,
+      "priority": 3,
+      "priorityLabel": "条件確認",
+      "verified": "2026/11/16更新・在宅・時短制度あり。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://worksid.co.jp/",
+      "jobUrl": "https://hrmos.co/pages/worksid/jobs/2294010895475343368",
+      "summary": "社内IT、クラウド、VBAは魅力だが、8時間勤務と固定残業20時間分を慎重に評価。",
+      "tasks": [
+        "社内PC、ITインフラ管理",
+        "クラウド環境の運用",
+        "Excel VBA等の活用",
+        "社内ITサポート"
+      ],
+      "fit": [
+        "業務改善・社内ITの方向性に合う",
+        "年収帯が高い",
+        "在宅・時短の相談余地"
+      ],
+      "concerns": [
+        "固定残業20時間分を含む",
+        "週40時間",
+        "在宅・時短が制度上可能でも採用時に使えるとは限らない"
+      ],
+      "checks": [
+        "実残業の平均と固定残業超過の実績",
+        "時短・在宅を利用できる時期",
+        "配属先と客先常駐の有無"
+      ]
+    },
+    {
+      "id": "job-0035",
+      "rank": 39,
+      "company": "東京会計株式会社 福岡支店",
+      "role": "会計事務（時短正社員）",
+      "area": "中央区",
+      "location": "天神1-2-4",
+      "employment": "正社員",
+      "dailyHours": 5,
+      "weeklyHours": 25,
+      "hoursLabel": "10:00〜16:00・実働5時間／週25時間",
+      "pay": "月18.75〜28.75万円・賞与年1回実績",
+      "holidays": 121,
+      "holidaysLabel": "年休121日・土日祝",
+      "overtime": 0,
+      "overtimeLabel": "残業なしと記載・固定残業10時間分",
+      "remote": false,
+      "grade": "B",
+      "fitScore": 77,
+      "priority": 3,
+      "priorityLabel": "簿記2級・収入次第",
+      "verified": "ハローワーク紹介期限2027/1/31。マイカー通勤不可。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://www.tokyokaikeigroup.com/",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=4001067386561&kjhyoKsNo=&screenId=GECA110020",
+      "commute": "要確認｜中央区天神1-2-4、天神南駅から徒歩2分。10時始業に合わせた経路を確認。マイカー通勤不可。",
+      "summary": "1日5時間の時短正社員。週30〜35時間より短く、生活時間を確保しやすい一方、資格・試用時給・通勤が判断点。",
+      "tasks": [
+        "会計ソフト入力とデータ照合",
+        "書類整理・申告書提出補助",
+        "習熟後に顧問先の月次業務・訪問・年末調整"
+      ],
+      "fit": [
+        "週25時間で年休121日",
+        "資格要件を満たせば会計事務の実務経験は不問",
+        "公益法人や中小企業の会計・運営を支援"
+      ],
+      "concerns": [
+        "日商簿記2級と普通免許が必須",
+        "試用期間6か月は時給1,200〜1,500円",
+        "求人上は残業なしだが固定残業10時間分を含む"
+      ],
+      "checks": [
+        "初年度の総収入と試用後の提示額",
+        "実際の残業と固定残業代の内訳",
+        "天神南までの通勤時間と顧問先訪問の頻度"
+      ]
+    },
+    {
+      "id": "job-0036",
+      "rank": 40,
+      "company": "株式会社シード・コーポレーション",
+      "role": "社内SE（基幹システム刷新）",
+      "area": "中央区",
+      "location": "薬院",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:00〜18:00・実働8時間",
+      "pay": "年収506〜567万円",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・完全土日祝",
+      "overtime": 10,
+      "overtimeLabel": "実残業月10時間・固定残業35時間分",
+      "remote": false,
+      "grade": "B",
+      "fitScore": 77,
+      "priority": 3,
+      "priorityLabel": "固定残業確認",
+      "verified": "再掲載 2026/11/19〜2027/2/17。11/29個別リンク取得不可（HTTP 503）、募集継続要確認",
+      "isNew": false,
+      "companyUrl": "https://seed24.jp/",
+      "jobUrl": "https://www.r-agent.com/viewjob/jkbfe2622ecefe8a43/",
+      "summary": "実残業は月10時間程度で仕事内容も良いが、固定残業35時間分を含む賃金設計は慎重に評価する。",
+      "tasks": [
+        "社内システム・アカウント管理",
+        "ヘルプデスク、トラブル対応",
+        "基幹システム刷新",
+        "ベンダー管理と業務改善"
+      ],
+      "fit": [
+        "自社内で業務理解から改善・上流へ進める",
+        "年休125日、年収500万円超",
+        "開発は外注で、現場とITの橋渡し型"
+      ],
+      "concerns": [
+        "固定残業35時間分を含む",
+        "アプリ開発・運用管理経験が要件",
+        "週40時間"
+      ],
+      "checks": [
+        "固定残業と実残業の直近実績",
+        "応募要件の実務経験年数",
+        "基幹刷新後のキャリアと担当範囲"
+      ]
+    },
+    {
+      "id": "job-0037",
+      "rank": 41,
+      "company": "ミカサ",
+      "role": "施設運営管理",
+      "area": "東区",
+      "location": "名島",
+      "employment": "正社員",
+      "dailyHours": 7.75,
+      "weeklyHours": 38.75,
+      "hoursLabel": "8:30〜17:15・実働7時間45分",
+      "pay": "月23〜30万円",
+      "holidays": 120,
+      "holidaysLabel": "年休120日",
+      "overtime": 12,
+      "overtimeLabel": "要確認",
+      "remote": false,
+      "grade": "B",
+      "fitScore": 77,
+      "priority": 3,
+      "priorityLabel": "対人負荷次第",
+      "verified": "2026/11/23掲載継続確認・未経験可。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://mikasakk.co.jp/",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=4001066794461&kjhyoKsNo=&screenId=GECA110020",
+      "summary": "デスクと現場のバランスは良いが、スタッフ・顧客との調整が多く、顧客・スタッフとの調整頻度が判断点。",
+      "tasks": [
+        "施設スタッフの勤怠管理",
+        "点検スケジュール管理",
+        "現場立会い",
+        "顧客・スタッフとの調整"
+      ],
+      "fit": [
+        "座りっぱなしではなく現場業務がある",
+        "月23〜30万円",
+        "施設運営という実体のある仕事"
+      ],
+      "concerns": [
+        "対人調整が多い",
+        "突発対応の可能性",
+        "年休120日で上位より少ない"
+      ],
+      "checks": [
+        "1日のデスク・現場・対人対応の比率",
+        "突発対応と休日出勤の頻度",
+        "実残業時間"
+      ]
+    },
+    {
       "id": "job-0049",
-      "rank": 49,
+      "rank": 42,
       "company": "Aoie",
       "role": "CADアシスタント",
       "area": "博多区",
@@ -2363,8 +2027,389 @@
       ]
     },
     {
-      "id": "job-0050",
+      "id": "job-0038",
+      "rank": 43,
+      "company": "アーキヤマデ",
+      "role": "営業事務",
+      "area": "博多区",
+      "location": "榎田2-1-12",
+      "employment": "正社員",
+      "dailyHours": 7.5,
+      "weeklyHours": 37.5,
+      "hoursLabel": "9:00〜17:30・実働7.5時間／週37.5時間",
+      "pay": "月19.1〜22.58万円・賞与4か月実績",
+      "holidays": 125,
+      "holidaysLabel": "年休125日",
+      "overtime": 10,
+      "overtimeLabel": "月10時間程度",
+      "remote": false,
+      "grade": "B",
+      "fitScore": 75,
+      "priority": 3,
+      "priorityLabel": "比較候補",
+      "verified": "求人の検索情報は一致。11/25は個別ページの現況を確認できず、受付状況は要確認。11/29個別リンク取得不可（HTTP 503）、募集継続要確認",
+      "isNew": false,
+      "companyUrl": "https://www.a-yamade.co.jp/",
+      "jobUrl": "https://townwork.net/viewjob/jobid_46c206a472f01344/",
+      "summary": "時間と休日は良いが、月給が希望水準を下回る。賞与を含む総年収で判断。",
+      "tasks": [
+        "受発注を含む営業事務",
+        "資料・データ作成",
+        "社内外の連絡、営業支援"
+      ],
+      "fit": [
+        "週37.5時間、年休125日",
+        "賞与4か月実績",
+        "東比恵周辺で通勤しやすい"
+      ],
+      "concerns": [
+        "月給が低め",
+        "営業支援・電話対応の比率",
+        "DX・業務改善との接続が薄い"
+      ],
+      "checks": [
+        "賞与を含む初年度想定年収",
+        "電話・顧客対応の量",
+        "改善提案やシステム運用の機会"
+      ]
+    },
+    {
+      "id": "job-0039",
+      "rank": 44,
+      "company": "新日本製薬株式会社",
+      "role": "社内SE（ローコード・RPA・業務システム）",
+      "area": "中央区",
+      "location": "大手門",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "8:50〜17:50・実働8時間／週40時間",
+      "pay": "年収400〜500万円",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・完全土日祝・有休取得率84.7%",
+      "overtime": 25,
+      "overtimeLabel": "実績記載なし・固定残業25時間分",
+      "remote": false,
+      "grade": "B−",
+      "fitScore": 74,
+      "priority": 3,
+      "priorityLabel": "開発経験次第",
+      "verified": "更新 2026/11/17・掲載終了予定 2027/1/27。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://corporate.shinnihonseiyaku.co.jp/",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016282646/",
+      "summary": "ローコード・ノーコード・RPAと業務改善の方向性は強く一致。システム開発・導入経験の必須要件と実残業が判断点。",
+      "tasks": [
+        "EC・物流・販売管理・会計等の業務システム保守・改善",
+        "SaaS・ローコードによる企画・設計・開発・導入",
+        "ベンダー管理と利用部門の要件整理",
+        "IT投資計画に基づくシステム更改・業務改善"
+      ],
+      "fit": [
+        "Power Automate等のローコード経験と業務改善志向が合う",
+        "年休125日、有休取得率84.7%",
+        "大手門は都市高速利用も検討可能"
+      ],
+      "concerns": [
+        "システム開発または導入プロジェクト経験が必須",
+        "固定残業25時間分を含み実残業が非公開",
+        "利用部門・ベンダーとの調整が多い"
+      ],
+      "checks": [
+        "Power Platform導入経験の評価基準",
+        "月平均の実残業",
+        "内製化チームでの担当範囲と教育体制"
+      ]
+    },
+    {
+      "id": "job-0040",
+      "rank": 45,
+      "company": "西日本空輸",
+      "role": "情報システム・総務",
+      "area": "東区",
+      "location": "奈多",
+      "employment": "正社員",
+      "dailyHours": 7.75,
+      "weeklyHours": 38.75,
+      "hoursLabel": "実働7時間45分／週38時間45分",
+      "pay": "月23〜40万円・賞与5か月超＋決算賞与実績",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・有休平均14.1日",
+      "overtime": 28,
+      "overtimeLabel": "総務部門 月28時間",
+      "remote": false,
+      "grade": "B−",
+      "fitScore": 74,
+      "priority": 3,
+      "priorityLabel": "残業確認後",
+      "verified": "2026/11/23掲載継続確認・担当本人の残業は未確認。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://www.nishiku.co.jp/",
+      "jobUrl": "https://recruit.fukuoka-airport.jp/fiac/AE1102859745/CDdetail.htm?from=list",
+      "summary": "仕事内容、勤務地、待遇はトップ級だが、総務部門の残業月28時間が現在条件と衝突。",
+      "tasks": [
+        "社内IT、情報セキュリティ",
+        "Microsoft 365、IT機器管理",
+        "ベンダー調整、社内ヘルプデスク",
+        "総務・人事の一部、社内環境改善"
+      ],
+      "fit": [
+        "専門開発は外注で、社内IT＋業務改善型",
+        "東区奈多で通勤しやすい",
+        "給与、賞与、休日は強い"
+      ],
+      "concerns": [
+        "総務部門の残業月28時間",
+        "ヘルプデスクと総務の対人負荷",
+        "一人情シスに近い広い担当範囲の可能性"
+      ],
+      "checks": [
+        "情報システム担当本人の月平均残業",
+        "担当人数とオンコールの有無",
+        "総務・人事業務の比率"
+      ]
+    },
+    {
+      "id": "job-0041",
+      "rank": 46,
+      "company": "JR九州ビジネスパートナーズ株式会社",
+      "role": "経理・財務（業務効率化・DX）",
+      "area": "博多区",
+      "location": "博多駅前・祇園",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "フルフレックス・標準9:00〜18:00／実働8時間",
+      "pay": "年収450〜550万円",
+      "holidays": 122,
+      "holidaysLabel": "年休122日・完全土日祝",
+      "overtime": 15,
+      "overtimeLabel": "月10〜20時間程度・繁忙期は月40時間の場合あり",
+      "remote": true,
+      "grade": "B",
+      "fitScore": 73,
+      "priority": 3,
+      "priorityLabel": "経理経験次第",
+      "verified": "2026/11/23新着・掲載終了予定 2027/2/21。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://www.jrbp.co.jp/",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016475374/",
+      "summary": "高待遇、フルフレックス、在宅可で、将来は経理業務のDXにも関われる。経理・財務または月次・年次決算の実務経験が必要。",
+      "tasks": [
+        "JR九州グループ各社の会計・税務業務",
+        "月次・四半期・連結決算",
+        "税務相談・申告、会計基準対応",
+        "業務効率化のシステム導入提案"
+      ],
+      "fit": [
+        "経理処理だけでなく標準化・効率化を推進",
+        "フルフレックス、テレワーク可",
+        "博多駅前・祇園で通勤しやすい"
+      ],
+      "concerns": [
+        "経理・財務または月次・年次決算の実務経験が必須",
+        "決算期は残業が月40時間程度に増える場合あり",
+        "DXは将来的な業務で、入社直後の中心は経理"
+      ],
+      "checks": [
+        "経理経験の必須要件",
+        "配属部署の通常月・繁忙月の残業",
+        "DX提案へ移るまでの目安期間"
+      ]
+    },
+    {
+      "id": "job-0042",
+      "rank": 47,
+      "company": "LEAD SAIL",
+      "role": "一般事務・総務",
+      "area": "博多区",
+      "location": "福岡市内",
+      "employment": "正社員",
+      "dailyHours": 7,
+      "weeklyHours": 35,
+      "hoursLabel": "10:00〜18:00・実働7時間／週35時間",
+      "pay": "月23〜35万円＋賞与",
+      "holidays": 125,
+      "holidaysLabel": "年休125日以上・2025年実績130日",
+      "overtime": 20,
+      "overtimeLabel": "固定残業20時間分",
+      "remote": false,
+      "grade": "B−",
+      "fitScore": 72,
+      "priority": 3,
+      "priorityLabel": "実残業確認",
+      "verified": "2026/11/23掲載継続確認・固定残業代3万円。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://leadsail.co.jp/",
+      "jobUrl": "https://jp.indeed.com/viewjob?jk=f9aa8871938b0990",
+      "summary": "表面条件は強いが、7時間勤務に固定残業20時間分が併存。実残業を確認できるまで評価を上げない。",
+      "tasks": [
+        "一般事務、総務",
+        "社内書類・データ管理",
+        "バックオフィス支援"
+      ],
+      "fit": [
+        "週35時間",
+        "年間休日が多い",
+        "月23万円以上＋賞与"
+      ],
+      "concerns": [
+        "固定残業20時間分を含む",
+        "短時間を訴求しながら残業前提の設計",
+        "仕事内容の具体性が不足"
+      ],
+      "checks": [
+        "直近6か月の実残業平均",
+        "固定残業を下回った月の扱い",
+        "具体的な担当業務と人員体制"
+      ]
+    },
+    {
+      "id": "job-0057",
+      "company": "株式会社ダイショー",
+      "role": "総務・人事",
+      "area": "東区",
+      "location": "松田1-11-17",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "8:30〜17:30・実働8時間、1か月単位変形労働時間制",
+      "pay": "月22.25〜30.01万円・賞与前年4か月",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・土日祝",
+      "overtime": 20,
+      "overtimeLabel": "月平均20時間",
+      "remote": false,
+      "grade": "B-",
+      "fitScore": 72,
+      "priority": 4,
+      "priorityLabel": "残業・対人負荷注意",
+      "verified": "ハローワーク求人票40120-28665061、2026/11/10受付・2027/1/31紹介期限。12/1求人票テキスト確認",
+      "isNew": true,
+      "companyUrl": "https://www.daisho.co.jp/",
+      "jobUrl": "https://ricareer.jp/hellowork/40120-28665061/",
+      "summary": "休日と待遇は比較対象になるが、勤務時間・残業・将来のリーダー業務が懸念。",
+      "tasks": [
+        "給与・勤怠・労務管理",
+        "福利厚生・資産・契約管理",
+        "採用や社内行事の運営"
+      ],
+      "fit": [
+        "年間休日125日",
+        "固定残業代なし・賞与実績あり",
+        "Word・Excelを使用"
+      ],
+      "concerns": [
+        "月平均残業20時間・特別条項あり",
+        "将来のリーダー候補",
+        "普通自動車免許必須"
+      ],
+      "checks": [
+        "担当業務と対人調整の比率",
+        "残業削減・時短の可否",
+        "提示給与と賞与算定"
+      ],
+      "commute": "柚須駅徒歩10分、車通勤可・無料駐車場あり。通勤時間は要確認。",
+      "rank": 48
+    },
+    {
+      "id": "job-0043",
+      "rank": 49,
+      "company": "イワタ工業株式会社",
+      "role": "消防設備事業の一般事務",
+      "area": "東区",
+      "location": "箱崎ふ頭6-7-9",
+      "employment": "正社員",
+      "dailyHours": null,
+      "weeklyHours": null,
+      "hoursLabel": "8:30〜17:30・休憩あり／時短相談可",
+      "pay": "月20.93〜22.54万円＋賞与実績3か月",
+      "holidays": null,
+      "holidaysLabel": "10〜6月は隔週土曜休・2027年6月から年休120日以上予定",
+      "overtime": 10,
+      "overtimeLabel": "月平均約10時間・固定残業10時間分",
+      "remote": false,
+      "grade": "B−",
+      "fitScore": 70,
+      "priority": 3,
+      "priorityLabel": "近さ・時短を優先する場合",
+      "verified": "2026/11/24公開・掲載予定2027/1/18まで。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://www.iwatakk.com/",
+      "jobUrl": "https://www.simplyhired.jp/job/vUKOD4v3RBHqditLTOMmMPfR2SiqnhL6_eagCfwo6VyH3TJYscS_vg",
+      "commute": "東区箱崎ふ頭6-7-9。車通勤可で箱崎ランプから約3分という求人記載。都市高速の出入口には方向制限があるため、出退勤それぞれの経路を確認。",
+      "summary": "東区で車通勤可、未経験から応募でき、時短を相談できる事務。給与水準と2027年6月までの土曜勤務を確認したい。",
+      "tasks": [
+        "売上などのPC入力・伝票整理",
+        "消防設備点検関連の書類作成",
+        "電話対応と社内事務"
+      ],
+      "fit": [
+        "消防設備の維持管理を事務で支える",
+        "車通勤可・転勤なし・時短相談可",
+        "事務未経験から応募可"
+      ],
+      "concerns": [
+        "希望年収に届きにくい月給帯",
+        "10〜6月は隔週土曜勤務。年休120日以上は2027年6月から",
+        "公開求人に休憩の分数の明記なし"
+      ],
+      "checks": [
+        "入社時に設定できる実働・週日数と給与",
+        "普通免許の使用頻度",
+        "最新の年間カレンダーと駐車場利用条件"
+      ]
+    },
+    {
+      "id": "job-0044",
       "rank": 50,
+      "company": "フィールドアップITN",
+      "role": "一般事務",
+      "area": "博多区",
+      "location": "福岡市内",
+      "employment": "正社員",
+      "dailyHours": 7,
+      "weeklyHours": 35,
+      "hoursLabel": "10:00〜18:00・実働7時間／週35時間",
+      "pay": "月23〜30万円",
+      "holidays": 125,
+      "holidaysLabel": "年休125日",
+      "overtime": 23.5,
+      "overtimeLabel": "固定残業21〜26時間分",
+      "remote": false,
+      "grade": "B−",
+      "fitScore": 70,
+      "priority": 3,
+      "priorityLabel": "実残業確認",
+      "verified": "2026/11/23掲載継続確認・固定残業5〜6万円。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "http://fieldupitn.com/",
+      "jobUrl": "https://en-gage.net/user/search/desc/3841621/",
+      "summary": "Excel・改善志向は合うが、固定残業の大きさが短時間勤務の利点を損なう可能性。",
+      "tasks": [
+        "一般事務",
+        "Excel、PowerPointによる資料作成",
+        "業務改善の提案・支援"
+      ],
+      "fit": [
+        "週35時間",
+        "業務改善を考えられる人を歓迎",
+        "年休125日"
+      ],
+      "concerns": [
+        "固定残業21〜26時間分",
+        "実際の退勤時間が読みづらい",
+        "固定残業の金額が基本給に対して大きい"
+      ],
+      "checks": [
+        "実残業の月平均と分布",
+        "基本給と固定残業代の内訳",
+        "改善業務に使える時間と権限"
+      ]
+    },
+    {
+      "id": "job-0050",
+      "rank": 51,
       "company": "株式会社ビーイング",
       "role": "社内DX推進SE",
       "area": "中央区",
@@ -2412,7 +2457,7 @@
     },
     {
       "id": "job-0051",
-      "rank": 51,
+      "rank": 52,
       "company": "株式会社ヌーラボ",
       "role": "情報システム担当",
       "area": "中央区",
@@ -2460,7 +2505,7 @@
     },
     {
       "id": "job-0052",
-      "rank": 52,
+      "rank": 53,
       "company": "福岡国際空港",
       "role": "社内SE",
       "area": "博多区",
@@ -2508,7 +2553,7 @@
     },
     {
       "id": "job-0053",
-      "rank": 53,
+      "rank": 54,
       "company": "学校法人 博多学園",
       "role": "事務職員（総務・経理）",
       "area": "東区",
@@ -2557,7 +2602,7 @@
     },
     {
       "id": "job-0054",
-      "rank": 54,
+      "rank": 55,
       "company": "株式会社産工",
       "role": "経理・総務事務",
       "area": "中央区",
@@ -2605,7 +2650,7 @@
     },
     {
       "id": "job-0055",
-      "rank": 55,
+      "rank": 56,
       "company": "派遣求人（企業名非公開）",
       "role": "ほぼ完全在宅の社内ITサポート",
       "area": "在宅中心",
@@ -2650,6 +2695,54 @@
         "必須経験の具体的な範囲",
         "契約期間・更新上限",
         "貸与端末、在宅手当、出社日の業務"
+      ]
+    },
+    {
+      "id": "job-0029",
+      "rank": 57,
+      "company": "株式会社プラス（富世グループ）",
+      "role": "インハウスWebデザイナー",
+      "area": "博多区",
+      "location": "博多駅東1-16-6",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:00〜18:00・実働8時間／週40時間",
+      "pay": "年収392〜560万円",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・土日祝",
+      "overtime": null,
+      "overtimeLabel": "定時退社推奨、月の実績は記載なし",
+      "remote": false,
+      "grade": "B+",
+      "fitScore": 82,
+      "priority": 2,
+      "priorityLabel": "Web実務・残業次第",
+      "verified": "Indeedの個別求人と雇用主欄を確認（11/25）。11/29個別ページ再取得、受付状況・条件は応募前に再確認",
+      "isNew": false,
+      "companyUrl": "https://plus.1034.co.jp/company.html",
+      "jobUrl": "https://jp.indeed.com/viewjob?jk=1417ac35666c95cf",
+      "commute": "博多区博多駅東1-16-6。博多駅から徒歩約7分。駅までの徒歩・待ち時間を含めた所要時間を要確認。",
+      "summary": "グループ内のWebサイトや販促物を作る正社員。デザイン経験を活かす候補で、Webの実務範囲と残業実績を確認したい。",
+      "tasks": [
+        "グループのLP・Webサイトの構成とデザイン",
+        "SNS画像・バナー・チラシ制作",
+        "AIツールによる素材制作や作業の効率化"
+      ],
+      "fit": [
+        "年休125日、年収下限392万円",
+        "Webと紙の両方を扱い、制作を効率化する余地がある",
+        "活動先がグループ内の事業中心"
+      ],
+      "concerns": [
+        "Webデザイン実務3年以上が目安でポートフォリオ提出必須",
+        "Photoshop・Illustrator等のWeb制作経験が必要",
+        "残業実績の具体的な数字が非公開"
+      ],
+      "checks": [
+        "異分野のデザイン経験の評価基準",
+        "制作チームの通常月・繁忙月の残業",
+        "グループ各社との打合せ頻度"
       ]
     }
   ]
