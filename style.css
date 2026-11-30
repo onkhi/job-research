@@ -700,3 +700,5 @@
     }
   
 .manager-panel{margin-bottom:16px;padding:16px}.manager-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.public-warning{font-size:.85rem;color:var(--warn);margin:8px 0}.job-manager{margin:8px 0}.favorite-toggle{min-width:44px;font-size:1.35rem;line-height:1}.favorite-toggle.selected{color:#9b5e0a;background:var(--accent-soft)}.job-memo{display:block;width:100%;min-height:90px;resize:vertical}#auth-dialog{max-width:min(92vw,480px);border:1px solid var(--line);border-radius:var(--radius-md)}#auth-dialog input{width:100%}[hidden]{display:none!important}button:disabled{opacity:.6;cursor:default}#sync-status{font-size:.85rem;color:var(--ink-soft)}
+
+.delete-job{color:var(--risk);border-color:var(--risk)}.delete-job:hover:not(:disabled){background:var(--risk-soft)}#auth-message{color:var(--ink-soft);font-size:.9rem}.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
