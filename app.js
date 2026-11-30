@@ -1,6 +1,7 @@
 "use strict";
 (async function(){
-const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)throw new Error("求人データを取得できません");const report=await response.json();const jobs=report.jobs;if(!Array.isArray(jobs)||new Set(jobs.map(j=>j.id)).size!==jobs.length||jobs.some(j=>typeof j.id!=="string"||!/^job-[A-Za-z0-9-]+$/.test(j.id)))throw new Error("求人IDが不正です");
+const remotePage=document.body.dataset.page==="remote";
+const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:"no-store"});if(!response.ok)throw new Error("求人データを取得できません");const report=await response.json();const jobs=report.jobs;if(!Array.isArray(jobs)||new Set(jobs.map(j=>j.id)).size!==jobs.length||jobs.some(j=>typeof j.id!=="string"||!/^job-[A-Za-z0-9-]+$/.test(j.id)))throw new Error("求人IDが不正です");
 
     const state = {
       search: "", area: "all", employment: "all", maxHours: Infinity, newOnly: false,
@@ -24,7 +25,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
 
     const api = "https://api.github.com/repos/onkhi/job-research/contents/user_data.json";
     const branch = "main";
-    const production = location.origin === "https://onkhi.github.io" && /^\/job-research\/(?:index\.html)?$/.test(location.pathname);
+    const production = location.origin === "https://onkhi.github.io" && /^\/job-research\/(?:index\.html|remote\.html)?$/.test(location.pathname);
     const status = document.querySelector("#sync-status");
     const statuses = ["","検討中","応募済","面接","内定","見送り"];
     const validIds = new Set(jobs.map(j=>j.id));
@@ -190,7 +191,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
     }
 
     function searchable(job) {
-      return [job.company, job.role, job.area, job.additionalArea, job.location, job.employment, job.pay, job.summary, job.commute,
+      return [job.company, job.role, job.area, job.additionalArea, job.location, job.employment, job.pay, job.summary, job.commute, job.remotePolicy, job.remoteEvidence,
         ...job.tasks, ...job.fit, ...job.concerns].join(" ").toLocaleLowerCase("ja");
     }
 
@@ -250,6 +251,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
               <span class="tag">${escapeHTML(job.employment)}</span>
               <span class="tag">${escapeHTML(job.area)}</span>
               ${statusTag(job)}
+              ${job.fullRemote===true?'<span class="tag remote-tag">完全在宅</span>':""}
               ${job.commute?.includes("要確認") ? '<span class="tag warn">通勤要確認</span>' : ""}
               ${riskTag(job)}
               ${job.verified.includes("未確認") || job.verified.includes("要") ? '<span class="tag warn">要確認項目あり</span>' : ""}
@@ -262,6 +264,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
               <div class="job-stat"><dt>休日</dt><dd>${escapeHTML(job.holidaysLabel)}</dd></div>
               <div class="job-stat"><dt>残業</dt><dd>${escapeHTML(job.overtimeLabel)}</dd></div>
             </dl>
+            ${job.remotePolicy?`<p class="remote-policy"><strong>在宅条件：</strong>${escapeHTML(job.remotePolicy)}</p>`:""}
             <p class="card-summary">${escapeHTML(job.summary)}</p>
             <p class="concern"><strong>主な懸念：</strong>${escapeHTML(job.concerns[0])}</p>
           </div>
@@ -277,7 +280,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
         <tr>
           <td>${job.closed ? "—" : escapeHTML(job.rank)}</td>
           <td><strong>${escapeHTML(job.role)}</strong><small>${escapeHTML(job.company)}</small>${statusTag(job)}${controls(job)}${linksTemplate(job)}</td>
-          <td>${escapeHTML(job.location)}<small>${escapeHTML(job.area)}</small></td>
+          <td>${escapeHTML(job.location)}<small>${escapeHTML(job.area)}</small>${job.remotePolicy?`<small>${escapeHTML(job.remotePolicy)}</small>`:""}</td>
           <td>${escapeHTML(job.hoursLabel)}</td>
           <td>${escapeHTML(job.pay)}</td>
           <td>${escapeHTML(job.holidaysLabel)}</td>
@@ -328,6 +331,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
           <div class="detail-kpi"><span>応募優先度</span><strong>${escapeHTML(job.priorityLabel)}</strong></div>
         </div>
         <div class="priority-callout"><strong>この求人の位置づけ</strong><p>${escapeHTML(job.summary)}</p></div>
+        ${job.remotePolicy ? `<section class="detail-section"><h3>フルリモートの条件</h3><p>${escapeHTML(job.remotePolicy)}</p><p>${escapeHTML(job.remoteEvidence||"詳細は求人票で確認")}</p></section>`:""}
         ${job.commute ? `<section class="detail-section"><h3>通勤・アクセス</h3><p>${escapeHTML(job.commute)}</p></section>` : ""}
         <section class="detail-section"><h3>主な仕事内容</h3>${listHTML(job.tasks)}</section>
         <section class="detail-section"><h3>合う理由</h3>${listHTML(job.fit)}</section>
@@ -380,9 +384,11 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
       document.querySelector("#job-total").textContent=visible.length+"件";
       document.querySelector("#jobs-title").textContent="求人"+visible.length+"件を比較";
       document.querySelector("#job-summary").textContent="今回追加"+newCount+"件・掲載終了"+visible.filter(j=>j.closed).length+"件・削除"+(jobs.length-visible.length)+"件";
-      document.querySelector("#research-date").textContent="調査基準日："+report.updatedAt;
-      document.querySelector("#research-eyebrow").textContent="FUKUOKA JOB RESEARCH / "+report.updatedAt.replaceAll("-",".");
-      document.querySelector("#research-lead").textContent="福岡市東区・博多区・糟屋郡と周辺の通勤可能エリアの求人を比較。今回の追加は"+newCount+"件です。";
+      document.querySelector("#research-date").textContent="調査基準日："+(report.updatedAt||"初回調査前");
+      document.querySelector("#research-eyebrow").textContent=(remotePage?"REMOTE JOB RESEARCH":"FUKUOKA JOB RESEARCH")+" / "+(report.updatedAt?report.updatedAt.replaceAll("-","."):"初回調査前");
+      document.querySelector("#research-lead").textContent=(remotePage?"福岡から勤務でき、原則出社不要の全国のフルリモート求人を比較。":"福岡市東区・博多区・糟屋郡と周辺の通勤可能エリアの求人を比較。")+(remotePage&&!report.updatedAt?"初回調査後に求人が表示されます。":"今回の追加は"+newCount+"件です。");
+      const count=document.querySelector("#candidate-count");if(count)count.textContent=Math.min(active.length,15)+"件";
+      const empty=document.querySelector("#empty-state p");if(remotePage&&empty)empty.textContent=!report.updatedAt?"初回の定期調査で求人を追加します。":"条件を一つ緩めるか、「条件を解除」を押してください。";
       document.querySelector("#first-wave").replaceChildren(...active.sort((a,b)=>a.rank-b.rank).slice(0,15).map(j=>{const el=document.createElement("div");el.className="first-wave-item";const name=document.createElement("strong");name.textContent=j.company;const note=document.createElement("span");note.textContent=j.priorityLabel;el.append(name,note);return el;}));
       els.sevenHourCount.textContent=active.filter(j=>j.dailyHours===7).length+"件";
     }
