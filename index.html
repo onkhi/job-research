@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#173f3a">
   <title>福岡市東部・周辺エリア｜求人比較レポート</title>
   <link rel="stylesheet" href="./style.css">
@@ -104,7 +106,7 @@
 
         <section class="panel manager-panel" aria-label="個人データ同期">
 <h3>求人管理・同期</h3><p class="public-warning">お気に入り・応募状況・メモは公開されます。氏名、年齢、自宅住所、連絡先、健康情報、認証情報は入力しないでください。</p>
-<div class="manager-row"><button class="button" id="connect" type="button">編集モードに接続</button><button class="button" id="disconnect" type="button" hidden>切断</button><button class="button" id="refresh-user" type="button">同期</button><button class="button" id="export-user" type="button">JSON出力</button><label class="button" id="import-label" hidden>JSON取込<input id="import-user" type="file" accept=".json,application/json" hidden></label></div><p id="sync-status" role="status" aria-live="polite">閲覧専用</p>
+<div class="manager-row"><button class="button" id="connect" type="button">編集モードに接続</button><button class="button" id="disconnect" type="button" hidden>切断</button><button class="button" id="refresh-user" type="button">同期</button><button class="button" id="export-user" type="button">JSON出力</button><label class="button" id="import-label" hidden>JSON取込<input id="import-user" type="file" accept=".json,application/json" class="visually-hidden"></label></div><p id="sync-status" role="status" aria-live="polite">閲覧専用</p>
 </section>
 <dialog id="auth-dialog"><form id="auth-form" class="manager-panel"><h3>GitHub編集認証</h3><label for="pat">Personal access token</label><input class="control" id="pat" type="password" required autocomplete="off" autocapitalize="none" spellcheck="false"><p>トークンはこのページのメモリ内にのみ保持します。再読み込み時は再入力が必要です。</p><div class="manager-row"><button class="button" type="submit">接続</button><button class="button" id="auth-cancel" type="button">キャンセル</button></div></form></dialog>
 <div class="toolbar" aria-label="求人の絞り込みと並び替え">
