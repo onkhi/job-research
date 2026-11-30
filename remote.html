@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#173f3a">
+  <title>全国フルリモート｜求人比較レポート</title>
+  <link rel="stylesheet" href="./style.css?v=3">
+</head>
+<body data-page="remote">
+  <a class="skip-link" href="#jobs">求人一覧へ移動</a>
+
+  <nav class="page-nav" aria-label="求人ページ"><div class="wrap page-nav-inner"><a href="./index.html">福岡・通勤圏</a><a href="./remote.html" aria-current="page">全国フルリモート</a></div></nav>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" id="research-eyebrow">REMOTE JOB RESEARCH / 初回調査前</p>
+        <h1>場所に縛られず、働く時間と仕事内容で選ぶ。</h1>
+        <p class="hero-lead" id="research-lead">福岡から勤務できる全国のフルリモート求人を比較します。</p>
+      </div>
+      <dl class="hero-meta">
+        <div class="hero-meta-row"><dt>勤務条件</dt><dd>全国・福岡から在宅勤務可</dd></div>
+        <div class="hero-meta-row"><dt>第一条件</dt><dd>週30〜35時間が理想</dd></div>
+        <div class="hero-meta-row"><dt>重視する仕事</dt><dd>業務改善・DX・社内IT</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="summary-grid" aria-label="調査概要">
+        <article class="metric">
+          <p class="metric-label">比較した求人</p>
+          <p class="metric-value" id="job-total">—</p>
+          <p class="metric-note" id="job-summary"></p>
+        </article>
+        <article class="metric">
+          <p class="metric-label">第一陣の応募候補</p>
+          <p class="metric-value" id="candidate-count">—</p>
+          <p class="metric-note">現実性・条件・キャリアのバランスで選定</p>
+        </article>
+        <article class="metric">
+          <p class="metric-label">実働7時間</p>
+          <p class="metric-value" id="seven-hour-count">—</p>
+          <p class="metric-note">ただし固定残業の設定は求人ごとに要確認</p>
+        </article>
+        <article class="metric">
+          <p class="metric-label">年収の目安</p>
+          <p class="metric-value">350万以上</p>
+          <p class="metric-note">短時間勤務とのバランスを評価</p>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="decision-title">
+        <div class="section-head">
+          <div>
+            <h2 id="decision-title">先に結論</h2>
+            <p class="section-copy">通勤のない働き方でも、実働時間・残業・会議頻度・給与・仕事内容を総合評価します。</p>
+          </div>
+        </div>
+        <div class="decision-panel">
+          <article class="panel">
+            <h3>先に確認したい求人（最大15件）</h3>
+            <p>最新のおすすめ順で上位15件を表示します。</p>
+            <div class="first-wave" id="first-wave" aria-label="第一陣の応募候補"></div>
+          </article>
+          <article class="panel">
+            <h3>狙うべき3ルート</h3>
+            <ul class="route-list">
+              <li><strong>短時間のバックオフィス</strong><br>生活余力を最優先し、提示給与と固定残業を厳しく確認</li>
+              <li><strong>リモートのデータ・運用支援</strong><br>データ集計、社内ツール管理、業務運用の改善を重視</li>
+              <li><strong>ローコードDX・社内IT</strong><br>Power Automate、SharePoint Lists、Excel改善を横展開</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="criteria-title">
+        <div class="section-head">
+          <div>
+            <h2 id="criteria-title">今回の評価条件</h2>
+            <p class="section-copy">最新条件を基準に、短時間・高年収の見た目だけでなく、仕事の意味、対人負荷、応募可能性も評価しました。</p>
+          </div>
+        </div>
+        <div class="panel">
+          <ul class="criteria-list">
+            <li><strong>雇用：</strong>正社員を第一優先。非正規は時給1,800円級でキャリア形成上の利点が大きいものに限定。</li>
+            <li><strong>時間：</strong>週30〜35時間が理想、36時間前後まで高評価。週40時間は年休120〜125日以上・低残業・在宅などの補完条件を要求。</li>
+            <li><strong>収入：</strong>年収350万円前後以上を中心に検討。ただし短時間勤務なら給与とのバランスで評価。</li>
+            <li><strong>仕事内容：</strong>営業専業を避け、業務改善・DX・情シス・データ・事務・デザインとの接続を重視。</li>
+            <li><strong>負荷：</strong>不特定多数への接客や強い顧客折衝を避け、長期就業しやすさと仕事内容の実質的な意味を確認。</li>
+            <li><strong>フルリモート：</strong>福岡在住で応募・勤務可能か、入社時研修・定例出社・必須出張の有無を個別求人票で確認。単なる在宅可・ハイブリッドは対象外。地域制限・勤務時間帯・機材・会議頻度も確認。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="jobs" aria-labelledby="jobs-title">
+        <div class="section-head">
+          <div>
+            <h2 id="jobs-title">フルリモート求人を比較</h2>
+            <p class="section-copy">条件で絞り込み、カードまたは一覧表で比較できます。「詳細を見る」から仕事内容、適合理由、懸念点、応募前の確認事項を確認できます。</p>
+          </div>
+        </div>
+
+        <section class="panel manager-panel" aria-label="個人データ同期">
+<h3>求人管理・同期</h3><p class="section-copy">☆・削除ボタンからも編集モードに接続できます。削除した求人は今後の調査対象から除外します。</p><p class="public-warning">お気に入り・応募状況・メモは公開されます。氏名、年齢、自宅住所、連絡先、健康情報、認証情報は入力しないでください。</p>
+<div class="manager-row"><button class="button" id="connect" type="button">編集モードに接続</button><button class="button" id="disconnect" type="button" hidden>切断</button><button class="button" id="refresh-user" type="button">同期</button><button class="button" id="export-user" type="button">JSON出力</button><label class="button" id="import-label" hidden>JSON取込<input id="import-user" type="file" accept=".json,application/json" class="visually-hidden"></label></div><p id="sync-status" role="status" aria-live="polite">閲覧専用</p>
+</section>
+<dialog id="auth-dialog"><form id="auth-form" class="manager-panel"><h3>GitHub編集認証</h3><p id="auth-message" role="status" aria-live="polite"></p><label for="pat">Personal access token</label><input class="control" id="pat" type="password" required autocomplete="off" autocapitalize="none" spellcheck="false"><p>トークンはこのページのメモリ内にのみ保持します。再読み込み時は再入力が必要です。</p><div class="manager-row"><button class="button" type="submit">接続</button><button class="button" id="auth-cancel" type="button">キャンセル</button></div></form></dialog>
+<div class="toolbar" aria-label="求人の絞り込みと並び替え">
+          <div class="filter-grid">
+            <div class="field">
+              <label for="search">キーワード</label>
+              <input class="control" id="search" type="search" placeholder="例：Power Automate、データ分析、UI/UX、事務">
+            </div>
+            <div class="field" hidden><label for="area">エリア</label><select class="control" id="area"><option value="all">すべて</option></select></div>
+            <div class="field">
+              <label for="employment">雇用形態</label>
+              <select class="control" id="employment">
+                <option value="all">すべて</option>
+                <option value="正社員">正社員</option>
+                <option value="派遣">派遣</option><option value="契約社員">契約社員</option><option value="パート">パート</option><option value="業務委託">業務委託</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="hours">週の所定時間</label>
+              <select class="control" id="hours">
+                <option value="all">指定なし</option>
+                <option value="35">35時間以下</option>
+                <option value="36">36時間以下</option>
+                <option value="37.5">37.5時間以下</option>
+                <option value="39">39時間以下</option>
+                <option value="40">40時間以下</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="holidays">年間休日</label>
+              <select class="control" id="holidays">
+                <option value="0">指定なし</option>
+                <option value="120">120日以上</option>
+                <option value="125">125日以上</option>
+              </select>
+            </div>
+          </div>
+          <div class="toolbar-bottom">
+            <p class="result-count" id="result-count" aria-live="polite"><strong>—</strong>件を表示</p>
+            <div class="button-row">
+              <select class="control" id="sort" aria-label="並び替え">
+                <option value="rank">おすすめ順</option>
+                <option value="fit">適合度が高い順</option>
+                <option value="hours">週の時間が短い順</option>
+                <option value="holidays">年間休日が多い順</option>
+                <option value="overtime">残業が少ない順</option>
+              </select>
+              <button class="button active" id="card-view" type="button" aria-pressed="true">カード</button>
+              <button class="button" id="table-view" type="button" aria-pressed="false">一覧表</button>
+              <button class="button" id="new-only" type="button" aria-pressed="false">NEWのみ</button>
+              <select class="control" id="user-filter" aria-label="求人管理フィルター"><option value="all">通常表示</option><option value="favorite">★ お気に入り</option><option value="unread">未閲覧</option><option value="hidden">非表示</option><option value="closed">掲載終了</option><option value="excluded">削除済み</option></select><button class="button ghost" id="reset" type="button">条件を解除</button>
+              <button class="button ghost" id="print" type="button">印刷</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="job-grid" id="job-grid"></div>
+        <div class="table-wrap" id="table-wrap" tabindex="0" aria-label="求人比較表">
+          <table>
+            <thead>
+              <tr>
+                <th>順位</th>
+                <th>企業・職種</th>
+                <th>在宅条件</th>
+                <th>時間</th>
+                <th>給与</th>
+                <th>休日</th>
+                <th>残業</th>
+                <th>適合度</th>
+                <th>懸念点</th>
+                <th>詳細</th>
+              </tr>
+            </thead>
+            <tbody id="job-table-body"></tbody>
+          </table>
+        </div>
+        <div class="empty" id="empty-state">
+          <strong>該当する求人がありません</strong>
+          <p>初回の定期調査で求人を追加します。</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="reading-title">
+        <div class="section-head">
+          <div>
+            <h2 id="reading-title">表の読み方</h2>
+            <p class="section-copy">評価は「良い会社の順位」ではなく、本レポートの評価基準に基づく相対評価です。</p>
+          </div>
+        </div>
+        <div class="notes-grid">
+          <article class="note-card">
+            <h3>A+〜A−</h3>
+            <p>第一陣または有力候補。条件・仕事内容・現実性のどれかが明確に強い求人です。</p>
+          </article>
+          <article class="note-card">
+            <h3>B+〜B−</h3>
+            <p>条件付き候補。給与、固定残業、応募要件、対人負荷などを確認してから判断します。</p>
+          </article>
+          <article class="note-card">
+            <h3>C+・挑戦枠</h3>
+            <p>高待遇でも応募資格や就業条件のハードルがあります。今後の比較参考枠として扱います。</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="job-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-head">
+        <div>
+          <h2 id="dialog-title"></h2>
+          <p id="dialog-subtitle"></p>
+        </div>
+        <button class="close-button" type="button" id="dialog-close" aria-label="詳細を閉じる">×</button>
+      </div>
+      <div class="dialog-body" id="dialog-body"></div>
+    </div>
+  </dialog>
+
+  <footer>
+    <div class="wrap">
+      <p><strong id="research-date">調査基準日：—</strong>　NEWは今回レポートに追加した求人です。各求人の掲載状況・条件はリンク先で確認できます。</p>
+      <p>年収モデル、賞与、残業時間、在宅制度は適用条件によって変わります。本資料は意思決定の補助を目的とし、採用や条件を保証するものではありません。</p>
+    </div>
+  </footer>
+
+  <script src="./app.js?v=3" defer></script>
+</body>
+</html>
