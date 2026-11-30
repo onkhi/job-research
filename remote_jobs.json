@@ -1,4 +1,455 @@
 {
-  "updatedAt": null,
-  "jobs": []
+  "updatedAt": "2026-12-01",
+  "jobs": [
+    {
+      "id": "job-remote-0001",
+      "rank": 1,
+      "area": "全国",
+      "location": "全国・在宅",
+      "employment": "正社員",
+      "dailyHours": null,
+      "weeklyHours": null,
+      "hoursLabel": "時短勤務制度あり・所定時間要確認",
+      "holidays": null,
+      "holidaysLabel": "年間休日数要確認",
+      "overtime": null,
+      "overtimeLabel": "固定残業10時間分・実残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "A",
+      "priorityLabel": "優先・条件確認",
+      "isNew": true,
+      "verified": "2026/12/1 engage個別求人の検索取得情報（12/1）。完全在宅・時短制度の記載。直接ページ取得不可。",
+      "company": "株式会社G.C FACTORY",
+      "role": "AI活用リーガルオペレーション（法務アシスタント）",
+      "pay": "年収320〜420万円",
+      "fitScore": 90,
+      "priority": 1,
+      "companyUrl": "",
+      "jobUrl": "https://en-gage.net/gcf_saiyo1/work_18446923/?via_recruit_page=1",
+      "remotePolicy": "完全在宅の募集。研修方法は要確認。",
+      "remoteEvidence": "engage個別求人の検索取得情報（12/1）。完全在宅・時短制度の記載。直接ページ取得不可。",
+      "summary": "AIを活用した法務アシスタント。未経験可で時短制度がある。",
+      "tasks": [
+        "AIによる法務業務の補助",
+        "法務資料の整理"
+      ],
+      "fit": [
+        "未経験応募可",
+        "時短制度",
+        "情報整理・AI活用"
+      ],
+      "concerns": [
+        "所定時間と具体的業務の詳細要確認",
+        "年収下限320万円"
+      ],
+      "checks": [
+        "時短正社員の条件",
+        "研修・出社義務なしの確認",
+        "会議頻度"
+      ]
+    },
+    {
+      "id": "job-remote-0002",
+      "rank": 2,
+      "area": "全国",
+      "location": "全国・在宅",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9〜18時・実働8時間",
+      "holidays": null,
+      "holidaysLabel": "土日祝休み・年間休日数要確認",
+      "overtime": null,
+      "overtimeLabel": "実残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "A-",
+      "priorityLabel": "優先・条件確認",
+      "isNew": true,
+      "verified": "2026/12/1 doda個別求人と一覧の検索取得情報（12/1）。全国応募可・本社と取引先への出社不要。直接取得不可。",
+      "company": "合同会社YAT",
+      "role": "一般事務",
+      "pay": "年収350〜490万円・月25万円〜",
+      "fitScore": 85,
+      "priority": 1,
+      "companyUrl": "",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016230348/",
+      "remotePolicy": "国内全国から勤務可、出社不要。",
+      "remoteEvidence": "doda個別求人と一覧の検索取得情報（12/1）。全国応募可・本社と取引先への出社不要。直接取得不可。",
+      "summary": "制作会社の一般事務。学歴・経験不問。",
+      "tasks": [
+        "事務処理",
+        "制作会社の業務支援"
+      ],
+      "fit": [
+        "未経験可",
+        "年収350万円以上",
+        "完全在宅"
+      ],
+      "concerns": [
+        "週40時間",
+        "残業・休日数・業務詳細は確認が必要"
+      ],
+      "checks": [
+        "時間短縮可否",
+        "研修方法",
+        "採用主体と実際の業務・給与内訳"
+      ]
+    },
+    {
+      "id": "job-remote-0003",
+      "rank": 3,
+      "area": "全国",
+      "location": "全国・在宅",
+      "employment": "正社員",
+      "dailyHours": null,
+      "weeklyHours": null,
+      "hoursLabel": "所定労働時間要確認",
+      "holidays": 120,
+      "holidaysLabel": "年休120日以上・土日祝",
+      "overtime": null,
+      "overtimeLabel": "実残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "B+",
+      "priorityLabel": "経験条件次第",
+      "isNew": true,
+      "verified": "2026/12/1 Green個別求人本文・勤務地欄（12/1取得、検索結果と照合）。研修から在宅完結。",
+      "company": "株式会社時空テクノロジーズ",
+      "role": "事務・バックオフィス担当",
+      "pay": "年収350〜600万円・月27万円〜",
+      "fitScore": 82,
+      "priority": 2,
+      "companyUrl": "https://ziku-tech.com/",
+      "jobUrl": "https://www.green-japan.com/company/10528/job/305616",
+      "remotePolicy": "研修期間も出社不要、福岡県を含む全国。希望出社は任意。",
+      "remoteEvidence": "Green個別求人本文・勤務地欄（12/1取得、検索結果と照合）。研修から在宅完結。",
+      "summary": "AI議事録サービスのバックオフィス。担当範囲が広い。",
+      "tasks": [
+        "契約関連書類の確認",
+        "機器出荷手配",
+        "自治体入札・資格申請補助"
+      ],
+      "fit": [
+        "研修から完全在宅",
+        "AI・DX関連事業",
+        "業務改善に接続"
+      ],
+      "concerns": [
+        "営業事務等の実務経験3年以上の記載あり",
+        "顧客支援との兼務可能性",
+        "所定時間不明"
+      ],
+      "checks": [
+        "経験要件の柔軟性",
+        "正社員での条件",
+        "勤務時間・顧客折衝の割合"
+      ]
+    },
+    {
+      "id": "job-remote-0004",
+      "rank": 4,
+      "area": "全国",
+      "location": "全国・在宅",
+      "employment": "正社員",
+      "dailyHours": null,
+      "weeklyHours": null,
+      "hoursLabel": "所定労働時間要確認",
+      "holidays": null,
+      "holidaysLabel": "年間休日数要確認",
+      "overtime": null,
+      "overtimeLabel": "実残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "B",
+      "priorityLabel": "経験条件次第",
+      "isNew": true,
+      "verified": "2026/12/1 HERP Career個別求人および企業求人一覧の検索取得情報（12/1）。正社員・フルリモート。直接取得不可。",
+      "company": "株式会社kubellパートナー",
+      "role": "タクシタ事業 SL候補（経理・労務・事務）",
+      "pay": "年収354〜618万円",
+      "fitScore": 78,
+      "priority": 2,
+      "companyUrl": "https://career.kubell-partner.com/taxita/",
+      "jobUrl": "https://herp.careers/careers/companies/kbpinc/jobs/01a08447-862c-7124-892b-5777257131b8",
+      "remotePolicy": "フルリモート勤務。詳細な出社・研修規定は確認。",
+      "remoteEvidence": "HERP Career個別求人および企業求人一覧の検索取得情報（12/1）。正社員・フルリモート。直接取得不可。",
+      "summary": "オンラインBPOで事務領域のリーダー候補として業務改善を担う。",
+      "tasks": [
+        "バックオフィス業務支援",
+        "業務フロー・マニュアル整備",
+        "チーム業務の運用"
+      ],
+      "fit": [
+        "業務改善・仕組み化経験が歓迎",
+        "年収水準",
+        "テキストコミュニケーション"
+      ],
+      "concerns": [
+        "経理・労務・事務の実務経験目安2年以上",
+        "リーダー業務と顧客調整",
+        "勤務時間不明"
+      ],
+      "checks": [
+        "実務経験要件",
+        "出社と研修規定",
+        "会議・顧客対応量"
+      ]
+    },
+    {
+      "id": "job-remote-0005",
+      "rank": 5,
+      "area": "全国",
+      "location": "全国・在宅",
+      "employment": "正社員",
+      "dailyHours": 7,
+      "weeklyHours": 35,
+      "hoursLabel": "実働7時間・週35時間（週5日換算）",
+      "holidays": null,
+      "holidaysLabel": "休日数要確認",
+      "overtime": null,
+      "overtimeLabel": "固定残業30時間分の記載あり・実残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "B",
+      "priorityLabel": "経験条件次第",
+      "isNew": true,
+      "verified": "2026/12/1 公式採用ページとリクナビNEXT個別求人の検索取得情報（12/1）。出社なしの記載。直接取得不可。",
+      "company": "税理士法人クレフティ",
+      "role": "会計入力・決算書・税務申告書作成",
+      "pay": "月30万円以上",
+      "fitScore": 76,
+      "priority": 2,
+      "companyUrl": "https://crefty.jp/recruit",
+      "jobUrl": "https://next.rikunabi.com/viewjob/jk365aba49fdc4e0f9/",
+      "remotePolicy": "完全在宅、全国から勤務可能・出社なし。",
+      "remoteEvidence": "公式採用ページとリクナビNEXT個別求人の検索取得情報（12/1）。出社なしの記載。直接取得不可。",
+      "summary": "実働7時間と給与が魅力。会計・税務の実務能力が必要な専門職。",
+      "tasks": [
+        "会計入力",
+        "月次決算・試算表作成",
+        "税務申告書作成"
+      ],
+      "fit": [
+        "実働7時間",
+        "月30万円以上",
+        "AIによる会計作業の効率化"
+      ],
+      "concerns": [
+        "税務・会計経験の要件",
+        "固定残業30時間分",
+        "繁忙期の負荷"
+      ],
+      "checks": [
+        "経験要件と資格",
+        "実残業時間",
+        "休日・研修条件"
+      ]
+    },
+    {
+      "id": "job-remote-0006",
+      "rank": 6,
+      "area": "全国",
+      "location": "全国・在宅",
+      "employment": "正社員",
+      "dailyHours": null,
+      "weeklyHours": null,
+      "hoursLabel": "所定労働時間要確認",
+      "holidays": null,
+      "holidaysLabel": "年間休日数要確認",
+      "overtime": null,
+      "overtimeLabel": "実残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "B-",
+      "priorityLabel": "条件付き候補",
+      "isNew": true,
+      "verified": "2026/12/1 ハローワーク求人番号13080-06963862の複数転載検索情報（12/1）。2026/11掲載、出社不要。直接取得不可。",
+      "company": "株式会社ウーヴルコンサルティング",
+      "role": "一般事務／全国フルリモート",
+      "pay": "月24〜50万円",
+      "fitScore": 72,
+      "priority": 3,
+      "companyUrl": "",
+      "jobUrl": "https://ricareer.jp/hellowork/13080-06963862/",
+      "remotePolicy": "全国完全在宅・出社なし。",
+      "remoteEvidence": "ハローワーク求人番号13080-06963862の複数転載検索情報（12/1）。2026/11掲載、出社不要。直接取得不可。",
+      "summary": "人材紹介事業の事務。一般事務専任の可能性もあるが求職者対応を含む。",
+      "tasks": [
+        "メール対応",
+        "請求書・売上管理",
+        "求職者案内・面談"
+      ],
+      "fit": [
+        "全国完全在宅",
+        "事務専任の可能性"
+      ],
+      "concerns": [
+        "対人・営業寄りの業務を含む",
+        "給与幅が広い",
+        "勤務時間・休日は要確認"
+      ],
+      "checks": [
+        "事務専任配属可否",
+        "固定給・歩合内訳",
+        "所定時間・研修方法"
+      ]
+    },
+    {
+      "id": "job-remote-0007",
+      "rank": 7,
+      "area": "全国",
+      "location": "全国・在宅",
+      "employment": "正社員",
+      "dailyHours": null,
+      "weeklyHours": null,
+      "hoursLabel": "9〜18時・フレックス調整／時短正社員可",
+      "holidays": null,
+      "holidaysLabel": "土日祝・夏季・年末年始",
+      "overtime": null,
+      "overtimeLabel": "実残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "B-",
+      "priorityLabel": "条件付き候補",
+      "isNew": true,
+      "verified": "2026/12/1 公式採用情報のデザイナー募集本文（12/1取得、検索結果と照合）。時短正社員・フルリモート。研修条件要確認。",
+      "company": "株式会社blue",
+      "role": "Web・UI/UXデザイナー",
+      "pay": "基本給月28万円〜",
+      "fitScore": 70,
+      "priority": 3,
+      "companyUrl": "https://www.blueteam.jp/",
+      "jobUrl": "https://www.blueteam.jp/recruit/",
+      "remotePolicy": "フルリモート（東京本社）。",
+      "remoteEvidence": "公式採用情報のデザイナー募集本文（12/1取得、検索結果と照合）。時短正社員・フルリモート。研修条件要確認。",
+      "summary": "Web・UI/UXデザインの時短正社員。実務5年以上が応募の課題。",
+      "tasks": [
+        "Webサイトデザイン",
+        "WebサービスUI/UXデザイン"
+      ],
+      "fit": [
+        "時短正社員",
+        "デザイン職",
+        "Figma・AI活用歓迎"
+      ],
+      "concerns": [
+        "実務経験5年以上必須",
+        "時短時給与と所定時間は未確定"
+      ],
+      "checks": [
+        "ポートフォリオによる経験評価",
+        "時短契約の時間・給与",
+        "出社義務の有無"
+      ]
+    },
+    {
+      "id": "job-remote-0008",
+      "rank": 8,
+      "area": "全国",
+      "location": "全国・在宅",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "標準8時間・フレックス（コア10〜15時）",
+      "holidays": null,
+      "holidaysLabel": "土日祝・年末年始",
+      "overtime": 20,
+      "overtimeLabel": "月平均20時間、固定残業45時間分",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "C+",
+      "priorityLabel": "条件付き候補",
+      "isNew": true,
+      "verified": "2026/12/1 リラシク個別求人本文（12/1取得）。年数回の出社推奨日、勤務地は自宅/本社。",
+      "company": "フラー株式会社",
+      "role": "UI/UXデザイナー",
+      "pay": "年収450〜900万円",
+      "fitScore": 65,
+      "priority": 3,
+      "companyUrl": "https://fuller-inc.com/",
+      "jobUrl": "https://relasic.jp/job/7EBeYEEEEEFLSDvIbi/",
+      "remotePolicy": "基本リモート、年数回の出社推奨日（任意か要確認）。最終面接は対面必須。",
+      "remoteEvidence": "リラシク個別求人本文（12/1取得）。年数回の出社推奨日、勤務地は自宅/本社。",
+      "summary": "デジタルプロダクトのデザイン。アプリ自主制作も歓迎要件に含むが、実務経験が必須。",
+      "tasks": [
+        "UI/UXデザイン",
+        "プロダクトの設計・改善"
+      ],
+      "fit": [
+        "アプリ自主制作経験も歓迎",
+        "年収水準",
+        "フレックス"
+      ],
+      "concerns": [
+        "デザイン実務経験必須",
+        "月平均残業20時間",
+        "対面最終面接"
+      ],
+      "checks": [
+        "出社推奨日が必須か",
+        "居住地制限",
+        "遠方の交通費・勤務扱い"
+      ]
+    },
+    {
+      "id": "job-remote-0009",
+      "rank": 9,
+      "area": "全国",
+      "location": "全国・年1〜2回出社（東京）",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "標準8時間・フルフレックス",
+      "holidays": null,
+      "holidaysLabel": "土日祝",
+      "overtime": null,
+      "overtimeLabel": "実残業要確認",
+      "remote": true,
+      "fullRemote": false,
+      "officeDaysPerMonth": 1,
+      "grade": "C+",
+      "priorityLabel": "挑戦枠",
+      "isNew": true,
+      "verified": "2026/12/1 Green個別求人および企業求人一覧の検索取得情報（12/1）。地方在住者の参加頻度・費用負担明記。",
+      "company": "株式会社SalesNow",
+      "role": "データエンジニア",
+      "pay": "年収500〜1200万円",
+      "fitScore": 60,
+      "priority": 4,
+      "companyUrl": "https://recruit.salesnow.co.jp/",
+      "jobUrl": "https://www.green-japan.com/company/10396/job/268246",
+      "remotePolicy": "地方在住は年1〜2回の全社イベントのみ。交通費・宿泊費全額支給。",
+      "remoteEvidence": "Green個別求人および企業求人一覧の検索取得情報（12/1）。地方在住者の参加頻度・費用負担明記。",
+      "summary": "企業データ基盤の開発。勤務場所条件は合うが専門開発スキルが必要な挑戦枠。",
+      "tasks": [
+        "データ収集・品質管理",
+        "データ基盤の設計・実装"
+      ],
+      "fit": [
+        "地方在住は年1〜2回のみ",
+        "交通費・宿泊費支給",
+        "データ領域"
+      ],
+      "concerns": [
+        "SQL・Python等の実務スキルが必要",
+        "週40時間",
+        "移動時間の扱い不明"
+      ],
+      "checks": [
+        "経験要件",
+        "移動時間の勤務扱い",
+        "残業と短時間勤務可否"
+      ]
+    }
+  ]
 }
