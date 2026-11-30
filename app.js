@@ -23,7 +23,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
 
 
     const api = "https://api.github.com/repos/onkhi/job-research/contents/user_data.json";
-    const branch = "main";
+    const branch = "main"; // Production only; do not use real credentials on previews.
     const status = document.querySelector("#sync-status");
     const statuses = ["","検討中","応募済","面接","内定","見送り"];
     const validIds = new Set(jobs.map(j=>j.id));
@@ -83,7 +83,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
     document.querySelector("#disconnect").onclick=()=>{token="";status.textContent="閲覧専用";mode();};
     document.querySelector("#refresh-user").onclick=refreshUser;
     document.querySelector("#user-filter").onchange=render;
-    document.querySelector("#export-user").onclick=()=>{if(!loaded)return;const url=URL.createObjectURL(new Blob([JSON.stringify(userData,null,2)],{type:"application/json"}));const link=document.createElement("a");link.href=url;link.download="user_data.json";link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+    document.querySelector("#export-user").onclick=()=>{if(!loaded){status.textContent="同期してから出力してください";return;}const url=URL.createObjectURL(new Blob([JSON.stringify(userData,null,2)],{type:"application/json"}));const link=document.createElement("a");link.href=url;link.download="user_data.json";link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
     document.querySelector("#import-user").onchange=async e=>{const file=e.target.files[0];e.target.value="";if(!file||!token||busy)return;try{if(file.size>1000000)throw new Error("ファイルが大きすぎます");const incoming=clean(JSON.parse(await file.text()));if(confirm("取り込むデータは公開されます。個人情報が含まれないことを確認しましたか？既存データに項目単位で統合します。"))await savePatch(incoming.jobs);}catch(err){status.textContent=err.message;}};
     document.addEventListener("click",async e=>{
       const b=e.target.closest("[data-favorite],[data-hide],[data-save-detail]");if(!b||!token||busy)return;
@@ -91,7 +91,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
       const patch=b.dataset.favorite?{favorite:!entry(id).favorite}:b.dataset.hide?{hidden:!entry(id).hidden}:{status:document.querySelector("#job-status").value,memo:document.querySelector("#job-memo").value};
       if(b.dataset.saveDetail&&patch.memo!== (entry(id).memo||"")&&!confirm("このメモは公開されます。個人情報を含まないことを確認しましたか？"))return;
       b.disabled=true;const ok=await savePatch({[id]:patch});b.disabled=false;
-      if(els.dialog.open){if(b.dataset.saveDetail){document.querySelector("#detail-save-status").textContent=ok?"保存完了":"未保存。再度お試しください。";}else if(ok){b.textContent=b.dataset.favorite?(entry(id).favorite?"★":"☆"):(entry(id).hidden?"復元":"非表示");if(b.dataset.favorite){b.classList.toggle("selected",!!entry(id).favorite);b.setAttribute("aria-pressed",String(!!entry(id).favorite));}}}
+      if(els.dialog.open && els.dialogBody.querySelector("[data-save-detail]")?.dataset.saveDetail===id){if(b.dataset.saveDetail){document.querySelector("#detail-save-status").textContent=ok?"保存完了":"未保存。再度お試しください。";}else if(ok){b.textContent=b.dataset.favorite?(entry(id).favorite?"★":"☆"):(entry(id).hidden?"復元":"非表示");if(b.dataset.favorite){b.classList.toggle("selected",!!entry(id).favorite);b.setAttribute("aria-pressed",String(!!entry(id).favorite));}}}
     });
 
     function escapeHTML(value) {
@@ -261,7 +261,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
         <section class="detail-section"><h3>関連リンク</h3>${linksTemplate(job)}</section>
         <section class="detail-section"><h3>調査時の補足</h3><p>${escapeHTML(job.verified)}。求人条件は変更されるため、応募前に最新の募集要項で再確認してください。</p></section>`;
       els.dialog.showModal();
-      if(token&&!busy&&!entry(job.id).viewed)void savePatch({[job.id]:{viewed:true}});
+      if(token&&!busy&&!entry(job.id).viewed)void savePatch({[job.id]:{viewed:true}}).then(ok=>{if(ok&&els.dialog.open&&els.dialogBody.querySelector("[data-save-detail]")?.dataset.saveDetail===job.id){const tag=els.dialogBody.querySelector(".job-manager .tag");if(tag)tag.textContent="既読";}});
     }
 
     function syncState() {
