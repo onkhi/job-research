@@ -23,7 +23,8 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
 
 
     const api = "https://api.github.com/repos/onkhi/job-research/contents/user_data.json";
-    const branch = "main"; // Production only; do not use real credentials on previews.
+    const branch = "main";
+    const production = location.origin === "https://onkhi.github.io" && /^\/job-research\/(?:index\.html)?$/.test(location.pathname);
     const status = document.querySelector("#sync-status");
     const statuses = ["","検討中","応募済","面接","内定","見送り"];
     const validIds = new Set(jobs.map(j=>j.id));
@@ -50,10 +51,10 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
       if(!r.ok)throw new Error("GitHub 読み込み失敗 ("+r.status+")");
       const f=await r.json();return {sha:f.sha,data:clean(JSON.parse(decode(f.content)))};
     }
-    function mode(){document.querySelector("#connect").hidden=!!token;document.querySelector("#disconnect").hidden=!token;document.querySelector("#import-label").hidden=!token;document.querySelector("#connect").disabled=busy;document.querySelector("#disconnect").disabled=busy;document.querySelector("#refresh-user").disabled=busy;render();}
+    function mode(){els.dialogBody.querySelectorAll("[data-favorite],[data-hide],[data-save-detail],#job-status,#job-memo").forEach(el=>{el.disabled=!token||busy||!loaded;});document.querySelector("#connect").hidden=!!token;document.querySelector("#disconnect").hidden=!token;document.querySelector("#import-label").hidden=!token;document.querySelector("#connect").disabled=busy;document.querySelector("#disconnect").disabled=busy;document.querySelector("#refresh-user").disabled=busy;render();}
     async function refreshUser(){if(busy)return;busy=true;mode();try{userData=(await readRemote()).data;loaded=true;status.textContent=token?"編集モード・同期済み":"閲覧専用・同期済み";}catch(e){status.textContent=e.message;}finally{busy=false;mode();}}
     async function savePatch(patches){
-      if(!token||busy||!loaded)return false;
+      if(!production||!token||busy||!loaded)return false;
       busy=true;mode();status.textContent="保存中…";
       try{
         for(let i=0;i<3;i++){
@@ -73,11 +74,11 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
     }
     function detailControls(job){const u=entry(job.id),d=!token||busy||!loaded?" disabled":"";return `<section class="detail-section"><h3>求人管理</h3>${controls(job)}<label>応募状況<select class="control" id="job-status"${d}>${statuses.map(s=>'<option value="'+escapeHTML(s)+'"'+((u.status||"")===s?" selected":"")+'>'+escapeHTML(s||"未設定")+'</option>').join("")}</select></label><label>公開メモ<textarea class="control job-memo" id="job-memo" maxlength="1000"${d}>${escapeHTML(u.memo||"")}</textarea></label><p class="public-warning">個人情報は入力しないでください。過去のメモもコミット履歴に残ります。</p><button type="button" class="button" data-save-detail="${escapeHTML(job.id)}"${d}>応募状況・メモを保存</button><p id="detail-save-status" role="status"></p></section>`;}
     const auth=document.querySelector("#auth-dialog");
-    document.querySelector("#connect").onclick=()=>auth.showModal();
+    document.querySelector("#connect").onclick=()=>{if(!production){status.textContent="編集認証は正式な公開URLでのみ利用できます";return;}auth.showModal();};
     document.querySelector("#auth-cancel").onclick=()=>auth.close();
     auth.addEventListener("close",()=>{document.querySelector("#pat").value="";});
     document.querySelector("#auth-form").onsubmit=async e=>{
-      e.preventDefault();if(busy)return;const key=document.querySelector("#pat").value.trim();document.querySelector("#pat").value="";auth.close();busy=true;mode();
+      e.preventDefault();if(busy||!production)return;const key=document.querySelector("#pat").value.trim();document.querySelector("#pat").value="";auth.close();busy=true;mode();
       try{const r=await fetch("https://api.github.com/repos/onkhi/job-research",{headers:headers(key),cache:"no-store"});if(!r.ok||!(await r.json()).permissions?.push)throw new Error("リポジトリの書き込み権限を確認できません");const remote=await readRemote(key);token=key;userData=remote.data;loaded=true;status.textContent="編集モード・接続済み（書き込みは初回保存時に確認）";}catch(e){status.textContent=e.message;}finally{busy=false;mode();}
     };
     document.querySelector("#disconnect").onclick=()=>{token="";status.textContent="閲覧専用";mode();};
@@ -88,9 +89,9 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
     document.addEventListener("click",async e=>{
       const b=e.target.closest("[data-favorite],[data-hide],[data-save-detail]");if(!b||!token||busy)return;
       const id=b.dataset.favorite||b.dataset.hide||b.dataset.saveDetail;if(!validIds.has(id))return;
-      const patch=b.dataset.favorite?{favorite:!entry(id).favorite}:b.dataset.hide?{hidden:!entry(id).hidden}:{status:document.querySelector("#job-status").value,memo:document.querySelector("#job-memo").value};
+      const patch=b.dataset.favorite?{favorite:!entry(id).favorite}:b.dataset.hide?{hidden:!entry(id).hidden}:Object.fromEntries(Object.entries({status:document.querySelector("#job-status").value,memo:document.querySelector("#job-memo").value}).filter(([k,v])=>v!==(entry(id)[k]||""))); if(!Object.keys(patch).length)return;
       if(b.dataset.saveDetail&&patch.memo!== (entry(id).memo||"")&&!confirm("このメモは公開されます。個人情報を含まないことを確認しましたか？"))return;
-      b.disabled=true;const ok=await savePatch({[id]:patch});b.disabled=false;
+      b.disabled=true;const ok=await savePatch({[id]:patch});b.disabled=!token||busy||!loaded;
       if(els.dialog.open && els.dialogBody.querySelector("[data-save-detail]")?.dataset.saveDetail===id){if(b.dataset.saveDetail){document.querySelector("#detail-save-status").textContent=ok?"保存完了":"未保存。再度お試しください。";}else if(ok){b.textContent=b.dataset.favorite?(entry(id).favorite?"★":"☆"):(entry(id).hidden?"復元":"非表示");if(b.dataset.favorite){b.classList.toggle("selected",!!entry(id).favorite);b.setAttribute("aria-pressed",String(!!entry(id).favorite));}}}
     });
 
@@ -201,7 +202,7 @@ const response=await fetch("./jobs.json",{cache:"no-store"});if(!response.ok)thr
     function tableRowTemplate(job) {
       return `
         <tr>
-          <td>${job.closed ? "—" : job.rank}</td>
+          <td>${job.closed ? "—" : escapeHTML(job.rank)}</td>
           <td><strong>${escapeHTML(job.role)}</strong><small>${escapeHTML(job.company)}</small>${statusTag(job)}${controls(job)}${linksTemplate(job)}</td>
           <td>${escapeHTML(job.location)}<small>${escapeHTML(job.area)}</small></td>
           <td>${escapeHTML(job.hoursLabel)}</td>
@@ -310,4 +311,5 @@ document.querySelector("#first-wave").replaceChildren(...jobs.filter(j=>!j.close
 els.sevenHourCount.textContent = `${jobs.filter(job => !job.closed && job.dailyHours === 7).length}件`;
     render();
     void refreshUser();
+    window.addEventListener("focus",()=>{if(!els.dialog.open&&!auth.open&&!busy)void refreshUser();});
 })().catch(error=>{document.querySelector("#result-count").textContent="読み込み失敗："+error.message;});
