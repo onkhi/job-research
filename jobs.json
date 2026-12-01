@@ -15,8 +15,8 @@
       "pay": "月29.2万円〜・1年目モデル約460万円",
       "holidays": 122,
       "holidaysLabel": "年休122日・基本土日祝",
-      "overtime": 5,
-      "overtimeLabel": "原則定時退社の記載",
+      "overtime": null,
+      "overtimeLabel": "原則定時退社の記載・平均実績要確認",
       "remote": false,
       "grade": "A+",
       "fitScore": 98,
@@ -63,8 +63,8 @@
       "pay": "想定年収479万円〜・月26.39万円〜",
       "holidays": 125,
       "holidaysLabel": "年休125日・完全土日祝",
-      "overtime": 10,
-      "overtimeLabel": "要確認",
+      "overtime": null,
+      "overtimeLabel": "基本的に残業0の方針・実績要確認",
       "remote": false,
       "grade": "A+",
       "fitScore": 96,
@@ -111,7 +111,7 @@
       "pay": "月25〜34万円・年300〜408万円＋業績賞与",
       "holidays": 123,
       "holidaysLabel": "年休123日・完全土日祝",
-      "overtime": 1,
+      "overtime": null,
       "overtimeLabel": "ほぼなし（数値未公表）",
       "remote": false,
       "grade": "A",
@@ -158,8 +158,8 @@
       "weeklyHours": 40,
       "hoursLabel": "9:00〜17:45・実働8時間／週40時間",
       "pay": "年収450〜650万円",
-      "holidays": 120,
-      "holidaysLabel": "土日祝・休日数は要再確認",
+      "holidays": 123,
+      "holidaysLabel": "年休123日・土日祝",
       "overtime": 10,
       "overtimeLabel": "月10時間程度",
       "remote": true,
@@ -189,7 +189,7 @@
         "要件整理や問い合わせ対応の対人負荷"
       ],
       "checks": [
-        "年間休日の正確な日数",
+        "年間カレンダーと有給取得状況",
         "在宅勤務の利用条件と実績",
         "Power Automate経験を応募要件として認める範囲"
       ]
@@ -563,7 +563,7 @@
       "isNew": false,
       "companyUrl": "https://transcosmos.com/ja/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016302827/",
-      "commute": "呉服町は博多区綱場町1-1または2-1。大名2-6-50配属なら徒歩・待ち時間込みで30分に収まるか要確認。",
+      "commute": "勤務地は呉服町2拠点または中央区大名2-6-50。配属先・通勤所要時間は要確認。",
       "summary": "公共施設修繕のデータを集約し、進捗管理を整える事務。業種・職種未経験可で、Excelと現場の改善経験を説明しやすい。",
       "tasks": [
         "各施設の工事進捗と修繕データの管理",
@@ -738,7 +738,7 @@
       "rank": 16,
       "company": "アクセンチュア株式会社",
       "role": "業務改善・DXエンジニア／コンサルタント（I&P_SD）",
-      "area": "博多区・早良区",
+      "area": "博多区",
       "location": "綱場町2-1／百道浜2-4-27",
       "employment": "正社員",
       "dailyHours": 8,
@@ -782,7 +782,8 @@
         "顧客との会議や調整業務の比率",
         "研修と実残業の実態"
       ],
-      "isNew": true
+      "isNew": true,
+      "additionalArea": "早良区"
     },
     {
       "id": "job-0009",
@@ -798,8 +799,8 @@
       "pay": "月給32.51万円",
       "holidays": 120,
       "holidaysLabel": "土日祝休み",
-      "overtime": 10,
-      "overtimeLabel": "月20時間以内・詳細確認",
+      "overtime": null,
+      "overtimeLabel": "月20時間以内の過去掲載情報・実績要確認",
       "remote": true,
       "grade": "A",
       "fitScore": 92,
@@ -942,7 +943,7 @@
       "pay": "年収380〜500万円",
       "holidays": 125,
       "holidaysLabel": "年休125日・土日祝",
-      "overtime": 10,
+      "overtime": null,
       "overtimeLabel": "要確認",
       "remote": true,
       "grade": "A−",
@@ -1495,7 +1496,7 @@
       "fit": [
         "問い合わせ対応だけでなく原因分析・改善提案まで担当",
         "自社勤務で、将来はITツール選定や企画へ進める",
-        "大名は都市高速または公共交通で片道30分圏を見込める"
+        "中央区大名勤務、実際の通勤所要時間は要確認"
       ],
       "concerns": [
         "ヘルプデスクまたはITサポート経験2年以上が必須",
@@ -1698,7 +1699,7 @@
         "年収の下限は希望を下回り、車通勤可否も未確認"
       ],
       "checks": [
-        "通常の9時到着で30分以内か",
+        "始業時刻に合わせた通勤所要時間",
         "時短の対象と所定時間、給与",
         "電話・来客対応の量と初年度提示額"
       ]
@@ -1765,8 +1766,8 @@
       "pay": "予定年収430〜540万円",
       "holidays": 120,
       "holidaysLabel": "年休120日＋計画有給5日・特別休暇5日（最大130日）",
-      "overtime": null,
-      "overtimeLabel": "実残業時間は要確認",
+      "overtime": 20,
+      "overtimeLabel": "月平均20時間程度",
       "remote": false,
       "grade": "B+",
       "fitScore": 80,
@@ -1786,7 +1787,7 @@
         "年収水準と休暇制度"
       ],
       "concerns": [
-        "実働8時間・残業実績不明",
+        "実働8時間・月平均残業20時間程度",
         "システム導入やベンダー管理等の経験要件"
       ],
       "checks": [
@@ -1860,8 +1861,8 @@
       "pay": "年収420〜700万円",
       "holidays": 120,
       "holidaysLabel": "年休120日",
-      "overtime": 20,
-      "overtimeLabel": "固定残業20時間分",
+      "overtime": null,
+      "overtimeLabel": "固定残業20時間分・実残業要確認",
       "remote": true,
       "grade": "B",
       "fitScore": 78,
@@ -2005,8 +2006,8 @@
       "pay": "月23〜30万円",
       "holidays": 120,
       "holidaysLabel": "年休120日",
-      "overtime": 12,
-      "overtimeLabel": "要確認",
+      "overtime": 5,
+      "overtimeLabel": "月平均5時間（求人票）",
       "remote": false,
       "grade": "B",
       "fitScore": 77,
@@ -2101,7 +2102,7 @@
       "pay": "年収400〜500万円",
       "holidays": 125,
       "holidaysLabel": "年休125日・完全土日祝・有休取得率84.7%",
-      "overtime": 25,
+      "overtime": null,
       "overtimeLabel": "実績記載なし・固定残業25時間分",
       "remote": false,
       "grade": "B−",
@@ -2246,8 +2247,8 @@
       "pay": "月23〜35万円＋賞与",
       "holidays": 125,
       "holidaysLabel": "年休125日以上・2025年実績130日",
-      "overtime": 20,
-      "overtimeLabel": "固定残業20時間分",
+      "overtime": null,
+      "overtimeLabel": "固定残業20時間分・実残業要確認",
       "remote": false,
       "grade": "B−",
       "fitScore": 72,
@@ -2388,8 +2389,8 @@
       "pay": "月23〜30万円",
       "holidays": 125,
       "holidaysLabel": "年休125日",
-      "overtime": 23.5,
-      "overtimeLabel": "固定残業21〜26時間分",
+      "overtime": null,
+      "overtimeLabel": "固定残業21〜26時間分・実残業要確認",
       "remote": false,
       "grade": "B−",
       "fitScore": 70,
@@ -2628,7 +2629,7 @@
       "weeklyHours": 40,
       "hoursLabel": "9:00〜17:40・実働7時間40分",
       "pay": "月20〜25万円",
-      "holidays": 96,
+      "holidays": null,
       "holidaysLabel": "日祝＋土曜月2回・年休記載なし",
       "overtime": 0,
       "overtimeLabel": "残業なしの記載",
