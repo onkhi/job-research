@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "jobs": [
     {
       "id": "job-remote-0010",
@@ -51,7 +51,7 @@
         "実際の問い合わせ件数・電話比率",
         "年収内訳・時短相談の可否"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-remote-0001",
@@ -202,7 +202,7 @@
         "研修・出張の有無、顧客との会議頻度",
         "実残業と時短相談可否"
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-remote-0003",
@@ -408,8 +408,55 @@
       ]
     },
     {
+      "id": "job-remote-0012",
+      "company": "株式会社HERP",
+      "role": "データエンジニア／分析基盤エンジニア",
+      "area": "全国",
+      "location": "全国・完全在宅",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "標準8時間／コアなしフルフレックス",
+      "pay": "予定年収600〜900万円",
+      "holidays": null,
+      "holidaysLabel": "土日祝・年末年始／年間日数要確認",
+      "overtime": null,
+      "overtimeLabel": "固定残業30時間・実績要確認",
+      "remote": true,
+      "grade": "C+",
+      "fitScore": 61,
+      "priority": 4,
+      "priorityLabel": "専門経験が必須・参考候補",
+      "verified": "2026/12/2 公式個別求人で在宅を本人が選択できることを確認。",
+      "companyUrl": "https://herp.co.jp/",
+      "jobUrl": "https://herp.careers/v1/herpinc/0atbNX-93HBq",
+      "summary": "BigQuery・dbtの分析基盤を設計・運用、データ配信の改善、共通マスタの設計を担う正社員求人。",
+      "tasks": [
+        "BigQuery・dbtの分析基盤を設計・運用",
+        "データ配信の改善",
+        "共通マスタの設計"
+      ],
+      "fit": [
+        "在宅勤務を選択可能",
+        "コアタイムなし"
+      ],
+      "concerns": [
+        "BigQuery、dbt、SQL、Pythonの実務経験が必須"
+      ],
+      "checks": [
+        "研修・定例出張の有無",
+        "会議頻度・機材貸与・残業実績"
+      ],
+      "isNew": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "remotePolicy": "五反田オフィスと在宅勤務を本人が選択可能。研修・臨時出張・会議の頻度は要確認。",
+      "remoteEvidence": "2026/12/2 公式個別求人票の勤務地欄で出社・在宅の本人選択制を確認。",
+      "rank": 9
+    },
+    {
       "id": "job-remote-0009",
-      "rank": 9,
+      "rank": 10,
       "area": "全国",
       "location": "全国・年1〜2回出社（東京）",
       "employment": "正社員",
@@ -459,7 +506,7 @@
     },
     {
       "id": "job-remote-0008",
-      "rank": 10,
+      "rank": 11,
       "area": "全国",
       "location": "全国・在宅",
       "employment": "正社員",
@@ -510,7 +557,7 @@
     },
     {
       "id": "job-remote-0007",
-      "rank": 11,
+      "rank": 12,
       "area": "全国",
       "location": "全国・在宅",
       "employment": "正社員",
