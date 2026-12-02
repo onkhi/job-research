@@ -1501,7 +1501,7 @@
         "時短の適用条件",
         "業務改善ツール運用経験が応募要件に該当するか"
       ],
-      "isNew": true,
+      "isNew": false,
       "rank": 31
     },
     {
@@ -2125,12 +2125,58 @@
         "有給の取得実績",
         "在宅・時短制度"
       ],
-      "isNew": true,
+      "isNew": false,
       "rank": 44
     },
     {
-      "id": "job-0049",
+      "id": "job-0063",
       "rank": 45,
+      "company": "日之出水道機器株式会社",
+      "role": "社内SE（システムサポート）",
+      "area": "博多区",
+      "location": "堅粕5-8-18",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:00〜17:45／実働8時間",
+      "pay": "年収480〜610万円（想定残業代含む）",
+      "holidays": 130,
+      "holidaysLabel": "年間休日130日・土日祝",
+      "overtime": 15,
+      "overtimeLabel": "想定月10〜15時間",
+      "remote": false,
+      "grade": "B",
+      "fitScore": 77,
+      "priority": 3,
+      "priorityLabel": "応募資格を確認",
+      "verified": "2026/12/2 doda個別求人確認。掲載予定2027/1/3まで。DX推進職とは別募集。",
+      "isNew": true,
+      "companyUrl": "https://www.hinodesuido.co.jp/",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016097518/",
+      "summary": "社内IT利用支援から業務改善に発展する募集。",
+      "tasks": [
+        "社内アプリの運用と問い合わせ対応",
+        "BIによるデータ抽出支援",
+        "利用手順の整備"
+      ],
+      "fit": [
+        "年間休日130日",
+        "業務改善・データ活用に関連"
+      ],
+      "concerns": [
+        "週40時間",
+        "利用者支援経験5年以上が目安",
+        "問い合わせや操作説明あり"
+      ],
+      "checks": [
+        "経験要件の適用範囲",
+        "時短・在宅勤務の可否",
+        "実際の残業"
+      ]
+    },
+    {
+      "id": "job-0049",
+      "rank": 46,
       "company": "Aoie",
       "role": "CADアシスタント",
       "area": "博多区",
@@ -2178,7 +2224,7 @@
     },
     {
       "id": "job-0039",
-      "rank": 46,
+      "rank": 47,
       "company": "新日本製薬株式会社",
       "role": "社内SE（ローコード・RPA・業務システム）",
       "area": "中央区",
@@ -2227,7 +2273,7 @@
     },
     {
       "id": "job-0040",
-      "rank": 47,
+      "rank": 48,
       "company": "西日本空輸",
       "role": "情報システム・総務",
       "area": "東区",
@@ -2275,7 +2321,7 @@
     },
     {
       "id": "job-0041",
-      "rank": 48,
+      "rank": 49,
       "company": "JR九州ビジネスパートナーズ株式会社",
       "role": "経理・財務（業務効率化・DX）",
       "area": "博多区",
@@ -2323,7 +2369,7 @@
     },
     {
       "id": "job-0042",
-      "rank": 49,
+      "rank": 50,
       "company": "LEAD SAIL",
       "role": "一般事務・総務",
       "area": "博多区",
@@ -2370,7 +2416,7 @@
     },
     {
       "id": "job-0038",
-      "rank": 50,
+      "rank": 51,
       "company": "アーキヤマデ",
       "role": "営業事務",
       "area": "博多区",
@@ -2417,7 +2463,7 @@
     },
     {
       "id": "job-0043",
-      "rank": 51,
+      "rank": 52,
       "company": "イワタ工業株式会社",
       "role": "消防設備事業の一般事務",
       "area": "東区",
@@ -2465,7 +2511,7 @@
     },
     {
       "id": "job-0044",
-      "rank": 52,
+      "rank": 53,
       "company": "フィールドアップITN",
       "role": "一般事務",
       "area": "博多区",
@@ -2512,7 +2558,7 @@
     },
     {
       "id": "job-0050",
-      "rank": 53,
+      "rank": 54,
       "company": "株式会社ビーイング",
       "role": "社内DX推進SE",
       "area": "中央区",
@@ -2561,7 +2607,7 @@
     },
     {
       "id": "job-0051",
-      "rank": 54,
+      "rank": 55,
       "company": "株式会社ヌーラボ",
       "role": "情報システム担当",
       "area": "中央区",
@@ -2610,7 +2656,7 @@
     },
     {
       "id": "job-0052",
-      "rank": 55,
+      "rank": 56,
       "company": "福岡国際空港",
       "role": "社内SE",
       "area": "博多区",
@@ -2658,7 +2704,7 @@
     },
     {
       "id": "job-0053",
-      "rank": 56,
+      "rank": 57,
       "company": "学校法人 博多学園",
       "role": "事務職員（総務・経理）",
       "area": "東区",
@@ -2707,7 +2753,7 @@
     },
     {
       "id": "job-0054",
-      "rank": 57,
+      "rank": 58,
       "company": "株式会社産工",
       "role": "経理・総務事務",
       "area": "中央区",
