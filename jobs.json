@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "jobs": [
     {
       "id": "job-0001",
@@ -50,8 +50,56 @@
       ]
     },
     {
-      "id": "job-0003",
+      "id": "job-0002",
       "rank": 2,
+      "company": "株式会社 高本損害鑑定事務所",
+      "role": "営業事務",
+      "area": "博多区",
+      "location": "店屋町",
+      "employment": "正社員",
+      "dailyHours": 7,
+      "weeklyHours": 35,
+      "hoursLabel": "9:00〜17:00・実働7時間／週35時間",
+      "pay": "月23〜30万円＋賞与",
+      "holidays": 125,
+      "holidaysLabel": "年休125日以上・土日祝",
+      "overtime": 7.5,
+      "overtimeLabel": "通常約5時間・多くて10時間",
+      "remote": false,
+      "grade": "A+",
+      "fitScore": 97,
+      "priority": 3,
+      "priorityLabel": "労働条件有力・受付要確認",
+      "verified": "2026/12/1 リクナビNEXT・とらばーゆ個別リンクがHTTP 503。検索取得情報は一致するが直接受付状況未確認（掲載終了とは断定しない）。",
+      "isNew": false,
+      "companyUrl": "https://takason.co.jp/",
+      "jobUrl": "https://next.rikunabi.com/viewjob/jk3e76b897b5d9d666/",
+      "summary": "勤務時間と休日は最も理想に近い。提示給与が月27.5万円以上なら条件との一致度が非常に高い。",
+      "tasks": [
+        "案件データの登録",
+        "請求書作成、資料確認",
+        "電話対応、社内外との連絡",
+        "損害鑑定業務を支えるバックオフィス"
+      ],
+      "fit": [
+        "週35時間の正社員で、残業も少ない",
+        "固定残業代なし",
+        "案件情報を整理して専門業務を支えるため、単純入力だけではない"
+      ],
+      "concerns": [
+        "月23万円提示では希望年収に届きにくい",
+        "DX・ITへのキャリア発展性は上位他社より弱い",
+        "電話と社外連絡の比率は確認が必要"
+      ],
+      "checks": [
+        "想定される提示月給と賞与実績",
+        "電話対応・社外連絡の件数",
+        "昇給幅と業務改善提案の余地"
+      ]
+    },
+    {
+      "id": "job-0003",
+      "rank": 3,
       "company": "リックス株式会社",
       "role": "本社総務",
       "area": "博多区",
@@ -99,7 +147,7 @@
     },
     {
       "id": "job-0004",
-      "rank": 3,
+      "rank": 4,
       "company": "株式会社alliance",
       "role": "経理・一般事務",
       "area": "博多区",
@@ -148,7 +196,7 @@
     },
     {
       "id": "job-0006",
-      "rank": 4,
+      "rank": 5,
       "company": "ワールドシステムサービス",
       "role": "社内SE／ノーコード・ローコード業務改善",
       "area": "博多区",
@@ -196,7 +244,7 @@
     },
     {
       "id": "job-0045",
-      "rank": 5,
+      "rank": 6,
       "company": "株式会社創電",
       "role": "業務推進・営業事務（業務改善ツール導入）",
       "area": "中央区",
@@ -241,54 +289,6 @@
         "応募受付状況",
         "事務作業・改善経験に関する必須要件",
         "始業時刻と通勤、取引先対応と改善業務の比率"
-      ]
-    },
-    {
-      "id": "job-0002",
-      "rank": 6,
-      "company": "株式会社 高本損害鑑定事務所",
-      "role": "営業事務",
-      "area": "博多区",
-      "location": "店屋町",
-      "employment": "正社員",
-      "dailyHours": 7,
-      "weeklyHours": 35,
-      "hoursLabel": "9:00〜17:00・実働7時間／週35時間",
-      "pay": "月23〜30万円＋賞与",
-      "holidays": 125,
-      "holidaysLabel": "年休125日以上・土日祝",
-      "overtime": 7.5,
-      "overtimeLabel": "通常約5時間・多くて10時間",
-      "remote": false,
-      "grade": "A+",
-      "fitScore": 97,
-      "priority": 3,
-      "priorityLabel": "労働条件有力・受付要確認",
-      "verified": "2026/12/1 リクナビNEXT・とらばーゆ個別リンクがHTTP 503。検索取得情報は一致するが直接受付状況未確認（掲載終了とは断定しない）。",
-      "isNew": false,
-      "companyUrl": "https://takason.co.jp/",
-      "jobUrl": "https://next.rikunabi.com/viewjob/jk3e76b897b5d9d666/",
-      "summary": "勤務時間と休日は最も理想に近い。提示給与が月27.5万円以上なら条件との一致度が非常に高い。",
-      "tasks": [
-        "案件データの登録",
-        "請求書作成、資料確認",
-        "電話対応、社内外との連絡",
-        "損害鑑定業務を支えるバックオフィス"
-      ],
-      "fit": [
-        "週35時間の正社員で、残業も少ない",
-        "固定残業代なし",
-        "案件情報を整理して専門業務を支えるため、単純入力だけではない"
-      ],
-      "concerns": [
-        "月23万円提示では希望年収に届きにくい",
-        "DX・ITへのキャリア発展性は上位他社より弱い",
-        "電話と社外連絡の比率は確認が必要"
-      ],
-      "checks": [
-        "想定される提示月給と賞与実績",
-        "電話対応・社外連絡の件数",
-        "昇給幅と業務改善提案の余地"
       ]
     },
     {
@@ -441,8 +441,56 @@
       ]
     },
     {
-      "id": "job-0010",
+      "id": "job-0009",
       "rank": 10,
+      "company": "株式会社パソナ",
+      "role": "Power Automate・SharePoint運用支援",
+      "area": "博多区",
+      "location": "呉服町・祇園",
+      "employment": "派遣",
+      "dailyHours": 7.33,
+      "weeklyHours": 36.67,
+      "hoursLabel": "9:00〜17:20・実働7時間20分",
+      "pay": "月給32.51万円",
+      "holidays": 120,
+      "holidaysLabel": "土日祝休み",
+      "overtime": null,
+      "overtimeLabel": "月20時間以内の過去掲載情報・実績要確認",
+      "remote": true,
+      "grade": "A",
+      "fitScore": 92,
+      "priority": 3,
+      "priorityLabel": "経験直結・受付要確認",
+      "verified": "2026/12/1 パソナ旧個別ページはJavaScript認証画面のみ。新しい同職種の仕事番号600119286203も検索で確認したが本文取得不可。募集状況・条件を確認できず、旧リンクを保持。",
+      "isNew": false,
+      "companyUrl": "https://www.pasona.co.jp/",
+      "jobUrl": "https://www.pasona.co.jp/xtech-jobsearch/1009/detail/000000600119286201",
+      "summary": "SharePoint管理とPower Automate／Appsの保守が中心で、業務改善に直接関わる求人。",
+      "tasks": [
+        "SharePointの管理",
+        "Power Automate・Power Appsのメンテナンス",
+        "社内ツールの実装・運用",
+        "セキュリティ施策の進捗確認"
+      ],
+      "fit": [
+        "Power Automate・SharePointの経験を活かせる業務",
+        "実働7時間20分で月給32.51万円",
+        "在宅併用、社内向けの業務改善"
+      ],
+      "concerns": [
+        "派遣で契約期間に不確実性",
+        "セキュリティ部門との連絡・確認業務を含む",
+        "残業実績と在宅頻度は求人票だけでは不明"
+      ],
+      "checks": [
+        "Power Apps経験が必須か歓迎か",
+        "在宅日数と開始時期",
+        "契約更新上限・直接雇用の可能性"
+      ]
+    },
+    {
+      "id": "job-0010",
+      "rank": 11,
       "company": "富士ソフトサービスビューロ株式会社",
       "role": "事務（営業事務チームの管理業務）",
       "area": "博多区",
@@ -490,7 +538,7 @@
     },
     {
       "id": "job-0011",
-      "rank": 11,
+      "rank": 12,
       "company": "リック株式会社",
       "role": "営業事務（福岡営業所）",
       "area": "博多区",
@@ -539,7 +587,7 @@
     },
     {
       "id": "job-0012",
-      "rank": 12,
+      "rank": 13,
       "company": "トランス・コスモス株式会社",
       "role": "公共施設修繕プロジェクトの事務・データ管理",
       "area": "博多区",
@@ -589,7 +637,7 @@
     },
     {
       "id": "job-0013",
-      "rank": 13,
+      "rank": 14,
       "company": "マンパワー",
       "role": "クラウド管理サポート事務",
       "area": "博多区",
@@ -637,7 +685,7 @@
     },
     {
       "id": "job-0014",
-      "rank": 14,
+      "rank": 15,
       "company": "株式会社GSタカハシ",
       "role": "社内SE（DX推進）",
       "area": "中央区",
@@ -687,7 +735,7 @@
     },
     {
       "id": "job-0015",
-      "rank": 15,
+      "rank": 16,
       "company": "株式会社グリード",
       "role": "経理・総務",
       "area": "博多区",
@@ -735,7 +783,7 @@
     },
     {
       "id": "job-0059",
-      "rank": 16,
+      "rank": 17,
       "company": "アクセンチュア株式会社",
       "role": "業務改善・DXエンジニア／コンサルタント（I&P_SD）",
       "area": "博多区",
@@ -784,54 +832,6 @@
       ],
       "isNew": false,
       "additionalArea": "早良区"
-    },
-    {
-      "id": "job-0009",
-      "rank": 17,
-      "company": "株式会社パソナ",
-      "role": "Power Automate・SharePoint運用支援",
-      "area": "博多区",
-      "location": "呉服町・祇園",
-      "employment": "派遣",
-      "dailyHours": 7.33,
-      "weeklyHours": 36.67,
-      "hoursLabel": "9:00〜17:20・実働7時間20分",
-      "pay": "月給32.51万円",
-      "holidays": 120,
-      "holidaysLabel": "土日祝休み",
-      "overtime": null,
-      "overtimeLabel": "月20時間以内の過去掲載情報・実績要確認",
-      "remote": true,
-      "grade": "A",
-      "fitScore": 92,
-      "priority": 3,
-      "priorityLabel": "経験直結・受付要確認",
-      "verified": "2026/12/1 パソナ旧個別ページはJavaScript認証画面のみ。新しい同職種の仕事番号600119286203も検索で確認したが本文取得不可。募集状況・条件を確認できず、旧リンクを保持。",
-      "isNew": false,
-      "companyUrl": "https://www.pasona.co.jp/",
-      "jobUrl": "https://www.pasona.co.jp/xtech-jobsearch/1009/detail/000000600119286201",
-      "summary": "SharePoint管理とPower Automate／Appsの保守が中心で、業務改善に直接関わる求人。",
-      "tasks": [
-        "SharePointの管理",
-        "Power Automate・Power Appsのメンテナンス",
-        "社内ツールの実装・運用",
-        "セキュリティ施策の進捗確認"
-      ],
-      "fit": [
-        "Power Automate・SharePointの経験を活かせる業務",
-        "実働7時間20分で月給32.51万円",
-        "在宅併用、社内向けの業務改善"
-      ],
-      "concerns": [
-        "派遣で契約期間に不確実性",
-        "セキュリティ部門との連絡・確認業務を含む",
-        "残業実績と在宅頻度は求人票だけでは不明"
-      ],
-      "checks": [
-        "Power Apps経験が必須か歓迎か",
-        "在宅日数と開始時期",
-        "契約更新上限・直接雇用の可能性"
-      ]
     },
     {
       "id": "job-0016",
@@ -1505,8 +1505,56 @@
       "rank": 31
     },
     {
+      "id": "job-0064",
+      "company": "株式会社レイメイ藤井",
+      "role": "社内システムエンジニア",
+      "area": "博多区",
+      "location": "古門戸町5-15",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "8:30〜17:30／実働8時間・当番制あり",
+      "pay": "想定年収300〜420万円／月18.7〜25.7万円",
+      "holidays": 126,
+      "holidaysLabel": "2026年126日・年2回程度土曜出勤あり",
+      "overtime": null,
+      "overtimeLabel": "通常ほぼなしとの記載・実績要確認",
+      "remote": false,
+      "grade": "B",
+      "fitScore": 83,
+      "priority": 2,
+      "priorityLabel": "経験要件・勤務条件を確認",
+      "verified": "2026/12/3 エンゲージ個別求人取得。応募導線あり。",
+      "companyUrl": "https://www.raymay.co.jp/",
+      "jobUrl": "https://en-gage.net/user/search/desc/17869813/",
+      "summary": "社内のIT環境を管理し、システムの導入改善に携わる増員募集。",
+      "tasks": [
+        "社内システム開発・運用",
+        "Microsoft 365等のアカウント管理",
+        "IT機器管理・社内問い合わせ対応",
+        "業務改善ツールの導入提案"
+      ],
+      "fit": [
+        "年間休日126日",
+        "通常残業が少ないとの記載",
+        "社内ITと業務改善の両方に関われる"
+      ],
+      "concerns": [
+        "社内SE経験1年以上・Windows運用経験が必須",
+        "早番・遅番あり",
+        "給与下限は年収300万円"
+      ],
+      "checks": [
+        "業務改善経験が社内SE経験に相当するか",
+        "当番頻度・休日対応",
+        "通勤時間と時短相談の可否"
+      ],
+      "isNew": true,
+      "rank": 32
+    },
+    {
       "id": "job-0027",
-      "rank": 32,
+      "rank": 33,
       "company": "シンクロジスティクス株式会社",
       "role": "社内ITサポート・ヘルプデスク",
       "area": "中央区",
@@ -1555,7 +1603,7 @@
     },
     {
       "id": "job-0028",
-      "rank": 33,
+      "rank": 34,
       "company": "西鉄エム・テック株式会社",
       "role": "生命保険の完全内勤事務",
       "area": "中央区",
@@ -1605,7 +1653,7 @@
     },
     {
       "id": "job-0031",
-      "rank": 34,
+      "rank": 35,
       "company": "ヤンマーエネルギーシステム製造",
       "role": "社内SE・DX",
       "area": "糟屋郡",
@@ -1653,7 +1701,7 @@
     },
     {
       "id": "job-0030",
-      "rank": 35,
+      "rank": 36,
       "company": "ユーテック九州",
       "role": "経理事務",
       "area": "博多区",
@@ -1700,7 +1748,7 @@
     },
     {
       "id": "job-0047",
-      "rank": 36,
+      "rank": 37,
       "company": "株式会社タイキ",
       "role": "営業事務・経理補助",
       "area": "早良区",
@@ -1749,7 +1797,7 @@
     },
     {
       "id": "job-0032",
-      "rank": 37,
+      "rank": 38,
       "company": "株式会社double 福岡支店",
       "role": "経理・労務事務（業務フロー改善）",
       "area": "博多区",
@@ -1839,11 +1887,11 @@
         "在宅勤務の適用条件"
       ],
       "commute": "博多駅徒歩3分との掲載。通勤時間は要確認。",
-      "rank": 38
+      "rank": 39
     },
     {
       "id": "job-0033",
-      "rank": 39,
+      "rank": 40,
       "company": "株式会社アーリークロス",
       "role": "企業型DCの金融事務",
       "area": "中央区",
@@ -1892,7 +1940,7 @@
     },
     {
       "id": "job-0034",
-      "rank": 40,
+      "rank": 41,
       "company": "ワークスアイディ",
       "role": "社内SE",
       "area": "博多区",
@@ -1940,7 +1988,7 @@
     },
     {
       "id": "job-0035",
-      "rank": 41,
+      "rank": 42,
       "company": "東京会計株式会社 福岡支店",
       "role": "会計事務（時短正社員）",
       "area": "中央区",
@@ -1988,7 +2036,7 @@
     },
     {
       "id": "job-0036",
-      "rank": 42,
+      "rank": 43,
       "company": "株式会社シード・コーポレーション",
       "role": "社内SE（基幹システム刷新）",
       "area": "中央区",
@@ -2037,7 +2085,7 @@
     },
     {
       "id": "job-0037",
-      "rank": 43,
+      "rank": 44,
       "company": "ミカサ",
       "role": "施設運営管理",
       "area": "東区",
@@ -2126,11 +2174,11 @@
         "在宅・時短制度"
       ],
       "isNew": false,
-      "rank": 44
+      "rank": 45
     },
     {
       "id": "job-0063",
-      "rank": 45,
+      "rank": 46,
       "company": "日之出水道機器株式会社",
       "role": "社内SE（システムサポート）",
       "area": "博多区",
@@ -2150,7 +2198,7 @@
       "priority": 3,
       "priorityLabel": "応募資格を確認",
       "verified": "2026/12/2 doda個別求人確認。掲載予定2027/1/3まで。DX推進職とは別募集。",
-      "isNew": true,
+      "isNew": false,
       "companyUrl": "https://www.hinodesuido.co.jp/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016097518/",
       "summary": "社内IT利用支援から業務改善に発展する募集。",
@@ -2176,7 +2224,7 @@
     },
     {
       "id": "job-0049",
-      "rank": 46,
+      "rank": 47,
       "company": "Aoie",
       "role": "CADアシスタント",
       "area": "博多区",
@@ -2223,8 +2271,55 @@
       ]
     },
     {
+      "id": "job-0038",
+      "rank": 48,
+      "company": "アーキヤマデ",
+      "role": "営業事務",
+      "area": "博多区",
+      "location": "榎田2-1-12",
+      "employment": "正社員",
+      "dailyHours": 7.5,
+      "weeklyHours": 37.5,
+      "hoursLabel": "9:00〜17:30・実働7.5時間／週37.5時間",
+      "pay": "月19.1〜22.58万円・賞与4か月実績",
+      "holidays": 125,
+      "holidaysLabel": "年休125日",
+      "overtime": 10,
+      "overtimeLabel": "月10時間程度",
+      "remote": false,
+      "grade": "B",
+      "fitScore": 75,
+      "priority": 4,
+      "priorityLabel": "比較候補・受付要確認",
+      "verified": "2026/12/1 タウンワークHTTP404・とらばーゆHTTP503。検索結果は条件一致するが、直接取得できず受付状況未確認。",
+      "isNew": false,
+      "companyUrl": "https://www.a-yamade.co.jp/",
+      "jobUrl": "https://townwork.net/viewjob/jobid_46c206a472f01344/",
+      "summary": "時間と休日は良いが、月給が希望水準を下回る。賞与を含む総年収で判断。",
+      "tasks": [
+        "受発注を含む営業事務",
+        "資料・データ作成",
+        "社内外の連絡、営業支援"
+      ],
+      "fit": [
+        "週37.5時間、年休125日",
+        "賞与4か月実績",
+        "東比恵周辺の事業所勤務"
+      ],
+      "concerns": [
+        "月給が低め",
+        "営業支援・電話対応の比率",
+        "DX・業務改善との接続が薄い"
+      ],
+      "checks": [
+        "賞与を含む初年度想定年収",
+        "電話・顧客対応の量",
+        "改善提案やシステム運用の機会"
+      ]
+    },
+    {
       "id": "job-0039",
-      "rank": 47,
+      "rank": 49,
       "company": "新日本製薬株式会社",
       "role": "社内SE（ローコード・RPA・業務システム）",
       "area": "中央区",
@@ -2273,7 +2368,7 @@
     },
     {
       "id": "job-0040",
-      "rank": 48,
+      "rank": 50,
       "company": "西日本空輸",
       "role": "情報システム・総務",
       "area": "東区",
@@ -2320,8 +2415,55 @@
       ]
     },
     {
+      "id": "job-0065",
+      "company": "株式会社サニックスホールディングス",
+      "role": "社内SE（インフラ・クラウド移行）",
+      "area": "博多区",
+      "location": "博多駅東2-1-23",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "8:30〜17:30／実働8時間",
+      "pay": "予定年収430〜540万円",
+      "holidays": 120,
+      "holidaysLabel": "年間休日120日＋計画有給5日＋特別休暇5日",
+      "overtime": 20,
+      "overtimeLabel": "月平均20時間程度",
+      "remote": true,
+      "grade": "B",
+      "fitScore": 73,
+      "priority": 3,
+      "priorityLabel": "インフラ経験要件を確認",
+      "verified": "2026/12/3 doda個別求人取得。掲載予定12/9まで。既存アプリ職とは別求人。",
+      "companyUrl": "https://hd.sanix.jp/",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015987152/",
+      "summary": "グループ拠点のIT基盤刷新を担うインフラ職。",
+      "tasks": [
+        "クラウド移行・ネットワーク管理",
+        "情報セキュリティの整備",
+        "外部ベンダー管理"
+      ],
+      "fit": [
+        "年収430万円以上",
+        "IT基盤の運用改善",
+        "リモート相談可との記載"
+      ],
+      "concerns": [
+        "月平均残業20時間",
+        "インフラ・クラウド経験等が必須",
+        "ベンダー調整・プロジェクト推進が多い"
+      ],
+      "checks": [
+        "在宅頻度",
+        "実際の残業と休日対応",
+        "応募資格と通勤時間"
+      ],
+      "isNew": true,
+      "rank": 51
+    },
+    {
       "id": "job-0041",
-      "rank": 49,
+      "rank": 52,
       "company": "JR九州ビジネスパートナーズ株式会社",
       "role": "経理・財務（業務効率化・DX）",
       "area": "博多区",
@@ -2369,7 +2511,7 @@
     },
     {
       "id": "job-0042",
-      "rank": 50,
+      "rank": 53,
       "company": "LEAD SAIL",
       "role": "一般事務・総務",
       "area": "博多区",
@@ -2415,55 +2557,8 @@
       ]
     },
     {
-      "id": "job-0038",
-      "rank": 51,
-      "company": "アーキヤマデ",
-      "role": "営業事務",
-      "area": "博多区",
-      "location": "榎田2-1-12",
-      "employment": "正社員",
-      "dailyHours": 7.5,
-      "weeklyHours": 37.5,
-      "hoursLabel": "9:00〜17:30・実働7.5時間／週37.5時間",
-      "pay": "月19.1〜22.58万円・賞与4か月実績",
-      "holidays": 125,
-      "holidaysLabel": "年休125日",
-      "overtime": 10,
-      "overtimeLabel": "月10時間程度",
-      "remote": false,
-      "grade": "B",
-      "fitScore": 75,
-      "priority": 4,
-      "priorityLabel": "比較候補・受付要確認",
-      "verified": "2026/12/1 タウンワークHTTP404・とらばーゆHTTP503。検索結果は条件一致するが、直接取得できず受付状況未確認。",
-      "isNew": false,
-      "companyUrl": "https://www.a-yamade.co.jp/",
-      "jobUrl": "https://townwork.net/viewjob/jobid_46c206a472f01344/",
-      "summary": "時間と休日は良いが、月給が希望水準を下回る。賞与を含む総年収で判断。",
-      "tasks": [
-        "受発注を含む営業事務",
-        "資料・データ作成",
-        "社内外の連絡、営業支援"
-      ],
-      "fit": [
-        "週37.5時間、年休125日",
-        "賞与4か月実績",
-        "東比恵周辺の事業所勤務"
-      ],
-      "concerns": [
-        "月給が低め",
-        "営業支援・電話対応の比率",
-        "DX・業務改善との接続が薄い"
-      ],
-      "checks": [
-        "賞与を含む初年度想定年収",
-        "電話・顧客対応の量",
-        "改善提案やシステム運用の機会"
-      ]
-    },
-    {
       "id": "job-0043",
-      "rank": 52,
+      "rank": 54,
       "company": "イワタ工業株式会社",
       "role": "消防設備事業の一般事務",
       "area": "東区",
@@ -2511,7 +2606,7 @@
     },
     {
       "id": "job-0044",
-      "rank": 53,
+      "rank": 55,
       "company": "フィールドアップITN",
       "role": "一般事務",
       "area": "博多区",
@@ -2558,7 +2653,7 @@
     },
     {
       "id": "job-0050",
-      "rank": 54,
+      "rank": 56,
       "company": "株式会社ビーイング",
       "role": "社内DX推進SE",
       "area": "中央区",
@@ -2607,7 +2702,7 @@
     },
     {
       "id": "job-0051",
-      "rank": 55,
+      "rank": 57,
       "company": "株式会社ヌーラボ",
       "role": "情報システム担当",
       "area": "中央区",
@@ -2656,7 +2751,7 @@
     },
     {
       "id": "job-0052",
-      "rank": 56,
+      "rank": 58,
       "company": "福岡国際空港",
       "role": "社内SE",
       "area": "博多区",
@@ -2704,7 +2799,7 @@
     },
     {
       "id": "job-0053",
-      "rank": 57,
+      "rank": 59,
       "company": "学校法人 博多学園",
       "role": "事務職員（総務・経理）",
       "area": "東区",
@@ -2753,7 +2848,7 @@
     },
     {
       "id": "job-0054",
-      "rank": 58,
+      "rank": 60,
       "company": "株式会社産工",
       "role": "経理・総務事務",
       "area": "中央区",
