@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "jobs": [
     {
       "id": "job-remote-0010",
@@ -205,8 +205,59 @@
       "isNew": false
     },
     {
+      "id": "job-remote-0013",
+      "company": "Fair Growth合同会社",
+      "role": "SNS運用スタッフ（データ分析・制作改善）",
+      "area": "全国",
+      "location": "全国・完全在宅",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "10:00〜19:00／実働8時間",
+      "pay": "想定年収350万円〜／月28万円〜",
+      "holidays": 130,
+      "holidaysLabel": "年間休日130日以上・土日祝",
+      "overtime": 1.5,
+      "overtimeLabel": "月平均1.5時間以下（求人票記載）・固定残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "remotePolicy": "全国の自宅等で勤務可能。オンライン研修、チャットとオンライン会議中心。制度の詳細、機材貸与、定例出張・会議頻度は要確認。",
+      "remoteEvidence": "2026/12/3 エンゲージ個別求人の全国どこからでも勤務可能との記載・オンライン研修を確認。NoTrainも11/30に出社なしと募集継続を確認。",
+      "grade": "A",
+      "fitScore": 86,
+      "priority": 2,
+      "priorityLabel": "業務内容と在宅制度を確認",
+      "verified": "2026/12/3 エンゲージ個別求人取得。応募導線あり。",
+      "companyUrl": "https://fair-growth.manus.space/",
+      "jobUrl": "https://en-gage.net/yuta00x00_saiyo/work_17881921/",
+      "summary": "SNSの企画・運用に加え、数値分析やAIを活用した制作改善に取り組む未経験可の募集。",
+      "tasks": [
+        "投稿企画・進行管理",
+        "SNSデータ分析と改善提案",
+        "AIを活用した制作フロー整備"
+      ],
+      "fit": [
+        "全国から在宅勤務可能",
+        "年間休日130日以上",
+        "未経験可・表計算でのデータ管理経験歓迎"
+      ],
+      "concerns": [
+        "週40時間",
+        "顧客調整の負荷と業務の実態を確認",
+        "給与内訳・固定残業の詳細不明"
+      ],
+      "checks": [
+        "研修・定例出張を含む出社義務なしの明文化",
+        "実際の会議頻度と機材貸与",
+        "給与内訳・時短勤務・業務分担"
+      ],
+      "isNew": true,
+      "rank": 5
+    },
+    {
       "id": "job-remote-0003",
-      "rank": 5,
+      "rank": 6,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -257,7 +308,7 @@
     },
     {
       "id": "job-remote-0004",
-      "rank": 6,
+      "rank": 7,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -308,7 +359,7 @@
     },
     {
       "id": "job-remote-0006",
-      "rank": 7,
+      "rank": 8,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -358,7 +409,7 @@
     },
     {
       "id": "job-remote-0005",
-      "rank": 8,
+      "rank": 9,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -447,16 +498,16 @@
         "研修・定例出張の有無",
         "会議頻度・機材貸与・残業実績"
       ],
-      "isNew": true,
+      "isNew": false,
       "fullRemote": true,
       "officeDaysPerMonth": 0,
       "remotePolicy": "五反田オフィスと在宅勤務を本人が選択可能。研修・臨時出張・会議の頻度は要確認。",
       "remoteEvidence": "2026/12/2 公式個別求人票の勤務地欄で出社・在宅の本人選択制を確認。",
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "job-remote-0009",
-      "rank": 10,
+      "rank": 11,
       "area": "全国",
       "location": "全国・年1〜2回出社（東京）",
       "employment": "正社員",
