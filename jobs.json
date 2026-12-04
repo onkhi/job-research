@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "jobs": [
     {
       "id": "job-0001",
@@ -22,7 +22,7 @@
       "fitScore": 98,
       "priority": 1,
       "priorityLabel": "最優先",
-      "verified": "2026/12/1 マイナビ個別求人取得。11/17更新、掲載終了予定2027/1/18に延長。",
+      "verified": "2026/12/5 マイナビ個別求人再確認。掲載終了予定2027/1/18、応募受付表示あり。",
       "isNew": false,
       "companyUrl": "https://www.higashifukuoka.ed.jp/",
       "jobUrl": "https://tenshoku.mynavi.jp/jobinfo-349647-3-4-1/",
@@ -848,13 +848,13 @@
       "holidays": 122,
       "holidaysLabel": "年休122日・完全土日祝・有休平均16日",
       "overtime": 18,
-      "overtimeLabel": "月平均18時間",
+      "overtimeLabel": "平均月18時間程度",
       "remote": true,
       "grade": "B+",
       "fitScore": 88,
       "priority": 2,
       "priorityLabel": "経験直結",
-      "verified": "2026/12/1 個別求人ページ取得。掲載予定期間：2026/10/12（月）～2027/1/10（日）更新日：2026/10/12（月）。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/5 doda個別求人再確認。12/4更新、掲載予定2027/1/10まで。",
       "isNew": false,
       "companyUrl": "https://www.nishitetsu.ne.jp/nis/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016161811/",
@@ -1021,7 +1021,7 @@
         "通勤時間・時短の可否"
       ],
       "id": "job-0066",
-      "isNew": true,
+      "isNew": false,
       "rank": 21
     },
     {
@@ -1911,7 +1911,7 @@
       "fitScore": 80,
       "priority": 3,
       "priorityLabel": "経験・残業条件次第",
-      "verified": "2026/12/1 doda個別求人取得。更新11/10、掲載予定12/9まで。年間休日120日、計画有給・特別休暇各5日（年休とは区別）。",
+      "verified": "2026/12/5 doda個別求人再確認。掲載予定2026/12/9まで。年休120日、計画有給5日・特別休暇5日を含め最大130日。",
       "isNew": false,
       "companyUrl": "https://hd.sanix.jp/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015987153/",
@@ -1981,7 +1981,7 @@
         "通勤時間要確認"
       ],
       "id": "job-0067",
-      "isNew": true,
+      "isNew": false,
       "rank": 41
     },
     {
@@ -2318,8 +2318,55 @@
       ]
     },
     {
+      "company": "ナツアキ株式会社",
+      "role": "総務・経理事務（買掛業務）",
+      "area": "東区",
+      "location": "多の津2-2-1",
+      "employment": "正社員",
+      "dailyHours": null,
+      "weeklyHours": 39.83,
+      "hoursLabel": "1年単位の変形労働制・年2071時間10分（週換算約39.8時間）／平日実働8.5〜9時間",
+      "pay": "月21〜23万円・想定年収292〜356万円",
+      "holidays": 123,
+      "holidaysLabel": "年休123日・基本土日祝、年3〜5回土曜出勤",
+      "overtime": 0,
+      "overtimeLabel": "求人票では残業なし・固定残業代なし",
+      "remote": false,
+      "grade": "B",
+      "fitScore": 76,
+      "priority": 3,
+      "priorityLabel": "給与・長い日次勤務時間を確認",
+      "verified": "2026/12/5 エンゲージ個別求人とハローワーク転載（求人番号40120-30830561、紹介期限2027/2/28）を照合。公式サイトURLは求人票記載、直接取得不可。",
+      "companyUrl": "http://www.natsuaki.co.jp",
+      "jobUrl": "https://en-gage.net/user/search/desc/19033811/",
+      "summary": "雑貨卸売業の経理部門で買掛金関連の事務を担当する未経験可の募集。",
+      "tasks": [
+        "支払明細・会計伝票の処理",
+        "数値照合・入力",
+        "報告書作成"
+      ],
+      "fit": [
+        "残業なしとの記載",
+        "年間休日123日・転勤なし",
+        "Excelの基礎操作を活用できる"
+      ],
+      "concerns": [
+        "想定年収の下限が低い",
+        "平日の実働8.5〜9時間",
+        "業務改善の裁量は不明"
+      ],
+      "checks": [
+        "給与決定基準と賞与",
+        "変形労働制の年間カレンダー",
+        "通勤時間・時短可否・改善業務の範囲"
+      ],
+      "id": "job-0068",
+      "isNew": true,
+      "rank": 49
+    },
+    {
       "id": "job-0049",
-      "rank": 49,
+      "rank": 50,
       "company": "Aoie",
       "role": "CADアシスタント",
       "area": "博多区",
@@ -2367,7 +2414,7 @@
     },
     {
       "id": "job-0038",
-      "rank": 50,
+      "rank": 51,
       "company": "アーキヤマデ",
       "role": "営業事務",
       "area": "博多区",
@@ -2414,7 +2461,7 @@
     },
     {
       "id": "job-0039",
-      "rank": 51,
+      "rank": 52,
       "company": "新日本製薬株式会社",
       "role": "社内SE（ローコード・RPA・業務システム）",
       "area": "中央区",
@@ -2463,7 +2510,7 @@
     },
     {
       "id": "job-0040",
-      "rank": 52,
+      "rank": 53,
       "company": "西日本空輸",
       "role": "情報システム・総務",
       "area": "東区",
@@ -2554,11 +2601,11 @@
         "応募資格と通勤時間"
       ],
       "isNew": false,
-      "rank": 53
+      "rank": 54
     },
     {
       "id": "job-0041",
-      "rank": 54,
+      "rank": 55,
       "company": "JR九州ビジネスパートナーズ株式会社",
       "role": "経理・財務（業務効率化・DX）",
       "area": "博多区",
@@ -2606,7 +2653,7 @@
     },
     {
       "id": "job-0042",
-      "rank": 55,
+      "rank": 56,
       "company": "LEAD SAIL",
       "role": "一般事務・総務",
       "area": "博多区",
@@ -2653,7 +2700,7 @@
     },
     {
       "id": "job-0043",
-      "rank": 56,
+      "rank": 57,
       "company": "イワタ工業株式会社",
       "role": "消防設備事業の一般事務",
       "area": "東区",
@@ -2701,7 +2748,7 @@
     },
     {
       "id": "job-0044",
-      "rank": 57,
+      "rank": 58,
       "company": "フィールドアップITN",
       "role": "一般事務",
       "area": "博多区",
@@ -2748,7 +2795,7 @@
     },
     {
       "id": "job-0050",
-      "rank": 58,
+      "rank": 59,
       "company": "株式会社ビーイング",
       "role": "社内DX推進SE",
       "area": "中央区",
@@ -2797,7 +2844,7 @@
     },
     {
       "id": "job-0051",
-      "rank": 59,
+      "rank": 60,
       "company": "株式会社ヌーラボ",
       "role": "情報システム担当",
       "area": "中央区",
@@ -2846,7 +2893,7 @@
     },
     {
       "id": "job-0052",
-      "rank": 60,
+      "rank": 61,
       "company": "福岡国際空港",
       "role": "社内SE",
       "area": "博多区",
@@ -2894,7 +2941,7 @@
     },
     {
       "id": "job-0053",
-      "rank": 61,
+      "rank": 62,
       "company": "学校法人 博多学園",
       "role": "事務職員（総務・経理）",
       "area": "東区",
@@ -2943,7 +2990,7 @@
     },
     {
       "id": "job-0054",
-      "rank": 62,
+      "rank": 63,
       "company": "株式会社産工",
       "role": "経理・総務事務",
       "area": "中央区",
