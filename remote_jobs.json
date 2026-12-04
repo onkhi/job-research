@@ -1,9 +1,61 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "jobs": [
     {
+      "company": "合同会社キャリア＆パートナーズ",
+      "role": "事務スタッフ（データ集計・バックオフィス）",
+      "area": "全国",
+      "location": "全国・完全在宅",
+      "employment": "正社員",
+      "dailyHours": 7.5,
+      "weeklyHours": 37.5,
+      "hoursLabel": "9:00〜17:30／実働7時間30分",
+      "pay": "入社時想定年収404〜536万円／月27〜38万円＋賞与年2回",
+      "holidays": 125,
+      "holidaysLabel": "年休125日程度・土日祝",
+      "overtime": 5,
+      "overtimeLabel": "平均月5時間程度・残業代全額支給",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "remotePolicy": "全国から勤務可能。本社・取引先への出社は一切不要と求人票に明記。OJT研修・チャットでの支援、オンライン選考。社員交流イベントの参加義務、機材、研修・定例出張の詳細は要確認。",
+      "remoteEvidence": "2026/12/4 doda個別求人の勤務地・勤務時間欄に全国就業可、本社・取引先への出社一切不要、出勤なしと明記。掲載予定2027/2/14まで。",
+      "grade": "A+",
+      "fitScore": 96,
+      "priority": 1,
+      "priorityLabel": "優先・募集実態と雇用条件を確認",
+      "verified": "2026/12/4 doda個別求人・企業公式サイト・Gビズインフォで法人情報確認。2026年4月設立との求人票記載。",
+      "companyUrl": "https://www.career-and-partners.jp/",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016357661/",
+      "summary": "バックオフィス代行会社でデータ入力・集計・資料整理を担当する未経験歓迎の正社員募集。",
+      "tasks": [
+        "データ入力・照合",
+        "資料・データ集計",
+        "ファイル管理",
+        "希望に応じ総務・経理等へ業務拡張"
+      ],
+      "fit": [
+        "実働7.5時間、残業月5時間程度",
+        "全国から出社不要",
+        "想定年収400万円以上・事務未経験可"
+      ],
+      "concerns": [
+        "設立初年度で事業・雇用の安定性は要確認",
+        "顧客対応や採用支援へ職務が広がる可能性",
+        "機材・交流イベント・研修の詳細不明"
+      ],
+      "checks": [
+        "実際の配属と業務内容、給与・賞与の内訳",
+        "研修・イベント・定例出張の出席義務なしを確認",
+        "機材貸与・会議頻度"
+      ],
+      "id": "job-remote-0014",
+      "isNew": true,
+      "rank": 1
+    },
+    {
       "id": "job-remote-0010",
-      "rank": 1,
+      "rank": 2,
       "company": "合同会社YAT",
       "role": "ITサポート事務（AI活用）",
       "area": "全国",
@@ -24,7 +76,7 @@
       "fitScore": 92,
       "priority": 1,
       "priorityLabel": "未経験可・仕事内容と条件を確認後に優先",
-      "verified": "2026/12/1 マイナビ転職個別求人を取得。2026/11/27更新、掲載終了予定2027/1/28。既存の一般事務求人とは給与・ITサポート業務・掲載IDが異なる。",
+      "verified": "2026/12/4 マイナビ個別求人再確認。11/27更新、掲載終了予定2027/1/28。既存の一般事務求人とは給与・ITサポート業務・掲載IDが異なる。",
       "companyUrl": "https://yat-inc.com/",
       "jobUrl": "https://tenshoku.mynavi.jp/jobinfo-457463-1-8-1/",
       "remotePolicy": "全国どこからでも就業可、出社不要。選考もオンライン。週1回程度のチームミーティング、PC貸与と在宅手当月1万円。研修の実施場所・定例出張・時差要件は応募時に再確認。",
@@ -55,7 +107,7 @@
     },
     {
       "id": "job-remote-0001",
-      "rank": 2,
+      "rank": 3,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -104,7 +156,7 @@
     },
     {
       "id": "job-remote-0002",
-      "rank": 3,
+      "rank": 4,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -153,7 +205,7 @@
     },
     {
       "id": "job-remote-0011",
-      "rank": 4,
+      "rank": 5,
       "company": "株式会社Edivule",
       "role": "Power Platformエンジニア",
       "area": "全国",
@@ -252,12 +304,64 @@
         "実際の会議頻度と機材貸与",
         "給与内訳・時短勤務・業務分担"
       ],
+      "isNew": false,
+      "rank": 6
+    },
+    {
+      "company": "株式会社デジタル人事コンサルティング",
+      "role": "オンライン事務（データ入力・集計）",
+      "area": "全国",
+      "location": "全国・完全在宅",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "10:00〜19:00／実働8時間（業務例では9:00〜18:00、要確認）",
+      "pay": "月23〜27万円（賞与・年収要確認）",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・土日祝",
+      "overtime": null,
+      "overtimeLabel": "残業少なめとの記載、実績・固定残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "remotePolicy": "全国から完全在宅、記載住所への出社なし。入社1〜3カ月目の業務例も自宅でオンライン朝礼・チャット連携。機材や定例出張・研修の詳細は要確認。",
+      "remoteEvidence": "2026/12/4 Indeed個別求人の勤務地欄に完全在宅のため出社なし、全国から応募可能と明記。入社直後の業務例も自宅勤務。",
+      "grade": "B+",
+      "fitScore": 82,
+      "priority": 2,
+      "priorityLabel": "年収・雇用条件と業務改善機会を確認",
+      "verified": "2026/12/4 Indeed個別求人および会社公式サイト確認。掲載終了日は不明。勤務時間の本文と業務例に差がある。",
+      "companyUrl": "https://dj-consulting.jp/",
+      "jobUrl": "https://jp.indeed.com/m/viewjob?jk=6141d44163f95848",
+      "summary": "表計算によるデータ集計、資料作成、オンラインでの問い合わせ対応を担う在宅事務。",
+      "tasks": [
+        "スプレッドシートでデータ入力・集計",
+        "資料作成・情報更新",
+        "チャット・メール対応",
+        "希望に応じた業務改善"
+      ],
+      "fit": [
+        "全国から在宅勤務可能",
+        "年休125日、未経験可",
+        "表計算・定型業務から改善への展開"
+      ],
+      "concerns": [
+        "給与下限は年収350万円目安を下回る",
+        "週40時間、日々のオンライン朝礼あり",
+        "求人票は35歳未満の応募要件を明記（例外事由3号のイ）"
+      ],
+      "checks": [
+        "始業終業時刻、賞与・固定残業",
+        "機材貸与、研修・定例出張の義務",
+        "業務改善の裁量と会議頻度"
+      ],
+      "id": "job-remote-0015",
       "isNew": true,
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "job-remote-0003",
-      "rank": 6,
+      "rank": 8,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -308,7 +412,7 @@
     },
     {
       "id": "job-remote-0004",
-      "rank": 7,
+      "rank": 9,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -359,7 +463,7 @@
     },
     {
       "id": "job-remote-0006",
-      "rank": 8,
+      "rank": 10,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -409,7 +513,7 @@
     },
     {
       "id": "job-remote-0005",
-      "rank": 9,
+      "rank": 11,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -503,11 +607,11 @@
       "officeDaysPerMonth": 0,
       "remotePolicy": "五反田オフィスと在宅勤務を本人が選択可能。研修・臨時出張・会議の頻度は要確認。",
       "remoteEvidence": "2026/12/2 公式個別求人票の勤務地欄で出社・在宅の本人選択制を確認。",
-      "rank": 10
+      "rank": 12
     },
     {
       "id": "job-remote-0009",
-      "rank": 11,
+      "rank": 13,
       "area": "全国",
       "location": "全国・年1〜2回出社（東京）",
       "employment": "正社員",
