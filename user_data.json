@@ -254,6 +254,15 @@
         "location": "博多駅東2-1-23",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015987153"
       }
+    },
+    "job-0067": {
+      "excluded": true,
+      "identity": {
+        "company": "新日本製薬株式会社",
+        "role": "社内SE（IT基盤・Microsoft 365運用）",
+        "location": "大手門1-4-7",
+        "jobUrl": "https://hrmos.co/pages/shinnihonseiyaku/jobs/10000052"
+      }
     }
   }
 }
