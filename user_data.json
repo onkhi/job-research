@@ -204,7 +204,14 @@
       }
     },
     "job-0068": {
-      "viewed": true
+      "viewed": true,
+      "excluded": true,
+      "identity": {
+        "company": "ナツアキ株式会社",
+        "role": "総務・経理事務（買掛業務）",
+        "location": "多の津2-2-1",
+        "jobUrl": "https://en-gage.net/user/search/desc/19033811"
+      }
     }
   }
 }
