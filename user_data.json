@@ -281,6 +281,15 @@
         "location": "博多駅東",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016301319"
       }
+    },
+    "job-0025": {
+      "excluded": true,
+      "identity": {
+        "company": "医療法人徳隣会",
+        "role": "IT・DX推進担当",
+        "location": "店屋町",
+        "jobUrl": "https://job-medley.com/etc/1289681"
+      }
     }
   }
 }
