@@ -193,6 +193,15 @@
         "location": "榎田2-1-12",
         "jobUrl": "https://townwork.net/viewjob/jobid_46c206a472f01344"
       }
+    },
+    "job-0049": {
+      "excluded": true,
+      "identity": {
+        "company": "Aoie",
+        "role": "CADアシスタント",
+        "location": "博多駅前",
+        "jobUrl": "https://jp.indeed.com/viewjob?jk=da898c925e80fd23"
+      }
     }
   }
 }
