@@ -245,6 +245,15 @@
         "location": "博多駅南",
         "jobUrl": "https://hrmos.co/pages/worksid/jobs/2294010895475343368"
       }
+    },
+    "job-0056": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社サニックスホールディングス",
+        "role": "社内SE（アプリ・要件定義）",
+        "location": "博多駅東2-1-23",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015987153"
+      }
     }
   }
 }
