@@ -263,6 +263,15 @@
         "location": "大手門1-4-7",
         "jobUrl": "https://hrmos.co/pages/shinnihonseiyaku/jobs/10000052"
       }
+    },
+    "job-0027": {
+      "excluded": true,
+      "identity": {
+        "company": "シンクロジスティクス株式会社",
+        "role": "社内ITサポート・ヘルプデスク",
+        "location": "大名",
+        "jobUrl": "https://hrmos.co/pages/sync-logi/jobs/0000062"
+      }
     }
   }
 }
