@@ -30,6 +30,15 @@
         "location": "全国・在宅",
         "jobUrl": "https://www.blueteam.jp/recruit"
       }
+    },
+    "job-remote-0005": {
+      "excluded": true,
+      "identity": {
+        "company": "税理士法人クレフティ",
+        "role": "会計入力・決算書・税務申告書作成",
+        "location": "全国・完全在宅",
+        "jobUrl": "https://next.rikunabi.com/viewjob/jk365aba49fdc4e0f9"
+      }
     }
   }
 }
