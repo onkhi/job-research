@@ -75,6 +75,15 @@
         "location": "全国・完全在宅",
         "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1308006963862&kjhyoKsNo=&screenId=GECA110020"
       }
+    },
+    "job-remote-0004": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社kubellパートナー",
+        "role": "タクシタ事業 SL候補（経理・労務・事務）",
+        "location": "全国・完全在宅",
+        "jobUrl": "https://herp.careers/careers/companies/kbpinc/jobs/01a08447-862c-7124-892b-5777257131b8"
+      }
     }
   }
 }
