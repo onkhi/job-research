@@ -72,6 +72,19 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
       return Object.entries(userData.jobs).filter(([id,u])=>u.excluded===true&&(id===job.id||u.identity&&matchesIdentity(u.identity,key))).map(([id])=>id);
     }
     function excluded(job){return exclusionIds(job).length>0;}
+    // Display rank is derived from the original recommendation order.
+    // Search, sorting, favorites and temporary hiding do not change overall rank.
+    function buildDisplayRanks(allJobs,isExcluded){
+      const ordered=allJobs.filter(job=>!job.closed&&!isExcluded(job)).sort((a,b)=>a.rank-b.rank);
+      return new Map(ordered.map((job,index)=>[job.id,index+1]));
+    }
+    let displayRanks=new Map();
+    function rankLabel(job){
+      if(job.closed)return "掲載終了";
+      if(!displayRanks.has(job.id))return "順位対象外";
+      return "総合 "+displayRanks.get(job.id)+"位";
+    }
+    function detailSubtitle(job){return job.company+"｜"+job.location+"｜"+rankLabel(job);}
     const headers = key => ({Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",...(key?{Authorization:"Bearer "+key}:{})});
     function decode(s){return new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\s/g,"")),c=>c.charCodeAt(0)));}
     function encode(s){const bytes=new TextEncoder().encode(s);let b="";for(const byte of bytes)b+=String.fromCharCode(byte);return btoa(b);}
@@ -266,7 +279,7 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
           <div class="card-main">
             <div class="card-top">
               <div>
-                <span class="rank">${job.closed ? "過去の掲載" : `総合 ${escapeHTML(job.rank)}位`}</span>
+                <span class="rank">${job.closed ? "過去の掲載" : escapeHTML(rankLabel(job))}</span>
                 <h3 class="job-title">${escapeHTML(job.role)}</h3>
                 <p class="company">${escapeHTML(job.company)}｜${escapeHTML(job.location)}</p>
               </div>
@@ -303,7 +316,7 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
     function tableRowTemplate(job) {
       return `
         <tr>
-          <td>${job.closed ? "—" : escapeHTML(job.rank)}</td>
+          <td>${displayRanks.has(job.id) ? escapeHTML(displayRanks.get(job.id)) : "—"}</td>
           <td><strong>${escapeHTML(job.role)}</strong><small>${escapeHTML(job.company)}</small>${statusTag(job)}${controls(job)}${linksTemplate(job)}</td>
           <td>${escapeHTML(job.location)}<small>${escapeHTML(job.area)}</small>${job.remotePolicy?`<small>${escapeHTML(job.remotePolicy)}</small>`:""}</td>
           <td>${escapeHTML(job.hoursLabel)}</td>
@@ -317,8 +330,10 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
     }
 
     function render() {
+      displayRanks=buildDisplayRanks(jobs,excluded);
       const filtered = getFilteredJobs();
       updateOverview();
+      if(els.dialog.open){const id=els.dialogBody.querySelector("[data-save-detail]")?.dataset.saveDetail;const job=jobs.find(item=>item.id===id);if(job)els.dialogSubtitle.textContent=detailSubtitle(job);}
       els.grid.innerHTML = filtered.map(cardTemplate).join("");
       els.tableBody.innerHTML = filtered.map(tableRowTemplate).join("");
       els.count.innerHTML = `<strong>${filtered.length}件</strong>を表示（削除を除く${jobs.filter(j=>!excluded(j)).length}件）`;
@@ -346,7 +361,7 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
       const job = jobs.find(item => item.id === id);
       if (!job) return;
       els.dialogTitle.textContent = `${job.role}`;
-      els.dialogSubtitle.textContent = `${job.company}｜${job.location}｜${job.closed ? "掲載終了" : `総合${escapeHTML(job.rank)}位`}`;
+      els.dialogSubtitle.textContent = detailSubtitle(job);
       els.dialogBody.innerHTML = `
         ${detailControls(job)}
         <div class="detail-hero">
