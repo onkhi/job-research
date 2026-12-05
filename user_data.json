@@ -344,6 +344,15 @@
         "location": "博多駅東3-1-10",
         "jobUrl": "https://en-gage.net/user/search/desc/8888138"
       }
+    },
+    "job-0018": {
+      "excluded": true,
+      "identity": {
+        "company": "ノアメディカルシステム",
+        "role": "社内SE／IT資産管理・システム運用",
+        "location": "福岡市内",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016279655"
+      }
     }
   }
 }
