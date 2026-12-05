@@ -30,6 +30,18 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
     const statuses = ["","検討中","応募済","面接","内定","見送り"];
     const validIds = new Set(jobs.map(j=>j.id));
     let token = "", userData = {version:2,jobs:{}}, busy = false, loaded = false, pendingAction = null;
+    // Keep editing authentication only in this browser tab's session.
+    const sessionKey = "onkhi/job-research:edit-token";
+    let sessionAvailable = true;
+    function readSessionToken(){
+      if(!production||!sessionAvailable)return token;
+      try{return sessionStorage.getItem(sessionKey)||"";}catch(_){sessionAvailable=false;return token;}
+    }
+    function storeSessionToken(key){
+      if(!production||!sessionAvailable)return;
+      try{if(key)sessionStorage.setItem(sessionKey,key);else sessionStorage.removeItem(sessionKey);}catch(_){sessionAvailable=false;}
+    }
+    function clearToken(){token="";storeSessionToken("");}
     const entry = id => userData.jobs[id] || {};
     function clean(data) {
       if(!data || ![1,2].includes(data.version) || !data.jobs || typeof data.jobs !== "object" || Array.isArray(data.jobs)) throw new Error("保存データの形式が不正です");
@@ -65,11 +77,24 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
     function encode(s){const bytes=new TextEncoder().encode(s);let b="";for(const byte of bytes)b+=String.fromCharCode(byte);return btoa(b);}
     async function readRemote(key=token) {
       const r=await fetch(api+"?ref="+branch,{headers:headers(key),cache:"no-store"});
-      if(!r.ok)throw new Error("GitHub 読み込み失敗 ("+r.status+")");
+      if(!r.ok){const error=new Error("GitHub 読み込み失敗 ("+r.status+")");error.status=r.status;throw error;}
       const f=await r.json();return {sha:f.sha,data:clean(JSON.parse(decode(f.content)))};
     }
     function mode(){els.dialogBody.querySelectorAll("[data-favorite],[data-exclude],[data-restore]").forEach(el=>{el.disabled=busy;});els.dialogBody.querySelectorAll("[data-hide],[data-save-detail],#job-status,#job-memo").forEach(el=>{el.disabled=!token||busy||!loaded;});document.querySelector("#connect").hidden=!!token;document.querySelector("#disconnect").hidden=!token;document.querySelector("#import-label").hidden=!token;document.querySelector("#connect").disabled=busy;document.querySelector("#disconnect").disabled=busy;document.querySelector("#refresh-user").disabled=busy;render();}
-    async function refreshUser(){if(busy)return;busy=true;mode();try{userData=(await readRemote()).data;loaded=true;status.textContent=token?"編集モード・同期済み":"閲覧専用・同期済み";}catch(e){status.textContent=e.message;}finally{busy=false;mode();}}
+    async function refreshUser(){
+      if(busy)return;
+      busy=true;token=readSessionToken();mode();
+      try{
+        userData=(await readRemote()).data;loaded=true;
+        status.textContent=token?(sessionAvailable?"編集モード・同期済み":"編集モード・同期済み（ページ切替時は再認証が必要）"):"閲覧専用・同期済み";
+      }catch(e){
+        if(token&&e.status===401){
+          clearToken();
+          try{userData=(await readRemote("")).data;loaded=true;status.textContent="認証期限切れ・閲覧専用。再接続してください。";}
+          catch(err){status.textContent=err.message;}
+        }else{status.textContent=e.message;}
+      }finally{busy=false;mode();}
+    }
     async function savePatch(patches){
       if(!production||!token||busy||!loaded)return false;
       busy=true;mode();status.textContent="保存中…";
@@ -80,10 +105,10 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
           for(const [id,patch] of Object.entries(patches))next.jobs[id]={...(next.jobs[id]||{}),...patch};
           const r=await fetch(api,{method:"PUT",headers:{...headers(token),"Content-Type":"application/json"},body:JSON.stringify({message:"Update job preferences",branch,sha:latest.sha,content:encode(JSON.stringify(next,null,2)+"\n")})});
           if(r.status===409)continue;
-          if(!r.ok)throw new Error("保存失敗 ("+r.status+")");
+          if(!r.ok){if(r.status===401)clearToken();throw new Error("保存失敗 ("+r.status+")");}
           userData=next;status.textContent="保存完了・端末間同期済み";return true;
         }throw new Error("同時更新の競合が発生しました。再度お試しください。");
-      }catch(e){status.textContent=e.message+"（変更は未保存）";return false;}finally{busy=false;mode();}
+      }catch(e){if(e.status===401)clearToken();status.textContent=e.message+"（変更は未保存）";return false;}finally{busy=false;mode();}
     }
     function controls(job){
       const u=entry(job.id),disabled=!token||busy||!loaded?" disabled":"",actionDisabled=busy?" disabled":"";
@@ -111,15 +136,15 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
       try{
         const r=await fetch("https://api.github.com/repos/onkhi/job-research",{headers:headers(key),cache:"no-store"});
         if(!r.ok||!(await r.json()).permissions?.push)throw new Error("リポジトリの書き込み権限を確認できません");
-        const remote=await readRemote(key);token=key;userData=remote.data;loaded=true;
-        status.textContent="編集モード・接続済み";
+        const remote=await readRemote(key);token=key;storeSessionToken(key);userData=remote.data;loaded=true;
+        status.textContent=sessionAvailable?"編集モード・接続済み":"編集モード・接続済み（ページ切替時は再認証が必要）";
         const action=pendingAction;pendingAction=null;
         if(auth.open)auth.close();busy=false;mode();
         if(action)await performAction(action);
       }catch(e){document.querySelector("#auth-message").textContent=e.message+"。トークンを確認して再試行してください。";status.textContent=e.message;}
       finally{busy=false;submit.disabled=false;cancel.disabled=false;input.disabled=false;mode();}
     };
-    document.querySelector("#disconnect").onclick=()=>{token="";status.textContent="閲覧専用";mode();};
+    document.querySelector("#disconnect").onclick=()=>{clearToken();status.textContent="閲覧専用";mode();};
     document.querySelector("#refresh-user").onclick=refreshUser;
     document.querySelector("#user-filter").onchange=render;
     document.querySelector("#export-user").onclick=()=>{if(!loaded){status.textContent="同期してから出力してください";return;}const url=URL.createObjectURL(new Blob([JSON.stringify(userData,null,2)],{type:"application/json"}));const link=document.createElement("a");link.href=url;link.download="user_data.json";link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
@@ -395,4 +420,5 @@ const response=await fetch(remotePage?"./remote_jobs.json":"./jobs.json",{cache:
     render();
     void refreshUser();
     window.addEventListener("focus",()=>{if(!els.dialog.open&&!auth.open&&!busy)void refreshUser();});
+    window.addEventListener("pageshow",event=>{if(event.persisted&&!busy)void refreshUser();});
 })().catch(error=>{document.querySelector("#result-count").textContent="読み込み失敗："+error.message;});
