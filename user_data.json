@@ -299,6 +299,15 @@
         "location": "馬出3-3-1",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015903572"
       }
+    },
+    "job-0046": {
+      "excluded": true,
+      "identity": {
+        "company": "NX情報システム株式会社",
+        "role": "社内SE（Power Platform・ローコード）",
+        "location": "下呉服町",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016082296"
+      }
     }
   }
 }
