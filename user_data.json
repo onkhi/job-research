@@ -66,6 +66,15 @@
         "location": "全国・在宅",
         "jobUrl": "https://relasic.jp/job/7EBeYEEEEEFLSDvIbi"
       }
+    },
+    "job-remote-0006": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社ウーヴルコンサルティング",
+        "role": "一般事務／全国フルリモート",
+        "location": "全国・完全在宅",
+        "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1308006963862&kjhyoKsNo=&screenId=GECA110020"
+      }
     }
   }
 }
