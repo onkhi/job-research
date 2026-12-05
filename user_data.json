@@ -175,6 +175,15 @@
         "location": "奈多",
         "jobUrl": "https://recruit.fukuoka-airport.jp/fiac/AE1102859745/CDdetail.htm?from=list"
       }
+    },
+    "job-0039": {
+      "excluded": true,
+      "identity": {
+        "company": "新日本製薬株式会社",
+        "role": "社内SE（ローコード・RPA・業務システム）",
+        "location": "大手門",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016282646"
+      }
     }
   }
 }
