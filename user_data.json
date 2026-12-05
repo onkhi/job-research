@@ -184,6 +184,15 @@
         "location": "大手門",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016282646"
       }
+    },
+    "job-0038": {
+      "excluded": true,
+      "identity": {
+        "company": "アーキヤマデ",
+        "role": "営業事務",
+        "location": "榎田2-1-12",
+        "jobUrl": "https://townwork.net/viewjob/jobid_46c206a472f01344"
+      }
     }
   }
 }
