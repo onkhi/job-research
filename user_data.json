@@ -39,6 +39,15 @@
         "location": "全国・完全在宅",
         "jobUrl": "https://next.rikunabi.com/viewjob/jk365aba49fdc4e0f9"
       }
+    },
+    "job-remote-0012": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社HERP",
+        "role": "データエンジニア／分析基盤エンジニア",
+        "location": "全国・完全在宅",
+        "jobUrl": "https://herp.careers/v1/herpinc/0atbNX-93HBq"
+      }
     }
   }
 }
