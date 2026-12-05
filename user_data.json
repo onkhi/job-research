@@ -93,6 +93,15 @@
         "location": "博多駅近辺・月2回程度出社",
         "jobUrl": "https://www.tempstaff.co.jp/jbch/job/fukuoka/40132/sd-59/TS260833552"
       }
+    },
+    "job-0048": {
+      "excluded": true,
+      "identity": {
+        "company": "i-PRO株式会社",
+        "role": "社内SE（SAP運用・製造DX）",
+        "location": "箱崎・貝塚",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015872430"
+      }
     }
   }
 }
