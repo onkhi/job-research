@@ -308,6 +308,15 @@
         "location": "下呉服町",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016082296"
       }
+    },
+    "job-0022": {
+      "excluded": true,
+      "identity": {
+        "company": "キャル",
+        "role": "RPA開発",
+        "location": "福岡市内",
+        "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=4001069605761&screenId=GECA110010"
+      }
     }
   }
 }
