@@ -121,6 +121,15 @@
         "location": "水谷ほか学園各拠点",
         "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=40120-29152661&screenId=GECA110010"
       }
+    },
+    "job-0052": {
+      "excluded": true,
+      "identity": {
+        "company": "福岡国際空港",
+        "role": "社内SE",
+        "location": "福岡空港",
+        "jobUrl": "https://www.pasonacareer.jp/job/81283948"
+      }
     }
   }
 }
