@@ -218,6 +218,15 @@
     },
     "job-0037": {
       "viewed": true
+    },
+    "job-0036": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社シード・コーポレーション",
+        "role": "社内SE（基幹システム刷新）",
+        "location": "薬院",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016502715"
+      }
     }
   }
 }
