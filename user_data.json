@@ -272,6 +272,15 @@
         "location": "大名",
         "jobUrl": "https://hrmos.co/pages/sync-logi/jobs/0000062"
       }
+    },
+    "job-0061": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社スペース",
+        "role": "社内ITヘルプデスク",
+        "location": "博多駅東",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016301319"
+      }
     }
   }
 }
