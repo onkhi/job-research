@@ -290,6 +290,15 @@
         "location": "店屋町",
         "jobUrl": "https://job-medley.com/etc/1289681"
       }
+    },
+    "job-0023": {
+      "excluded": true,
+      "identity": {
+        "company": "福岡小松フォークリフト株式会社",
+        "role": "経理・総務事務",
+        "location": "馬出3-3-1",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015903572"
+      }
     }
   }
 }
