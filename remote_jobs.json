@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "jobs": [
     {
       "company": "合同会社キャリア＆パートナーズ",
@@ -24,7 +24,7 @@
       "fitScore": 96,
       "priority": 1,
       "priorityLabel": "優先・募集実態と雇用条件を確認",
-      "verified": "2026/12/4 doda個別求人・企業公式サイト・Gビズインフォで法人情報確認。2026年4月設立との求人票記載。",
+      "verified": "2026/12/5 doda個別求人再取得。応募導線あり、掲載予定2027/2/14まで。全国勤務・本社および取引先への出社不要、実働7.5時間を再確認。",
       "companyUrl": "https://www.career-and-partners.jp/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016357661/",
       "summary": "バックオフィス代行会社でデータ入力・集計・資料整理を担当する未経験歓迎の正社員募集。",
@@ -50,7 +50,7 @@
         "機材貸与・会議頻度"
       ],
       "id": "job-remote-0014",
-      "isNew": true,
+      "isNew": false,
       "rank": 1
     },
     {
@@ -356,7 +356,7 @@
         "業務改善の裁量と会議頻度"
       ],
       "id": "job-remote-0015",
-      "isNew": true,
+      "isNew": false,
       "rank": 7
     },
     {
@@ -375,15 +375,15 @@
       "remote": true,
       "fullRemote": true,
       "officeDaysPerMonth": 0,
-      "grade": "B+",
-      "priorityLabel": "経験条件次第",
+      "grade": "B",
+      "priorityLabel": "顧客支援・経験要件を確認",
       "isNew": false,
-      "verified": "2026/12/1 Green個別求人取得。勤務地・研修条件明記。応募要件・想定年収・雇用区分の詳細はログインが必要なため過去記録を保持。",
+      "verified": "2026/12/5 Green個別求人再取得。年収350〜600万円、全国勤務、研修も完全在宅と再確認。顧客支援・営業的業務の説明もあり、担当範囲は要確認。",
       "company": "株式会社時空テクノロジーズ",
       "role": "事務・バックオフィス担当",
       "pay": "年収350〜600万円・月27万円〜",
-      "fitScore": 82,
-      "priority": 2,
+      "fitScore": 78,
+      "priority": 3,
       "companyUrl": "https://ziku-tech.com/",
       "jobUrl": "https://www.green-japan.com/company/10528/job/305616",
       "remotePolicy": "研修期間を含め出社不要。希望出社は任意（交通費月2万円上限）。会議頻度、貸与機材・時差は要確認。",
