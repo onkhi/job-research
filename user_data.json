@@ -166,6 +166,15 @@
         "location": "博多駅東2-1-23",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015987152"
       }
+    },
+    "job-0040": {
+      "excluded": true,
+      "identity": {
+        "company": "西日本空輸",
+        "role": "情報システム・総務",
+        "location": "奈多",
+        "jobUrl": "https://recruit.fukuoka-airport.jp/fiac/AE1102859745/CDdetail.htm?from=list"
+      }
     }
   }
 }
