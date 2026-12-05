@@ -148,6 +148,15 @@
         "location": "天神",
         "jobUrl": "https://jp.indeed.com/viewjob?jk=67f35c78ab06dc1d"
       }
+    },
+    "job-0041": {
+      "excluded": true,
+      "identity": {
+        "company": "JR九州ビジネスパートナーズ株式会社",
+        "role": "経理・財務（業務効率化・DX）",
+        "location": "博多駅前・祇園",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016475374"
+      }
     }
   }
 }
