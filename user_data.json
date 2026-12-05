@@ -353,6 +353,15 @@
         "location": "福岡市内",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016279655"
       }
+    },
+    "job-0016": {
+      "excluded": true,
+      "identity": {
+        "company": "西鉄情報システム株式会社",
+        "role": "社内SE（Microsoft 365運用）",
+        "location": "千代県庁口",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016161811"
+      }
     }
   }
 }
