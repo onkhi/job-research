@@ -84,6 +84,15 @@
         "location": "全国・完全在宅",
         "jobUrl": "https://herp.careers/careers/companies/kbpinc/jobs/01a08447-862c-7124-892b-5777257131b8"
       }
+    },
+    "job-0055": {
+      "excluded": true,
+      "identity": {
+        "company": "派遣求人（企業名非公開）",
+        "role": "ほぼ完全在宅の社内ITサポート",
+        "location": "博多駅近辺・月2回程度出社",
+        "jobUrl": "https://www.tempstaff.co.jp/jbch/job/fukuoka/40132/sd-59/TS260833552"
+      }
     }
   }
 }
