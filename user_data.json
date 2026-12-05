@@ -48,6 +48,15 @@
         "location": "全国・完全在宅",
         "jobUrl": "https://herp.careers/v1/herpinc/0atbNX-93HBq"
       }
+    },
+    "job-remote-0009": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社SalesNow",
+        "role": "データエンジニア",
+        "location": "全国・年1〜2回出社（東京）",
+        "jobUrl": "https://www.green-japan.com/company/10396/job/268246"
+      }
     }
   }
 }
