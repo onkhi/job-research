@@ -130,6 +130,15 @@
         "location": "福岡空港",
         "jobUrl": "https://www.pasonacareer.jp/job/81283948"
       }
+    },
+    "job-0051": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社ヌーラボ",
+        "role": "情報システム担当",
+        "location": "天神",
+        "jobUrl": "https://herp.careers/v1/nulab/TbFSMloB26c3"
+      }
     }
   }
 }
