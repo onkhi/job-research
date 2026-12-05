@@ -335,6 +335,15 @@
         "location": "祇園町8-13",
         "jobUrl": "https://herp.careers/v1/cosoji/uwphYXhfDQZ5"
       }
+    },
+    "job-0066": {
+      "excluded": true,
+      "identity": {
+        "company": "関包スチール株式会社",
+        "role": "営業事務（九州支店）",
+        "location": "博多駅東3-1-10",
+        "jobUrl": "https://en-gage.net/user/search/desc/8888138"
+      }
     }
   }
 }
