@@ -317,6 +317,15 @@
         "location": "福岡市内",
         "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=4001069605761&screenId=GECA110010"
       }
+    },
+    "job-0021": {
+      "excluded": true,
+      "identity": {
+        "company": "日之出水道機器株式会社",
+        "role": "社内SE（DX推進）",
+        "location": "博多駅・堅粕",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016225342"
+      }
     }
   }
 }
