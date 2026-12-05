@@ -326,6 +326,15 @@
         "location": "博多駅・堅粕",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016225342"
       }
+    },
+    "job-0020": {
+      "excluded": true,
+      "identity": {
+        "company": "COSOJI株式会社",
+        "role": "営業アシスタント（不動産管理DX・データ集計）",
+        "location": "祇園町8-13",
+        "jobUrl": "https://herp.careers/v1/cosoji/uwphYXhfDQZ5"
+      }
     }
   }
 }
