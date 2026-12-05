@@ -157,6 +157,15 @@
         "location": "博多駅前・祇園",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016475374"
       }
+    },
+    "job-0065": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社サニックスホールディングス",
+        "role": "社内SE（インフラ・クラウド移行）",
+        "location": "博多駅東2-1-23",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015987152"
+      }
     }
   }
 }
