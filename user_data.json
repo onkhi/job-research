@@ -104,7 +104,14 @@
       }
     },
     "job-0054": {
-      "viewed": true
+      "viewed": true,
+      "excluded": true,
+      "identity": {
+        "company": "株式会社産工",
+        "role": "経理・総務事務",
+        "location": "唐人町",
+        "jobUrl": "https://jp.indeed.com/viewjob?jk=e945be18ee7cd208"
+      }
     }
   }
 }
