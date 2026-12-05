@@ -236,6 +236,15 @@
         "location": "春吉・天神南",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016075080"
       }
+    },
+    "job-0034": {
+      "excluded": true,
+      "identity": {
+        "company": "ワークスアイディ",
+        "role": "社内SE",
+        "location": "博多駅南",
+        "jobUrl": "https://hrmos.co/pages/worksid/jobs/2294010895475343368"
+      }
     }
   }
 }
