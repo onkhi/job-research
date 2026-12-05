@@ -227,6 +227,15 @@
         "location": "薬院",
         "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016502715"
       }
+    },
+    "job-0033": {
+      "excluded": true,
+      "identity": {
+        "company": "株式会社アーリークロス",
+        "role": "企業型DCの金融事務",
+        "location": "春吉・天神南",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016075080"
+      }
     }
   }
 }
