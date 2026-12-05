@@ -112,6 +112,15 @@
         "location": "唐人町",
         "jobUrl": "https://jp.indeed.com/viewjob?jk=e945be18ee7cd208"
       }
+    },
+    "job-0053": {
+      "excluded": true,
+      "identity": {
+        "company": "学校法人 博多学園",
+        "role": "事務職員（総務・経理）",
+        "location": "水谷ほか学園各拠点",
+        "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=40120-29152661&screenId=GECA110010"
+      }
     }
   }
 }
