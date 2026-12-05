@@ -57,6 +57,15 @@
         "location": "全国・年1〜2回出社（東京）",
         "jobUrl": "https://www.green-japan.com/company/10396/job/268246"
       }
+    },
+    "job-remote-0008": {
+      "excluded": true,
+      "identity": {
+        "company": "フラー株式会社",
+        "role": "UI/UXデザイナー",
+        "location": "全国・在宅",
+        "jobUrl": "https://relasic.jp/job/7EBeYEEEEEFLSDvIbi"
+      }
     }
   }
 }
