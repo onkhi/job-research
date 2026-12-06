@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "jobs": [
     {
       "id": "job-0001",
-      "rank": 1,
+      "rank": 8,
       "company": "学校法人 東福岡学園",
       "role": "事務職員（経理／総務＋DX）",
       "area": "博多区",
@@ -16,13 +16,13 @@
       "holidays": 122,
       "holidaysLabel": "年休122日・基本土日祝",
       "overtime": null,
-      "overtimeLabel": "原則定時退社の記載・平均実績要確認",
+      "overtimeLabel": "原則定時退社・月30時間以内のタグあり、平均実績要確認",
       "remote": false,
       "grade": "A+",
       "fitScore": 98,
       "priority": 1,
       "priorityLabel": "最優先",
-      "verified": "2026/12/5 マイナビ個別求人再確認。掲載終了予定2027/1/18、応募受付表示あり。",
+      "verified": "2026/12/6 マイナビ個別求人確認。応募受付表示あり、掲載終了予定2027/1/18。",
       "isNew": false,
       "companyUrl": "https://www.higashifukuoka.ed.jp/",
       "jobUrl": "https://tenshoku.mynavi.jp/jobinfo-349647-3-4-1/",
@@ -51,7 +51,7 @@
     },
     {
       "id": "job-0002",
-      "rank": 2,
+      "rank": 1,
       "company": "株式会社 高本損害鑑定事務所",
       "role": "営業事務",
       "area": "博多区",
@@ -99,7 +99,7 @@
     },
     {
       "id": "job-0003",
-      "rank": 3,
+      "rank": 12,
       "company": "リックス株式会社",
       "role": "本社総務",
       "area": "博多区",
@@ -147,7 +147,7 @@
     },
     {
       "id": "job-0004",
-      "rank": 4,
+      "rank": 13,
       "company": "株式会社alliance",
       "role": "経理・一般事務",
       "area": "博多区",
@@ -196,7 +196,7 @@
     },
     {
       "id": "job-0006",
-      "rank": 5,
+      "rank": 3,
       "company": "ワールドシステムサービス",
       "role": "社内SE／ノーコード・ローコード業務改善",
       "area": "博多区",
@@ -244,7 +244,7 @@
     },
     {
       "id": "job-0045",
-      "rank": 6,
+      "rank": 4,
       "company": "株式会社創電",
       "role": "業務推進・営業事務（業務改善ツール導入）",
       "area": "中央区",
@@ -293,7 +293,7 @@
     },
     {
       "id": "job-0007",
-      "rank": 7,
+      "rank": 2,
       "company": "高砂開発株式会社",
       "role": "社内SE（物流IT・未経験可）",
       "area": "中央区",
@@ -312,7 +312,7 @@
       "fitScore": 93,
       "priority": 1,
       "priorityLabel": "優先応募",
-      "verified": "2026/12/1 個別求人ページ取得。掲載予定期間：2026/11/23（月）～2027/2/21（日）更新日：2026/11/23（月）。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/6 doda個別求人確認。応募受付表示あり、掲載終了予定2027/2/21。月平均残業2時間。",
       "isNew": false,
       "companyUrl": "https://www.takasago-jp.com/business/takasago_development.php",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016474631/",
@@ -342,7 +342,7 @@
     },
     {
       "id": "job-0058",
-      "rank": 8,
+      "rank": 18,
       "company": "MCO株式会社",
       "role": "一般事務（データ入力・書類作成）",
       "area": "博多区",
@@ -442,7 +442,7 @@
     },
     {
       "id": "job-0009",
-      "rank": 10,
+      "rank": 19,
       "company": "株式会社パソナ",
       "role": "Power Automate・SharePoint運用支援",
       "area": "博多区",
@@ -490,7 +490,7 @@
     },
     {
       "id": "job-0010",
-      "rank": 11,
+      "rank": 16,
       "company": "富士ソフトサービスビューロ株式会社",
       "role": "事務（営業事務チームの管理業務）",
       "area": "博多区",
@@ -538,7 +538,7 @@
     },
     {
       "id": "job-0011",
-      "rank": 12,
+      "rank": 5,
       "company": "リック株式会社",
       "role": "営業事務（福岡営業所）",
       "area": "博多区",
@@ -587,7 +587,7 @@
     },
     {
       "id": "job-0012",
-      "rank": 13,
+      "rank": 10,
       "company": "トランス・コスモス株式会社",
       "role": "公共施設修繕プロジェクトの事務・データ管理",
       "area": "博多区",
@@ -637,7 +637,7 @@
     },
     {
       "id": "job-0013",
-      "rank": 14,
+      "rank": 6,
       "company": "マンパワー",
       "role": "クラウド管理サポート事務",
       "area": "博多区",
@@ -685,7 +685,7 @@
     },
     {
       "id": "job-0014",
-      "rank": 15,
+      "rank": 7,
       "company": "株式会社GSタカハシ",
       "role": "社内SE（DX推進）",
       "area": "中央区",
@@ -735,7 +735,7 @@
     },
     {
       "id": "job-0015",
-      "rank": 16,
+      "rank": 11,
       "company": "株式会社グリード",
       "role": "経理・総務",
       "area": "博多区",
@@ -783,7 +783,7 @@
     },
     {
       "id": "job-0059",
-      "rank": 17,
+      "rank": 22,
       "company": "アクセンチュア株式会社",
       "role": "業務改善・DXエンジニア／コンサルタント（I&P_SD）",
       "area": "博多区",
@@ -883,7 +883,7 @@
     },
     {
       "id": "job-0017",
-      "rank": 19,
+      "rank": 9,
       "company": "TO Group株式会社",
       "role": "店舗事務スタッフ",
       "area": "博多区",
@@ -1026,7 +1026,7 @@
     },
     {
       "id": "job-0019",
-      "rank": 22,
+      "rank": 14,
       "company": "株式会社ベガコーポレーション",
       "role": "社内SE（ネットワーク・自動化）",
       "area": "博多区",
@@ -1219,7 +1219,7 @@
     },
     {
       "id": "job-0060",
-      "rank": 26,
+      "rank": 25,
       "company": "エムケー精工株式会社 福岡支店",
       "role": "営業事務",
       "area": "東区",
@@ -1365,7 +1365,7 @@
     },
     {
       "id": "job-0024",
-      "rank": 29,
+      "rank": 15,
       "company": "安田株式会社",
       "role": "営業事務（建築用アルミ素材）",
       "area": "博多区",
@@ -1462,7 +1462,7 @@
     },
     {
       "id": "job-0026",
-      "rank": 31,
+      "rank": 26,
       "company": "あおいホーム",
       "role": "総務・経理・営業事務",
       "area": "糟屋郡",
@@ -1597,7 +1597,7 @@
         "通勤時間と時短相談の可否"
       ],
       "isNew": false,
-      "rank": 33
+      "rank": 28
     },
     {
       "id": "job-0027",
@@ -1650,7 +1650,7 @@
     },
     {
       "id": "job-0028",
-      "rank": 35,
+      "rank": 17,
       "company": "西鉄エム・テック株式会社",
       "role": "生命保険の完全内勤事務",
       "area": "中央区",
@@ -1700,7 +1700,7 @@
     },
     {
       "id": "job-0031",
-      "rank": 36,
+      "rank": 999,
       "company": "ヤンマーエネルギーシステム製造",
       "role": "社内SE・DX",
       "area": "糟屋郡",
@@ -1713,17 +1713,17 @@
       "holidays": 125,
       "holidaysLabel": "年休125日",
       "overtime": 20,
-      "overtimeLabel": "月20時間以内",
+      "overtimeLabel": "会社平均月20時間程度（部署別は要確認）",
       "remote": false,
-      "grade": "B+",
-      "fitScore": 83,
-      "priority": 3,
-      "priorityLabel": "挑戦枠",
-      "verified": "2026/12/1 個別求人ページ取得。最新の受付状況と条件は応募前に確認。",
+      "grade": "D",
+      "fitScore": 0,
+      "priority": 4,
+      "priorityLabel": "推薦対象外（残業基準）",
+      "verified": "2026/12/6 パソナ個別求人確認。会社平均残業月20時間程度。残業基準により推薦対象外。",
       "isNew": false,
       "companyUrl": "https://www.yanmar.com/jp/about/company/yesm/",
       "jobUrl": "https://www.pasonacareer.jp/job/81284304/",
-      "summary": "待遇と仕事内容は強いが、クラウド・SQL・VBA・Python等の技術水準が高い。",
+      "summary": "会社平均残業が月20時間程度のため推薦対象外。掲載自体は継続。",
       "tasks": [
         "業務フローの可視化・改善",
         "クラウド、基幹システム",
@@ -1744,11 +1744,12 @@
         "入社時に必要な技術水準",
         "教育体制と担当開始範囲",
         "残業の部署平均と繁忙期"
-      ]
+      ],
+      "recommendationExcluded": true
     },
     {
       "id": "job-0030",
-      "rank": 37,
+      "rank": 20,
       "company": "ユーテック九州",
       "role": "経理事務",
       "area": "博多区",
@@ -1795,7 +1796,7 @@
     },
     {
       "id": "job-0047",
-      "rank": 38,
+      "rank": 21,
       "company": "株式会社タイキ",
       "role": "営業事務・経理補助",
       "area": "早良区",
@@ -1844,7 +1845,7 @@
     },
     {
       "id": "job-0032",
-      "rank": 39,
+      "rank": 29,
       "company": "株式会社double 福岡支店",
       "role": "経理・労務事務（業務フロー改善）",
       "area": "博多区",
@@ -2083,7 +2084,7 @@
     },
     {
       "id": "job-0035",
-      "rank": 44,
+      "rank": 23,
       "company": "東京会計株式会社 福岡支店",
       "role": "会計事務（時短正社員）",
       "area": "中央区",
@@ -2180,7 +2181,7 @@
     },
     {
       "id": "job-0037",
-      "rank": 46,
+      "rank": 24,
       "company": "ミカサ",
       "role": "施設運営管理",
       "area": "東区",
@@ -2269,11 +2270,11 @@
         "在宅・時短制度"
       ],
       "isNew": false,
-      "rank": 47
+      "rank": 27
     },
     {
       "id": "job-0063",
-      "rank": 48,
+      "rank": 30,
       "company": "日之出水道機器株式会社",
       "role": "社内SE（システムサポート）",
       "area": "博多区",
@@ -2361,7 +2362,7 @@
         "通勤時間・時短可否・改善業務の範囲"
       ],
       "id": "job-0068",
-      "isNew": true,
+      "isNew": false,
       "rank": 49
     },
     {
@@ -2653,7 +2654,7 @@
     },
     {
       "id": "job-0042",
-      "rank": 56,
+      "rank": 32,
       "company": "LEAD SAIL",
       "role": "一般事務・総務",
       "area": "博多区",
@@ -2700,7 +2701,7 @@
     },
     {
       "id": "job-0043",
-      "rank": 57,
+      "rank": 31,
       "company": "イワタ工業株式会社",
       "role": "消防設備事業の一般事務",
       "area": "東区",
@@ -2748,7 +2749,7 @@
     },
     {
       "id": "job-0044",
-      "rank": 58,
+      "rank": 33,
       "company": "フィールドアップITN",
       "role": "一般事務",
       "area": "博多区",
