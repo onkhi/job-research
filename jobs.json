@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "jobs": [
     {
       "id": "job-0001",
@@ -118,7 +118,7 @@
       "fitScore": 96,
       "priority": 1,
       "priorityLabel": "最優先",
-      "verified": "2026/12/1 個別求人ページ取得。掲載予定期間：2026/10/8（木）～2027/1/6（水）更新日：2026/10/28（水）。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/7 doda個別求人取得。掲載予定2027/1/6まで、応募導線あり。総務グループは基本残業なし、年休125日。平均実績の数値は要確認。",
       "isNew": false,
       "companyUrl": "https://www.rix.co.jp/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016034472/",
@@ -215,7 +215,7 @@
       "fitScore": 94,
       "priority": 1,
       "priorityLabel": "キャリアアップ",
-      "verified": "2026/12/1 個別求人ページ取得。掲載予定期間：2026/9/24（木）～2026/12/16（水）更新日：2026/9/24（木）。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/7 doda個別求人取得。掲載予定2026/12/16まで、応募導線あり。残業月10時間程度、Kintone導入・改善業務。",
       "isNew": false,
       "companyUrl": "https://worldss.co.jp/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015981246/",
@@ -704,7 +704,7 @@
       "fitScore": 90,
       "priority": 1,
       "priorityLabel": "掲載中・業務要件確認",
-      "verified": "2026/12/1 旧ハローワーク票は11/30紹介期限。doda同職種・同勤務地個別求人（掲載予定12/6まで）を取得し、11/18更新版の条件へ変更。媒体・更新版により給与と残業の表記差あり。",
+      "verified": "2026/12/7 doda個別求人取得。掲載予定期間は12/6まで。取得ページには応募導線が残るため、現在の受付可否は要確認。月2時間程度の残業表記。",
       "isNew": false,
       "companyUrl": "https://www.gs-takahashi.co.jp/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015865642/",
