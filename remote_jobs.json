@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "jobs": [
     {
       "company": "合同会社キャリア＆パートナーズ",
@@ -24,7 +24,7 @@
       "fitScore": 96,
       "priority": 1,
       "priorityLabel": "優先・募集実態と雇用条件を確認",
-      "verified": "2026/12/5 doda個別求人再取得。応募導線あり、掲載予定2027/2/14まで。全国勤務・本社および取引先への出社不要、実働7.5時間を再確認。",
+      "verified": "2026/12/6 doda個別求人再取得。掲載予定2027/2/14まで。全国勤務・出社不要・実働7.5時間・平均残業月5時間程度を確認。",
       "companyUrl": "https://www.career-and-partners.jp/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016357661/",
       "summary": "バックオフィス代行会社でデータ入力・集計・資料整理を担当する未経験歓迎の正社員募集。",
@@ -54,109 +54,8 @@
       "rank": 1
     },
     {
-      "id": "job-remote-0010",
-      "rank": 2,
-      "company": "合同会社YAT",
-      "role": "ITサポート事務（AI活用）",
-      "area": "全国",
-      "location": "全国・完全在宅",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "9:00〜18:00・実働8時間／フレックス（コア12〜16時）",
-      "pay": "初年度年収400〜600万円・月28〜40万円＋賞与年2回",
-      "holidays": 120,
-      "holidaysLabel": "年休120日以上・土日祝（正確な日数は要確認）",
-      "overtime": null,
-      "overtimeLabel": "残業ほぼなしの記載・平均実績・固定残業要確認",
-      "remote": true,
-      "fullRemote": true,
-      "officeDaysPerMonth": 0,
-      "grade": "A",
-      "fitScore": 92,
-      "priority": 1,
-      "priorityLabel": "未経験可・仕事内容と条件を確認後に優先",
-      "verified": "2026/12/4 マイナビ個別求人再確認。11/27更新、掲載終了予定2027/1/28。既存の一般事務求人とは給与・ITサポート業務・掲載IDが異なる。",
-      "companyUrl": "https://yat-inc.com/",
-      "jobUrl": "https://tenshoku.mynavi.jp/jobinfo-457463-1-8-1/",
-      "remotePolicy": "全国どこからでも就業可、出社不要。選考もオンライン。週1回程度のチームミーティング、PC貸与と在宅手当月1万円。研修の実施場所・定例出張・時差要件は応募時に再確認。",
-      "remoteEvidence": "2026/12/1 マイナビ転職個別求人の勤務地欄で全国フルリモート・出社不要、福岡県を含む全都道府県の勤務可を確認。選考は内定までオンライン。",
-      "summary": "IT機器やシステムのサポート、事務・AIツール活用に関わる未経験可の正社員求人。",
-      "tasks": [
-        "PC・システム操作案内とトラブル対応",
-        "アカウント管理・IT機器設定補助",
-        "データ入力・資料作成",
-        "メール・電話の問い合わせ対応"
-      ],
-      "fit": [
-        "完全在宅・未経験可",
-        "年収400万円以上、フレックス",
-        "PC・ITサポートと業務効率化に接続"
-      ],
-      "concerns": [
-        "週40時間、実残業時間と固定残業の有無が不明",
-        "電話対応・問い合わせ対応が含まれる",
-        "事業規模・実際の配属とIT支援の比率を確認"
-      ],
-      "checks": [
-        "研修・出張も含め出社ゼロ、会議の頻度",
-        "実際の問い合わせ件数・電話比率",
-        "年収内訳・時短相談の可否"
-      ],
-      "isNew": false
-    },
-    {
-      "id": "job-remote-0001",
-      "rank": 3,
-      "area": "全国",
-      "location": "全国・完全在宅",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "標準8時間・フレックス（コア10〜16時）／時短勤務制度あり",
-      "holidays": 125,
-      "holidaysLabel": "年休125日以上・土日祝",
-      "overtime": null,
-      "overtimeLabel": "固定残業10時間分・実残業要確認",
-      "remote": true,
-      "fullRemote": true,
-      "officeDaysPerMonth": 0,
-      "grade": "A",
-      "priorityLabel": "優先・条件確認",
-      "isNew": false,
-      "verified": "2026/12/1 engage企業掲載の個別求人取得（11/20更新）。標準8時間・年休125日以上・時短勤務制度、固定残業10時間分。",
-      "company": "株式会社G.C FACTORY",
-      "role": "AI活用リーガルオペレーション（法務アシスタント）",
-      "pay": "年収320〜420万円",
-      "fitScore": 92,
-      "priority": 1,
-      "companyUrl": "https://gcf.co.jp/",
-      "jobUrl": "https://en-gage.net/gcf_saiyo1/work_18446923/?via_recruit_page=1",
-      "remotePolicy": "完全在宅募集・転勤なし。研修・出張の有無、会議頻度・時差は要確認。PC貸与。",
-      "remoteEvidence": "2026/12/1 engage個別求人の勤務地欄にフルリモート（完全在宅）。PC貸与。",
-      "summary": "AIを活用した法務アシスタント。未経験可で時短制度がある。",
-      "tasks": [
-        "AIによる法務業務の補助",
-        "法務資料の整理"
-      ],
-      "fit": [
-        "法務業界経験不問",
-        "時短制度、年休125日以上",
-        "情報整理・AI活用"
-      ],
-      "concerns": [
-        "通常週40時間（時短の具体条件は要確認）",
-        "年収下限320万円・固定残業10時間分"
-      ],
-      "checks": [
-        "時短正社員の条件",
-        "研修・出社義務なしの確認",
-        "会議頻度"
-      ]
-    },
-    {
       "id": "job-remote-0002",
-      "rank": 4,
+      "rank": 2,
       "area": "全国",
       "location": "全国・完全在宅",
       "employment": "正社員",
@@ -177,7 +76,7 @@
       "company": "合同会社YAT",
       "role": "一般事務",
       "pay": "年収350〜490万円・月25万円〜",
-      "fitScore": 90,
+      "fitScore": 87,
       "priority": 1,
       "companyUrl": "https://yat-inc.com/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016230348/",
@@ -202,59 +101,6 @@
         "研修方法",
         "採用主体と実際の業務・給与内訳"
       ]
-    },
-    {
-      "id": "job-remote-0011",
-      "rank": 5,
-      "company": "株式会社Edivule",
-      "role": "Power Platformエンジニア",
-      "area": "全国",
-      "location": "全国・完全在宅",
-      "employment": "正社員",
-      "dailyHours": 8,
-      "weeklyHours": 40,
-      "hoursLabel": "10:00〜19:00・実働8時間（Indeed求人は固定時間制）",
-      "pay": "月35〜65万円＋賞与年2回（4か月分支給と記載）",
-      "holidays": 125,
-      "holidaysLabel": "年休125日・土日祝",
-      "overtime": null,
-      "overtimeLabel": "固定残業なし・月20時間以内のタグ、実残業要確認",
-      "remote": true,
-      "fullRemote": true,
-      "officeDaysPerMonth": 0,
-      "grade": "A−",
-      "fitScore": 90,
-      "priority": 2,
-      "priorityLabel": "業務自動化経験の応募要件を確認",
-      "verified": "2026/12/1 Indeed個別求人を取得、公式企業サイト・paiza同職種と照合。媒体間で経験要件、勤務形態、試用期間に差があるためIndeed求人条件を主として記載。",
-      "companyUrl": "https://edivule.com/",
-      "jobUrl": "https://jp.indeed.com/viewjob?jk=a19271fe860c5030",
-      "remotePolicy": "勤務地フルリモート、100%自社案件・SESなし。paiza同職種で全国勤務可能、出社義務なしと明記。PC貸与。研修・定例出張・時差・会議頻度は確認が必要。",
-      "remoteEvidence": "2026/12/1 Indeed個別求人の勤務地・仕事内容欄でフルリモートを確認。paiza個別求人 https://paiza.jp/career/job_offers/35287 の全国対応・出社義務なしを照合。",
-      "summary": "Microsoftのローコード製品を活用し、業務アプリ開発や自動化、データ可視化・統合を行う。",
-      "tasks": [
-        "Power Appsで業務アプリ開発",
-        "Power Automateで業務フロー自動化",
-        "Power BIでレポート設計",
-        "SharePoint・Dataverse・Microsoft 365連携"
-      ],
-      "fit": [
-        "Power Automate・SharePoint・Teams連携が業務に直結",
-        "年休125日、固定残業なし、完全在宅",
-        "Indeedではいずれかの対象ツールの開発・構築経験1年以上が必須"
-      ],
-      "concerns": [
-        "週40時間、顧客の要件整理・運用支援を含む",
-        "paizaは別途システム開発実務5年以上が条件のため応募枠の違いに注意",
-        "勤務形態・試用期間の媒体差あり"
-      ],
-      "checks": [
-        "社内業務改善の実務が開発・構築経験として評価されるか",
-        "雇用形態・試用期間、固定勤務かフレックスか",
-        "研修・出張の有無、顧客との会議頻度",
-        "実残業と時短相談可否"
-      ],
-      "isNew": false
     },
     {
       "id": "job-remote-0013",
@@ -305,7 +151,161 @@
         "給与内訳・時短勤務・業務分担"
       ],
       "isNew": false,
-      "rank": 6
+      "rank": 3
+    },
+    {
+      "id": "job-remote-0010",
+      "rank": 4,
+      "company": "合同会社YAT",
+      "role": "ITサポート事務（AI活用）",
+      "area": "全国",
+      "location": "全国・完全在宅",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:00〜18:00・実働8時間／フレックス（コア12〜16時）",
+      "pay": "初年度年収400〜600万円・月28〜40万円＋賞与年2回",
+      "holidays": 120,
+      "holidaysLabel": "年休120日以上・土日祝（正確な日数は要確認）",
+      "overtime": null,
+      "overtimeLabel": "残業ほぼなしの記載・平均実績・固定残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "B",
+      "fitScore": 80,
+      "priority": 3,
+      "priorityLabel": "実残業時間要確認・低優先",
+      "verified": "2026/12/6 マイナビ個別求人再取得。掲載予定2027/1/28まで。全国勤務・出社不要・実働8時間・残業ほぼなし（数値不明）を確認。",
+      "companyUrl": "https://yat-inc.com/",
+      "jobUrl": "https://tenshoku.mynavi.jp/jobinfo-457463-1-8-1/",
+      "remotePolicy": "全国どこからでも就業可、出社不要。選考もオンライン。週1回程度のチームミーティング、PC貸与と在宅手当月1万円。研修の実施場所・定例出張・時差要件は応募時に再確認。",
+      "remoteEvidence": "2026/12/1 マイナビ転職個別求人の勤務地欄で全国フルリモート・出社不要、福岡県を含む全都道府県の勤務可を確認。選考は内定までオンライン。",
+      "summary": "IT機器やシステムのサポート、事務・AIツール活用に関わる未経験可の正社員求人。",
+      "tasks": [
+        "PC・システム操作案内とトラブル対応",
+        "アカウント管理・IT機器設定補助",
+        "データ入力・資料作成",
+        "メール・電話の問い合わせ対応"
+      ],
+      "fit": [
+        "完全在宅・未経験可",
+        "年収400万円以上、フレックス",
+        "PC・ITサポートと業務効率化に接続"
+      ],
+      "concerns": [
+        "週40時間、実残業時間と固定残業の有無が不明",
+        "電話対応・問い合わせ対応が含まれる",
+        "事業規模・実際の配属とIT支援の比率を確認"
+      ],
+      "checks": [
+        "研修・出張も含め出社ゼロ、会議の頻度",
+        "実際の問い合わせ件数・電話比率",
+        "年収内訳・時短相談の可否"
+      ],
+      "isNew": false
+    },
+    {
+      "id": "job-remote-0001",
+      "rank": 5,
+      "area": "全国",
+      "location": "全国・完全在宅",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "標準8時間・フレックス（コア10〜16時）／時短勤務制度あり",
+      "holidays": 125,
+      "holidaysLabel": "年休125日以上・土日祝",
+      "overtime": null,
+      "overtimeLabel": "固定残業10時間分・実残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "B",
+      "priorityLabel": "実残業時間要確認・低優先",
+      "isNew": false,
+      "verified": "2026/12/1 engage企業掲載の個別求人取得（11/20更新）。標準8時間・年休125日以上・時短勤務制度、固定残業10時間分。",
+      "company": "株式会社G.C FACTORY",
+      "role": "AI活用リーガルオペレーション（法務アシスタント）",
+      "pay": "年収320〜420万円",
+      "fitScore": 80,
+      "priority": 3,
+      "companyUrl": "https://gcf.co.jp/",
+      "jobUrl": "https://en-gage.net/gcf_saiyo1/work_18446923/?via_recruit_page=1",
+      "remotePolicy": "完全在宅募集・転勤なし。研修・出張の有無、会議頻度・時差は要確認。PC貸与。",
+      "remoteEvidence": "2026/12/1 engage個別求人の勤務地欄にフルリモート（完全在宅）。PC貸与。",
+      "summary": "AIを活用した法務アシスタント。未経験可で時短制度がある。",
+      "tasks": [
+        "AIによる法務業務の補助",
+        "法務資料の整理"
+      ],
+      "fit": [
+        "法務業界経験不問",
+        "時短制度、年休125日以上",
+        "情報整理・AI活用"
+      ],
+      "concerns": [
+        "通常週40時間（時短の具体条件は要確認）",
+        "年収下限320万円・固定残業10時間分"
+      ],
+      "checks": [
+        "時短正社員の条件",
+        "研修・出社義務なしの確認",
+        "会議頻度"
+      ]
+    },
+    {
+      "id": "job-remote-0011",
+      "rank": 6,
+      "company": "株式会社Edivule",
+      "role": "Power Platformエンジニア",
+      "area": "全国",
+      "location": "全国・完全在宅",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "10:00〜19:00・実働8時間（Indeed求人は固定時間制）",
+      "pay": "月35〜65万円＋賞与年2回（4か月分支給と記載）",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・土日祝",
+      "overtime": null,
+      "overtimeLabel": "固定残業なし・月20時間以内のタグ、実残業要確認",
+      "remote": true,
+      "fullRemote": true,
+      "officeDaysPerMonth": 0,
+      "grade": "A−",
+      "fitScore": 78,
+      "priority": 3,
+      "priorityLabel": "実残業時間要確認・低優先",
+      "verified": "2026/12/1 Indeed個別求人を取得、公式企業サイト・paiza同職種と照合。媒体間で経験要件、勤務形態、試用期間に差があるためIndeed求人条件を主として記載。",
+      "companyUrl": "https://edivule.com/",
+      "jobUrl": "https://jp.indeed.com/viewjob?jk=a19271fe860c5030",
+      "remotePolicy": "勤務地フルリモート、100%自社案件・SESなし。paiza同職種で全国勤務可能、出社義務なしと明記。PC貸与。研修・定例出張・時差・会議頻度は確認が必要。",
+      "remoteEvidence": "2026/12/1 Indeed個別求人の勤務地・仕事内容欄でフルリモートを確認。paiza個別求人 https://paiza.jp/career/job_offers/35287 の全国対応・出社義務なしを照合。",
+      "summary": "Microsoftのローコード製品を活用し、業務アプリ開発や自動化、データ可視化・統合を行う。",
+      "tasks": [
+        "Power Appsで業務アプリ開発",
+        "Power Automateで業務フロー自動化",
+        "Power BIでレポート設計",
+        "SharePoint・Dataverse・Microsoft 365連携"
+      ],
+      "fit": [
+        "Power Automate・SharePoint・Teams連携が業務に直結",
+        "年休125日、固定残業なし、完全在宅",
+        "Indeedではいずれかの対象ツールの開発・構築経験1年以上が必須"
+      ],
+      "concerns": [
+        "週40時間、顧客の要件整理・運用支援を含む",
+        "paizaは別途システム開発実務5年以上が条件のため応募枠の違いに注意",
+        "勤務形態・試用期間の媒体差あり"
+      ],
+      "checks": [
+        "社内業務改善の実務が開発・構築経験として評価されるか",
+        "雇用形態・試用期間、固定勤務かフレックスか",
+        "研修・出張の有無、顧客との会議頻度",
+        "実残業と時短相談可否"
+      ],
+      "isNew": false
     },
     {
       "company": "株式会社デジタル人事コンサルティング",
@@ -327,9 +327,9 @@
       "remotePolicy": "全国から完全在宅、記載住所への出社なし。入社1〜3カ月目の業務例も自宅でオンライン朝礼・チャット連携。機材や定例出張・研修の詳細は要確認。",
       "remoteEvidence": "2026/12/4 Indeed個別求人の勤務地欄に完全在宅のため出社なし、全国から応募可能と明記。入社直後の業務例も自宅勤務。",
       "grade": "B+",
-      "fitScore": 82,
-      "priority": 2,
-      "priorityLabel": "年収・雇用条件と業務改善機会を確認",
+      "fitScore": 70,
+      "priority": 3,
+      "priorityLabel": "実残業時間要確認・低優先",
       "verified": "2026/12/4 Indeed個別求人および会社公式サイト確認。掲載終了日は不明。勤務時間の本文と業務例に差がある。",
       "companyUrl": "https://dj-consulting.jp/",
       "jobUrl": "https://jp.indeed.com/m/viewjob?jk=6141d44163f95848",
@@ -376,13 +376,13 @@
       "fullRemote": true,
       "officeDaysPerMonth": 0,
       "grade": "B",
-      "priorityLabel": "顧客支援・経験要件を確認",
+      "priorityLabel": "実残業時間要確認・低優先",
       "isNew": false,
       "verified": "2026/12/5 Green個別求人再取得。年収350〜600万円、全国勤務、研修も完全在宅と再確認。顧客支援・営業的業務の説明もあり、担当範囲は要確認。",
       "company": "株式会社時空テクノロジーズ",
       "role": "事務・バックオフィス担当",
       "pay": "年収350〜600万円・月27万円〜",
-      "fitScore": 78,
+      "fitScore": 66,
       "priority": 3,
       "companyUrl": "https://ziku-tech.com/",
       "jobUrl": "https://www.green-japan.com/company/10528/job/305616",
