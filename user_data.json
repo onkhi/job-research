@@ -374,6 +374,15 @@
     },
     "job-remote-0014": {
       "favorite": true
+    },
+    "job-0069": {
+      "excluded": true,
+      "identity": {
+        "company": "九州地理情報株式会社",
+        "role": "事務系総合職／将来のリーダー候補",
+        "location": "福岡市東区青葉",
+        "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016231848"
+      }
     }
   }
 }
