@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "jobs": [
     {
       "id": "job-0001",
@@ -453,19 +453,19 @@
       "weeklyHours": 36.67,
       "hoursLabel": "9:00〜17:20・実働7時間20分",
       "pay": "月給32.51万円",
-      "holidays": 120,
-      "holidaysLabel": "土日祝休み",
+      "holidays": null,
+      "holidaysLabel": "土日祝休み・年間休日数は要確認",
       "overtime": null,
-      "overtimeLabel": "月20時間以内の過去掲載情報・実績要確認",
+      "overtimeLabel": "求人票は残業10時間以内・実残業平均は要確認",
       "remote": true,
       "grade": "A",
       "fitScore": 92,
       "priority": 3,
       "priorityLabel": "経験直結・受付要確認",
-      "verified": "2026/12/1 パソナ旧個別ページはJavaScript認証画面のみ。新しい同職種の仕事番号600119286203も検索で確認したが本文取得不可。募集状況・条件を確認できず、旧リンクを保持。",
+      "verified": "2026/12/10 Indeed同一仕事番号600119286201の個別票確認。募集表示あり、2027/1/1開始予定。公式受付は要確認。",
       "isNew": false,
       "companyUrl": "https://www.pasona.co.jp/",
-      "jobUrl": "https://www.pasona.co.jp/xtech-jobsearch/1009/detail/000000600119286201",
+      "jobUrl": "https://jp.indeed.com/viewjob?jk=3f103e9c6e0ba476",
       "summary": "SharePoint管理とPower Automate／Appsの保守が中心で、業務改善に直接関わる求人。",
       "tasks": [
         "SharePointの管理",
@@ -3327,6 +3327,58 @@
         "日常の顧客対応とチーム管理の比率",
         "時差・短時間勤務の可否",
         "提示給与、試用期間中の条件"
+      ]
+    },
+    {
+      "id": "job-0070",
+      "rank": 20.5,
+      "company": "株式会社3S",
+      "role": "時短正社員バックオフィス業務",
+      "area": "博多区",
+      "location": "博多駅中央街",
+      "employment": "正社員",
+      "dailyHours": 6,
+      "weeklyHours": 30,
+      "hoursLabel": "標準9:00〜16:00（休憩60分）・週約30時間、フレックス",
+      "pay": "月18.75〜26.25万円・基本給年225〜315万円、賞与別（実績0〜10万円の記載）",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・土日祝",
+      "overtime": 2,
+      "overtimeLabel": "月平均2時間・固定残業代なし",
+      "remote": false,
+      "grade": "B+",
+      "fitScore": 87,
+      "priority": 2,
+      "priorityLabel": "時短正社員・提示額を確認",
+      "verified": "2026/12/10 ハローワーク公式求人詳細・求人票（40010-70664361）を確認。紹介期限2027/1/31、オンライン自主応募可。",
+      "isNew": true,
+      "companyUrl": "https://www.3s-style.com/",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jGSHNo=rTAjfIdfeV7HzOiFq4a2tQ%3D%3D&kJKbn=1&kJNo=4001070664361&kSNo=&newArrived=&screenId=GECA110010&shogaiKbn=0&tatZngy=1",
+      "summary": "短時間正社員でバックオフィスと業務改善を担当。給与水準は比較上の注意点。",
+      "tasks": [
+        "総務・労務・経理",
+        "電話・メールでの顧客対応",
+        "契約・請求事務",
+        "業務フロー改善・IT導入",
+        "数値管理・資料作成"
+      ],
+      "fit": [
+        "週約30時間",
+        "月平均残業2時間",
+        "年休125日",
+        "業務改善とクラウドツール活用"
+      ],
+      "concerns": [
+        "基本給年225〜315万円（賞与別）",
+        "少人数組織で顧客対応・経営層との連携あり",
+        "退職金制度なし",
+        "車通勤不可"
+      ],
+      "checks": [
+        "事務・営業事務または顧客対応の実務経験が必須、基本PC操作",
+        "提示額と賞与の算定",
+        "顧客対応と改善業務の比率",
+        "具体的な勤務時間・在宅可否"
       ]
     }
   ]
