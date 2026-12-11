@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "jobs": [
     {
       "id": "job-0001",
@@ -1046,7 +1046,7 @@
       "fitScore": 87,
       "priority": 2,
       "priorityLabel": "技術挑戦枠",
-      "verified": "2026/12/1 個別求人ページ取得。掲載予定期間：2026/10/29（木）～2027/1/27（水）更新日：2026/11/26（木）。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/11 doda個別求人再取得。掲載予定2027/1/27まで、応募導線あり。ネットワーク構築・自動化業務を確認。その他条件は応募前に要確認。",
       "isNew": false,
       "companyUrl": "https://www.vega-c.com/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016187435/",
@@ -3351,7 +3351,7 @@
       "priority": 2,
       "priorityLabel": "時短正社員・提示額を確認",
       "verified": "2026/12/10 ハローワーク公式求人詳細・求人票（40010-70664361）を確認。紹介期限2027/1/31、オンライン自主応募可。",
-      "isNew": true,
+      "isNew": false,
       "companyUrl": "https://www.3s-style.com/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jGSHNo=rTAjfIdfeV7HzOiFq4a2tQ%3D%3D&kJKbn=1&kJNo=4001070664361&kSNo=&newArrived=&screenId=GECA110010&shogaiKbn=0&tatZngy=1",
       "summary": "短時間正社員でバックオフィスと業務改善を担当。給与水準は比較上の注意点。",
