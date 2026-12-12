@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "jobs": [
     {
       "id": "job-0001",
@@ -1046,7 +1046,7 @@
       "fitScore": 87,
       "priority": 2,
       "priorityLabel": "技術挑戦枠",
-      "verified": "2026/12/11 doda個別求人再取得。掲載予定2027/1/27まで、応募導線あり。ネットワーク構築・自動化業務を確認。その他条件は応募前に要確認。",
+      "verified": "2026/12/12 doda個別求人を再確認。応募導線あり、掲載予定2027/1/27まで。",
       "isNew": false,
       "companyUrl": "https://www.vega-c.com/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016187435/",
@@ -3380,6 +3380,52 @@
         "顧客対応と改善業務の比率",
         "具体的な勤務時間・在宅可否"
       ]
+    },
+    {
+      "id": "job-0071",
+      "rank": 19.5,
+      "company": "九州東邦株式会社",
+      "role": "社内ITヘルプデスク・システム運用",
+      "area": "東区",
+      "location": "箱崎ふ頭（貝塚駅徒歩10分）",
+      "employment": "正社員",
+      "dailyHours": 7.5,
+      "weeklyHours": 37.5,
+      "hoursLabel": "8:30〜17:00・休憩60分／週5日換算37.5時間",
+      "pay": "月20.5〜35万円・賞与年2回（前年度実績計4か月、保証なし）",
+      "holidays": 120,
+      "holidaysLabel": "年休120日・土日祝",
+      "overtime": 2,
+      "overtimeLabel": "月平均2時間・固定残業代なし",
+      "remote": false,
+      "companyUrl": "https://www.kyushu-toho.co.jp/",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=4012030705061&screenId=GECA110010",
+      "verified": "2026/12/12 ハローワーク公式求人票（40120-30705061）確認。紹介期限2027/2/28。オンライン自主応募不可。",
+      "summary": "医薬品卸の社内PC相談窓口、IT環境整備・備品管理。IT業界のエンジニア経験は不問。",
+      "tasks": [
+        "社内ヘルプデスク",
+        "社内IT環境づくり",
+        "IT機器管理・情報セキュリティ支援"
+      ],
+      "fit": [
+        "月平均残業2時間",
+        "土日祝休み・年間休日120日",
+        "社内向けIT支援"
+      ],
+      "concerns": [
+        "週37.5時間",
+        "沖縄を除く九州内への転勤可能性あり"
+      ],
+      "checks": [
+        "普通自動車免許（AT限定可）・高卒以上・35歳以下（求人票記載）",
+        "初年度の賞与・提示給与",
+        "転勤や配属後の業務範囲"
+      ],
+      "grade": "B+",
+      "fitScore": 86,
+      "priority": 2,
+      "priorityLabel": "低残業・転勤条件を確認",
+      "isNew": true
     }
   ]
 }
