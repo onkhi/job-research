@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-14",
   "jobs": [
     {
       "id": "job-0001",
@@ -657,7 +657,7 @@
       "fitScore": 90,
       "priority": 1,
       "priorityLabel": "戦略的派遣",
-      "verified": "2026/12/1 マンパワー個別求人No.1762775を取得。時給1800円・週5実働7時間20分、残業月5時間程度の可能性。掲載日2026/11/18。",
+      "verified": "2026/12/14 マンパワー公式の求人番号1762775は掲載終了表示。",
       "isNew": false,
       "companyUrl": "https://www.manpowergroup.jp/",
       "jobUrl": "https://jobnet-manpowergroup.azurewebsites.net/search/detail_view/?dbjnworkno=1762775",
@@ -682,7 +682,8 @@
         "派遣先、契約期間、更新上限",
         "業務のうち集計と問い合わせの比率",
         "在宅可否と正社員登用・直接雇用の可能性"
-      ]
+      ],
+      "closed": true
     },
     {
       "id": "job-0014",
@@ -903,7 +904,7 @@
       "fitScore": 88,
       "priority": 2,
       "priorityLabel": "雇用条件を確認後",
-      "verified": "2026/12/1 リクナビNEXTはHTTP 503、同じ求人識別子のIndeed個別ページ取得。週35時間・月25〜29万円・年休120日以上・月平均残業5時間の記載。紹介事業者経由の募集。",
+      "verified": "2026/12/14 Indeedの同一求人は募集終了表示。転載の現在の受付と、求人本文内で表記が異なる免許要件は未確認。",
       "isNew": false,
       "companyUrl": "",
       "jobUrl": "https://jp.indeed.com/viewjob?jk=7c7d3af99cf25689",
@@ -927,7 +928,8 @@
       "checks": [
         "雇用主体と実際の配属先",
         "賞与の支給実績と算定方法",
-        "1日の業務内容、店舗事務の範囲、離職率"
+        "1日の業務内容、店舗事務の範囲、離職率",
+        "日本語欄と英語追記で運転免許の要否が異なるため、紹介窓口で要確認"
       ]
     },
     {
@@ -1754,7 +1756,7 @@
       "company": "ユーテック九州",
       "role": "経理事務",
       "area": "博多区",
-      "location": "福岡市内",
+      "location": "博多駅南4-2-10（山王公園前バス停前）",
       "employment": "正社員",
       "dailyHours": 8,
       "weeklyHours": 40,
@@ -1769,7 +1771,7 @@
       "fitScore": 82,
       "priority": 2,
       "priorityLabel": "条件付き候補",
-      "verified": "2026/12/1 フロムエー旧リンクはHTTP400。Indeedの同一識別子の個別求人取得、月25〜27万円・実働8時間・年休120日以上。リンク修正。",
+      "verified": "2026/12/14 Indeedの同一求人は募集終了表示。勤務地と応募要件は求人本文を参照。別の応募経路は未確認。",
       "isNew": false,
       "companyUrl": "https://www.youtechq.jp/",
       "jobUrl": "https://jp.indeed.com/viewjob?jk=4a62ba2b3d31263b",
@@ -1790,8 +1792,8 @@
         "仕事内容の詳細とキャリア発展性が要確認"
       ],
       "checks": [
-        "経理経験の必須度",
-        "繁忙期も残業なしなのか",
+        "経理全般とWord・Excel基本操作が必須",
+        "繁忙期の残業実績",
         "業務改善やシステム運用に関われる余地"
       ]
     },
@@ -3425,6 +3427,95 @@
       "fitScore": 86,
       "priority": 2,
       "priorityLabel": "低残業・転勤条件を確認",
+      "isNew": false
+    },
+    {
+      "id": "job-0072",
+      "rank": 21.25,
+      "company": "トランス・コスモス株式会社",
+      "role": "製造品質データ集計・業務改善（26647）",
+      "area": "博多区",
+      "location": "綱場町1-1（呉服町駅徒歩約1分）",
+      "employment": "正社員",
+      "dailyHours": 7.83,
+      "weeklyHours": 39.17,
+      "hoursLabel": "9:00〜17:50・実働7時間50分／週5日換算39時間10分",
+      "pay": "月給24.8万〜39.9万円・予定年収380万〜650万円（求人記載の残業代込み）",
+      "holidays": 121,
+      "holidaysLabel": "年休121日・土日祝",
+      "overtime": null,
+      "overtimeLabel": "求人の勤務時間欄は月0〜10時間程度、本文は月10時間程度。部署実績・繁忙期は要確認。固定残業代なし",
+      "remote": null,
+      "companyUrl": "https://transcosmos.com/ja/",
+      "jobUrl": "https://jp.indeed.com/viewjob?jk=d23f36dbac2431c5",
+      "verified": "2026/12/14 企業掲載のIndeed個別票26647で募集内容を確認。",
+      "summary": "製造工場の製品測定・品質データの集計・分析、資料作成を行う。将来的にRPAやBIを用いた改善業務も担当する。",
+      "tasks": [
+        "製品測定・品質データの整理と資料作成",
+        "Excelによる集計と分析",
+        "将来的にデータ処理や業務手順の改善"
+      ],
+      "fit": [
+        "Excel、VBAやPower Automate等の活用が業務に直結",
+        "土日祝休み・年休121日、月残業の掲載目安は10時間以内"
+      ],
+      "concerns": [
+        "所定は週約39時間10分",
+        "部署別の実残業と繁忙期は要確認。在宅は例外時に相談可"
+      ],
+      "checks": [
+        "社会人経験3年以上と、VBA・RPAツール使用またはシステム構築経験が必須。求人には日本語能力試験N1認定も必須欄にあるため適用範囲を確認",
+        "配属チームの平均残業と繁忙期、在宅勤務の可否"
+      ],
+      "grade": "B+",
+      "fitScore": 84,
+      "priority": 2,
+      "priorityLabel": "業務相性は高い・応募要件を確認",
+      "isNew": true
+    },
+    {
+      "id": "job-0073",
+      "rank": 25.25,
+      "company": "福岡県国民健康保険団体連合会",
+      "role": "一般事務（診療報酬審査・保険者事務）",
+      "area": "博多区",
+      "location": "吉塚本町13-47（吉塚駅徒歩3分）",
+      "employment": "正社員",
+      "dailyHours": 7.75,
+      "weeklyHours": 38.75,
+      "hoursLabel": "実働7時間45分（休憩45分）／週5日換算38時間45分。基本8:30〜17:00、時差勤務あり",
+      "pay": "月給22万3236円〜25万560円・賞与年2回（前年4.65か月、初年度は別算定・要確認）",
+      "holidays": 124,
+      "holidaysLabel": "年休124日・土日祝・年末年始",
+      "overtime": 10,
+      "overtimeLabel": "月平均実残業10時間。固定残業代なし。制度改正等の繁忙期に特別条項あり",
+      "remote": null,
+      "companyUrl": "https://www.kokuhoren-fukuoka.jp/",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jGSHNo=W6JISaT2LAlZ65SL%2FWuZnw%3D%3D&kJKbn=1&kJNo=4001067018361&kSNo=&newArrived=&screenId=GECA110010&shogaiKbn=0&tatZngy=1",
+      "verified": "2026/12/14 公式求人40010-67018361と団体の一般事務採用試験要領を確認。応募は2026/12/17まで（郵送は当日消印有効）。一次試験2027/1/10、採用予定2027/4/1。",
+      "summary": "国民健康保険等の診療報酬審査・支払や保険者の共同事務を担う。",
+      "tasks": [
+        "診療報酬等の審査・支払に関する事務",
+        "保険者事務の共同処理",
+        "介護保険・障害福祉関連の事務"
+      ],
+      "fit": [
+        "土日祝休み・年休124日、月平均残業10時間",
+        "保険者事務や医療費審査の運用を支える業務"
+      ],
+      "concerns": [
+        "所定は週約38時間45分",
+        "制度改正等の繁忙期に残業が増える可能性"
+      ],
+      "checks": [
+        "一般事務Bは高校卒以上、2027年4月1日時点で36歳未満。一般事務Aは新卒枠",
+        "一次試験は2027年1月10日。一般事務Bは教養試験・適性検査・小論文",
+        "初年度の賞与・年収、配属先の繁忙期実績"
+      ],
+      "grade": "B+",
+      "fitScore": 81,
+      "priority": 2,
+      "priorityLabel": "条件付き候補・応募期限に注意",
       "isNew": true
     }
   ]
