@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "jobs": [
     {
       "id": "job-0001",
@@ -510,7 +510,7 @@
       "fitScore": 91,
       "priority": 1,
       "priorityLabel": "優先応募",
-      "verified": "2026/12/1 旧詳細画面は情報なし。求人番号同一の公式求人票PDFを取得（13120-24144461、紹介期限2027/1/31）。リンクを修正。",
+      "verified": "2026/12/15 ハローワークの公開リンクは該当情報なし。同番号13120-24144461の以前の公式票には紹介期限2027/1/31、月平均残業15時間と記載。受付継続は未確認。",
       "isNew": false,
       "companyUrl": "https://www.fsisb.co.jp/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=1312024144461&kjhyoKsNo=&screenId=GECA110020",
@@ -558,11 +558,11 @@
       "fitScore": 91,
       "priority": 1,
       "priorityLabel": "優先確認・対人負荷次第",
-      "verified": "2026/12/1 個別求人ページ取得。求人番号 受付年月日 令和8年11月9日 紹介期限日 令和9年1月31日 就業地住所 職業分類。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/15 ハローワーク公式PDFで27060-33278061の紹介期限2027/1/31、月平均残業2時間、年休127日を再確認。",
       "isNew": false,
       "companyUrl": "https://www.lic-net.jp/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=2706033278061&kjhyoKsNo=&screenId=GECA110020",
-      "commute": "要確認｜博多駅徒歩13分。車通勤不可。出発地から駅までの移動・待ち時間を含めた所要時間は要確認。",
+      "commute": "博多駅徒歩13分（ハローワーク公式票）。通勤所要時間は要確認。",
       "summary": "年休127日、月平均残業2時間に加え賞与実績が充実。内装・建材の受発注を支える内勤職。",
       "tasks": [
         "内装資材の受発注と仕入・売上登録",
@@ -1387,7 +1387,7 @@
       "fitScore": 84,
       "priority": 2,
       "priorityLabel": "年齢・車通勤・給与次第",
-      "verified": "2026/12/1 個別求人ページ取得。紹介期限日・2027年1月31日。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/15 ハローワーク公式27030-34547861。紹介期限2027/1/31、実働8時間、月平均残業4時間、年休130日を再確認。",
       "isNew": false,
       "companyUrl": "https://ashibane.co.jp/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=27030-34547861&screenId=GECA110010",
@@ -2106,7 +2106,7 @@
       "fitScore": 77,
       "priority": 3,
       "priorityLabel": "簿記2級・収入次第",
-      "verified": "2026/12/1 個別求人ページ取得。求人番号 受付年月日 令和8年11月6日 紹介期限日 令和9年1月31日 就業地住所 職業分類。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/15 ハローワーク公式PDFで紹介期限2027/1/31、1日実働5時間、年休121日、日商簿記2級と普通自動車免許（AT限定可）が必須と再確認。",
       "isNew": false,
       "companyUrl": "https://www.tokyokaikeigroup.com/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=4001067386561&kjhyoKsNo=&screenId=GECA110020",
@@ -2130,7 +2130,8 @@
       "checks": [
         "初年度の総収入と試用後の提示額",
         "実際の残業と固定残業代の内訳",
-        "天神南までの通勤時間と顧問先訪問の頻度"
+        "天神南までの通勤時間と顧問先訪問の頻度",
+        "普通自動車免許（AT限定可）が必須。業務での運転頻度を確認"
       ]
     },
     {
@@ -2723,10 +2724,10 @@
       "fitScore": 70,
       "priority": 3,
       "priorityLabel": "勤務地・勤務時間を確認",
-      "verified": "2026/12/1 個別求人ページ取得。掲載終了予定日：2027/01/18。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/15 マイナビ転職2958460で応募導線と2027/1/25までの掲載予定を確認。",
       "isNew": false,
       "companyUrl": "https://www.iwatakk.com/",
-      "jobUrl": "https://www.simplyhired.jp/job/vUKOD4v3RBHqditLTOMmMPfR2SiqnhL6_eagCfwo6VyH3TJYscS_vg",
+      "jobUrl": "https://tenshoku.mynavi.jp/jobinfo-322238-3-2-1/",
       "commute": "東区箱崎ふ頭6-7-9。車通勤可で箱崎ランプから約3分という求人記載。都市高速の出入口には方向制限があるため、出退勤それぞれの経路を確認。",
       "summary": "東区で車通勤可、未経験から応募でき、時短を相談できる事務。給与水準と2027年6月までの土曜勤務を確認したい。",
       "tasks": [
@@ -3471,7 +3472,7 @@
       "fitScore": 84,
       "priority": 2,
       "priorityLabel": "業務相性は高い・応募要件を確認",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-0073",
@@ -3516,7 +3517,7 @@
       "fitScore": 81,
       "priority": 2,
       "priorityLabel": "条件付き候補・応募期限に注意",
-      "isNew": true
+      "isNew": false
     }
   ]
 }
