@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "jobs": [
     {
       "id": "job-0001",
@@ -1474,7 +1474,7 @@
       "dailyHours": 7,
       "weeklyHours": 35,
       "hoursLabel": "10:00〜18:00・実働7時間／週35時間",
-      "pay": "月19〜28.7万円＋賞与年2回",
+      "pay": "月19万〜28.7万円・初年度想定年収250万〜400万円（求人票記載）",
       "holidays": 120,
       "holidaysLabel": "年休120日以上・完全土日祝",
       "overtime": null,
@@ -1484,7 +1484,7 @@
       "fitScore": 84,
       "priority": 2,
       "priorityLabel": "提示額次第",
-      "verified": "2026/12/1 個別求人ページ取得。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/16 Indeed同一求人で週35時間・固定残業なし、初年度想定年収250万〜400万円を確認。",
       "isNew": false,
       "companyUrl": "https://recruit.aoi-home.co.jp/",
       "jobUrl": "https://jp.indeed.com/viewjob?jk=2408cbc298104aec",
@@ -2677,7 +2677,7 @@
       "fitScore": 72,
       "priority": 3,
       "priorityLabel": "実残業確認",
-      "verified": "2026/12/1 個別求人ページ取得。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/16 Indeed同一求人を再取得。本文は正社員、媒体分類に契約社員も表示。月平均の実残業と雇用形態は要確認。",
       "isNew": false,
       "companyUrl": "https://leadsail.co.jp/",
       "jobUrl": "https://jp.indeed.com/viewjob?jk=f9aa8871938b0990",
@@ -2762,7 +2762,7 @@
       "dailyHours": 7,
       "weeklyHours": 35,
       "hoursLabel": "10:00〜18:00・実働7時間／週35時間",
-      "pay": "月23〜30万円",
+      "pay": "月23万〜30万円・想定年収276万〜360万円。試用期間は月20万円以上",
       "holidays": 125,
       "holidaysLabel": "年休125日",
       "overtime": null,
@@ -2772,7 +2772,7 @@
       "fitScore": 70,
       "priority": 3,
       "priorityLabel": "実残業確認",
-      "verified": "2026/12/1 個別求人ページ取得。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/16 エンゲージ同一求人で想定年収・試用条件を確認。固定残業21〜26時間分、実残業は要確認。",
       "isNew": false,
       "companyUrl": "http://fieldupitn.com/",
       "jobUrl": "https://en-gage.net/user/search/desc/3841621/",
@@ -3538,7 +3538,7 @@
       "remote": false,
       "priorityLabel": "ITサポート経験と勤務条件を確認",
       "verified": "2026/12/15 企業公式の個別採用票で正社員・所定7時間50分・実残業月10時間程度と年休125日を確認。",
-      "isNew": true,
+      "isNew": false,
       "companyUrl": "https://persol.csl.co.jp/",
       "jobUrl": "https://csl-saiyo.snar.jp/jobboard/detail.aspx?id=ss02wtzz5IfAm_tfoACPWQ",
       "commute": "博多駅徒歩10分の客先。具体的な就業先と通勤所要時間は要確認。",
@@ -3587,7 +3587,7 @@
       "remote": false,
       "priorityLabel": "週40時間・在庫管理の改善業務",
       "verified": "2026/12/15 doda個別票と転職EX・企業会社概要を照合。doda更新2026/12/11、掲載予定2027/2/14まで。",
-      "isNew": true,
+      "isNew": false,
       "companyUrl": "https://santemina.co.jp/company/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016324524/",
       "commute": "博多駅前の本社。総通勤時間は要確認。",
@@ -3626,7 +3626,7 @@
       "employment": "正社員",
       "companyUrl": "https://www.arm-ib.co.jp/company/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=40010-70055961&screenId=GECA110010",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 7.67,
       "weeklyHours": 38.33,
       "hoursLabel": "9:10〜17:50・休憩60分／実働7時間40分・通常週38時間20分",
@@ -3673,7 +3673,7 @@
       "employment": "正社員",
       "companyUrl": "https://www.orientalbattery.com/company/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=40120-26253361&screenId=GECA110010",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 8,
       "weeklyHours": 40,
       "hoursLabel": "9:00〜18:00・休憩60分／実働8時間・通常週40時間",
@@ -3710,6 +3710,147 @@
       ],
       "grade": "B+",
       "fitScore": 82,
+      "priority": 2
+    },
+    {
+      "id": "job-0078",
+      "rank": 29.25,
+      "company": "医療法人愛風会 さく病院",
+      "role": "院内システムサポート・一般事務",
+      "area": "博多区",
+      "location": "福岡市博多区竹下",
+      "employment": "正社員",
+      "companyUrl": "https://www.saku.or.jp/",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jGSHNo=u9P0yQnWxz9DPDuvKSlyqQ%3D%3D&kJKbn=1&kJNo=4001062194361&kSNo=&newArrived=&screenId=GECA110010&shogaiKbn=0&tatZngy=1",
+      "verified": "2026-12-16 ハローワーク公式40010-62194361、同番号のIndeed個別票を照合。紹介期限2026-12-31。正社員、8:30〜17:15・休憩45分、実働8時間で週40時間相当。時外月平均10時間、固定残業なし、年休125日で土曜を含むシフト。月21.37万〜21.67万円、前年度賞与3.3か月。短大・専門学校以上、実務未経験可。竹下駅徒歩1分。",
+      "isNew": true,
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "8:30〜17:15・休憩45分／実働8時間・通常週40時間",
+      "pay": "月21万3,700円〜21万6,700円＋賞与年2回（前年実績3.3か月）。初年度の提示年収は要確認。",
+      "holidays": 125,
+      "holidaysLabel": "年休125日、日祝ほか・土曜日を含むシフト",
+      "overtime": 10,
+      "overtimeLabel": "月平均10時間・固定残業なし",
+      "remote": null,
+      "priorityLabel": "院内ITの未経験応募可・土曜シフト要確認",
+      "commute": "JR竹下駅徒歩1分。マイカー通勤不可。総通勤時間は要確認。",
+      "summary": "病院のPCや院内システムのサポートと一般事務。",
+      "tasks": [
+        "院内システムとPCの運用サポート",
+        "職員からの問い合わせ対応",
+        "一般事務と院内調整"
+      ],
+      "fit": [
+        "実務経験がなくても応募可",
+        "年休125日・駅徒歩1分",
+        "固定残業代なし・実残業月平均10時間"
+      ],
+      "concerns": [
+        "所定週40時間・土曜日を含むシフト",
+        "初年度賞与と提示年収を要確認"
+      ],
+      "checks": [
+        "土曜出勤回数と担当業務の割合",
+        "初年度賞与・住宅手当等を含めた提示額",
+        "部署の繁忙期の残業"
+      ],
+      "fitScore": 78,
+      "grade": "B",
+      "priority": 3
+    },
+    {
+      "id": "job-0079",
+      "rank": 25.75,
+      "company": "NCY株式会社",
+      "role": "営業事務（受発注・売上データ処理）",
+      "area": "東区",
+      "location": "福岡市東区多の津",
+      "employment": "正社員",
+      "companyUrl": "https://www.ncy.co.jp/company/company_profile.html",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&fullPart=1&kJKbn=1&kJNo=4012029803061&screenId=GECA110010&shogaiKbn=0",
+      "verified": "2026-12-16 ハローワーク公式HTML・PDF 40120-29803061、同番号転載と企業公式会社概要を照合。紹介期限2027-02-28。正社員、9:30〜18:30・休憩60分、週40時間。実残業月5時間、固定残業30時間分。年休125日、原則土日祝、繁忙期の土曜は残業扱い。月25万4,375〜28万4,900円、賞与前年度20万〜50万円。電話対応とWord・Excel基本が必要。流通センター公園前バス停徒歩3分、車通勤可。",
+      "isNew": true,
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:30〜18:30・休憩60分／実働8時間・通常週40時間",
+      "pay": "月25万4,375〜28万4,900円＋賞与年2回（前年度20万〜50万円）。単純年換算は約325万〜392万円",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・土日祝。繁忙期は土曜出勤の可能性",
+      "overtime": 5,
+      "overtimeLabel": "実残業月平均5時間・固定残業手当30時間分",
+      "remote": null,
+      "priorityLabel": "売上データ・受発注管理、電話と繁忙期を確認",
+      "commute": "流通センター公園前バス停徒歩3分。車通勤可・駐車場あり。通勤所要時間は要確認。",
+      "summary": "医療・健康商材の受発注と在庫管理を支える営業事務。",
+      "tasks": [
+        "受発注管理・在庫確認・納期調整",
+        "仕様書類の照合と売上データ入力",
+        "請求・出荷処理、取引先への電話・メール対応"
+      ],
+      "fit": [
+        "年休125日、実残業月平均5時間",
+        "Word・Excel基本操作を使用",
+        "在庫から出荷までの業務を扱う"
+      ],
+      "concerns": [
+        "所定週40時間・固定残業30時間",
+        "繁忙期の土曜出勤と電話問い合わせあり"
+      ],
+      "checks": [
+        "繁忙月の残業の内訳と土曜出勤頻度",
+        "提示年収と事務・問い合わせの比率",
+        "通勤時間"
+      ],
+      "fitScore": 81,
+      "grade": "B+",
+      "priority": 2
+    },
+    {
+      "id": "job-0080",
+      "rank": 20.875,
+      "company": "株式会社THE FREEDOM",
+      "role": "バックオフィスDX推進（AI・データベース）",
+      "area": "東区",
+      "location": "福岡市東区箱崎",
+      "employment": "正社員",
+      "companyUrl": "https://thefreedoms.net/",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jgshNo=wX6RqDao3ZZP%2Bi3Fd%2BFyUw%3D%3D&kjKbn=1&kjNo=4001075587061&ksNo=&newArrived=&screenId=GECA110020&tatZngy=",
+      "verified": "2026/12/16 公式ハローワーク40010-75587061と企業の同一求人を確認。紹介期限2027/2/28、オンライン自主応募可。残業はほぼゼロと記載、部署平均は要確認。",
+      "isNew": true,
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:00〜18:00・休憩60分／実働8時間・通常週40時間",
+      "pay": "月23万〜25万円（固定残業手当含む）。賞与の前年度実績は計3か月。初年度の支給額は要確認。",
+      "holidays": 120,
+      "holidaysLabel": "年休120日・土日祝を基本とする完全週休2日、シフト相談",
+      "overtime": null,
+      "overtimeLabel": "求人票では残業ほぼゼロ。部署平均は未確認。固定残業5〜7.5時間分",
+      "remote": null,
+      "priorityLabel": "社内業務改善に直結・実残業と休日運用を確認",
+      "commute": "箱崎宮前駅徒歩5分。車・バイク通勤可。通勤所要時間は要確認。",
+      "summary": "新設部門で総務・労務・経理のデータベース化と業務自動化を担当。",
+      "tasks": [
+        "事務フローをAIで自動化",
+        "社内データベース構築・運用",
+        "連絡や資料連携の効率化"
+      ],
+      "fit": [
+        "バックオフィスの業務改善を担当",
+        "求人票では残業ほぼゼロと記載",
+        "事務経験不問・Word/Excel基本"
+      ],
+      "concerns": [
+        "所定週40時間・シフト相談あり",
+        "新設部署の残業実績の集計期間・担当範囲は要確認"
+      ],
+      "checks": [
+        "実残業の集計期間と繁忙時の実態",
+        "提示年収と賞与初年度の算定",
+        "シフト運用と入社後の担当範囲"
+      ],
+      "fitScore": 87,
+      "grade": "B+",
       "priority": 2
     }
   ]
