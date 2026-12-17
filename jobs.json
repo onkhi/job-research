@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "jobs": [
     {
       "id": "job-0001",
@@ -1672,7 +1672,7 @@
       "fitScore": 83,
       "priority": 2,
       "priorityLabel": "通勤と提示額次第",
-      "verified": "2026/12/1 個別求人ページ取得。求人番号 受付年月日 令和8年11月26日 紹介期限日 令和9年1月31日 就業地住所 職業分類。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/18 ハローワーク公式PDF 40010-70709061で2027/1/31紹介期限を再確認。",
       "isNew": false,
       "companyUrl": "https://www.m-tech.nnr.co.jp/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=4001070709061&kjhyoKsNo=&screenId=GECA110020",
@@ -3493,7 +3493,7 @@
       "remote": null,
       "companyUrl": "https://www.kokuhoren-fukuoka.jp/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jGSHNo=W6JISaT2LAlZ65SL%2FWuZnw%3D%3D&kJKbn=1&kJNo=4001067018361&kSNo=&newArrived=&screenId=GECA110010&shogaiKbn=0&tatZngy=1",
-      "verified": "2026/12/14 公式求人40010-67018361と団体の一般事務採用試験要領を確認。応募は2026/12/17まで（郵送は当日消印有効）。一次試験2027/1/10、採用予定2027/4/1。",
+      "verified": "2026/12/18 団体公式の一般事務採用試験実施要領で、2026/12/17の応募受付締切（郵送同日消印まで）を確認。募集受付終了。",
       "summary": "国民健康保険等の診療報酬審査・支払や保険者の共同事務を担う。",
       "tasks": [
         "診療報酬等の審査・支払に関する事務",
@@ -3517,7 +3517,8 @@
       "fitScore": 81,
       "priority": 2,
       "priorityLabel": "条件付き候補・応募期限に注意",
-      "isNew": false
+      "isNew": false,
+      "closed": true
     },
     {
       "id": "job-0074",
@@ -3860,7 +3861,7 @@
       "role": "一般事務（福岡支店）",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=40060-22135761&screenId=GECA110010",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "area": "東区",
       "location": "福岡市東区多の津（福岡支店）",
       "companyUrl": "https://www.k-nakazono.co.jp/",
@@ -3909,7 +3910,7 @@
       "role": "事務総合職（システム職）",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=40010-61437361&screenId=GECA110010",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "area": "博多区",
       "location": "福岡市博多区金の隈（金隈病院）",
       "companyUrl": "http://www.kanenokuma-hp.jp/",
@@ -3947,6 +3948,54 @@
       ],
       "fitScore": 78,
       "grade": "B",
+      "priority": 3
+    },
+    {
+      "id": "job-0083",
+      "rank": 29.625,
+      "company": "新和高圧株式会社 福岡営業所",
+      "role": "一般事務・営業事務（受注入力）",
+      "location": "福岡市東区多の津（福岡営業所）",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=4012031596161&kjhyoKsNo=&screenId=GECA110020",
+      "employment": "正社員",
+      "isNew": true,
+      "area": "東区",
+      "companyUrl": "https://sinwakouats.jp/",
+      "verified": "2026/12/18 ハローワーク公式求人票40120-31596161で勤務・残業・賞与と2027/2/28紹介期限を確認。オンライン自主応募可。",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "8:30〜17:30・休憩60分、実働8時間。通常週5日換算40時間",
+      "pay": "月20〜21万円、賞与年3回・前年計3か月。前年水準の単純年換算300〜315万円（350万円の目安を35〜50万円下回る）",
+      "holidays": 125,
+      "holidaysLabel": "年休125日・土日祝中心。棚卸の土曜午前出勤は年2回・振替休あり",
+      "overtime": 5,
+      "overtimeLabel": "実残業月平均5時間・固定残業なし",
+      "remote": null,
+      "priorityLabel": "低残業・年休を優先した比較候補",
+      "commute": "西鉄バス流通センター公園前から徒歩10分と求人票に記載。車通勤可・駐車場あり。所要時間は要確認。",
+      "summary": "福岡営業所で受注入力や見積・伝票の作成を担う正社員募集。",
+      "tasks": [
+        "受注データ入力、見積書・伝票作成",
+        "取引先と営業の電話・メール連携",
+        "月1〜2回の社用車での外出"
+      ],
+      "fit": [
+        "年休125日、実残業月平均5時間",
+        "Excelでの表・グラフ作成、事務経験不問"
+      ],
+      "concerns": [
+        "標準週40時間・土曜棚卸あり",
+        "前年水準の年収は350万円目安未満",
+        "電話の比重は要確認"
+      ],
+      "checks": [
+        "高卒以上・普通免許（AT限定可）",
+        "提示給与と初年度賞与",
+        "営業と事務の分担・繁忙期",
+        "現行受付状況と勤務日程"
+      ],
+      "grade": "B",
+      "fitScore": 78,
       "priority": 3
     }
   ]
