@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "jobs": [
     {
       "id": "job-0001",
@@ -166,7 +166,7 @@
       "fitScore": 79,
       "priority": 3,
       "priorityLabel": "条件確認後",
-      "verified": "2026/12/8 エンゲージ個別求人確認。応募導線あり。原則6か月契約社員、正社員登用可能。給与表示欄と本文に不一致。",
+      "verified": "2026/12/19 雇用主のエンゲージ個別求人を再確認。本文は9〜18時。原則6か月契約社員、正社員登用の可能性あり。給与は表示欄と本文に差があるため提示額を要確認。",
       "isNew": false,
       "companyUrl": "https://alliance.co.jp/",
       "jobUrl": "https://en-gage.net/user/search/desc/18963866/",
@@ -1867,7 +1867,7 @@
       "fitScore": 80,
       "priority": 3,
       "priorityLabel": "条件確認・比較候補",
-      "verified": "2026/12/1 個別求人ページ取得。受理日：2026/11/10｜有効期限：2027/01/31。最新の受付状況と条件は応募前に確認。",
+      "verified": "2026/12/19 ハローワーク40010-68196761の同番号個別票を再確認。紹介期限2027/1/31。試用3か月は月26.5万円（基本給23.7万円、固定残業15時間分2.8万円）。",
       "isNew": false,
       "companyUrl": "https://double-recruit.jp/",
       "jobUrl": "https://ricareer.jp/hellowork/40010-68196761/",
@@ -3723,14 +3723,14 @@
       "employment": "正社員",
       "companyUrl": "https://www.saku.or.jp/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jGSHNo=u9P0yQnWxz9DPDuvKSlyqQ%3D%3D&kJKbn=1&kJNo=4001062194361&kSNo=&newArrived=&screenId=GECA110010&shogaiKbn=0&tatZngy=1",
-      "verified": "2026-12-16 ハローワーク公式40010-62194361、同番号のIndeed個別票を照合。紹介期限2026-12-31。正社員、8:30〜17:15・休憩45分、実働8時間で週40時間相当。時外月平均10時間、固定残業なし、年休125日で土曜を含むシフト。月21.37万〜21.67万円、前年度賞与3.3か月。短大・専門学校以上、実務未経験可。竹下駅徒歩1分。",
+      "verified": "2026/12/19 ハローワーク公式40010-62194361を再確認。紹介期限2026/12/31。土曜勤務時の平日公休を休日欄で確認。月給総額21万3,700円〜21万6,700円。",
       "isNew": false,
       "dailyHours": 8,
       "weeklyHours": 40,
       "hoursLabel": "8:30〜17:15・休憩45分／実働8時間・通常週40時間",
       "pay": "月21万3,700円〜21万6,700円＋賞与年2回（前年実績3.3か月）。初年度の提示年収は要確認。",
       "holidays": 125,
-      "holidaysLabel": "年休125日、日祝ほか・土曜日を含むシフト",
+      "holidaysLabel": "年休125日、日祝ほか・土曜日を含む週休2日シフト。土曜勤務時は平日に公休",
       "overtime": 10,
       "overtimeLabel": "月平均10時間・固定残業なし",
       "remote": null,
@@ -3958,7 +3958,7 @@
       "location": "福岡市東区多の津（福岡営業所）",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=4012031596161&kjhyoKsNo=&screenId=GECA110020",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "area": "東区",
       "companyUrl": "https://sinwakouats.jp/",
       "verified": "2026/12/18 ハローワーク公式求人票40120-31596161で勤務・残業・賞与と2027/2/28紹介期限を確認。オンライン自主応募可。",
@@ -3993,6 +3993,146 @@
         "提示給与と初年度賞与",
         "営業と事務の分担・繁忙期",
         "現行受付状況と勤務日程"
+      ],
+      "grade": "B",
+      "fitScore": 78,
+      "priority": 3
+    },
+    {
+      "id": "job-0084",
+      "rank": 31,
+      "company": "株式会社ソラスト",
+      "role": "福岡市立こども病院 外来クラーク",
+      "jobUrl": "https://solasto-career.com/iryo/recruit/fukuoka/fukuokashi/town/fukuokashi-higashiku/fukuoka-childrens-hospital/4010213355-018/",
+      "employment": "正社員",
+      "isNew": true,
+      "location": "福岡市東区香椎照葉（福岡市立こども病院）",
+      "area": "東区",
+      "companyUrl": "https://www.solasto.co.jp/",
+      "verified": "2026/12/19 ソラスト公式4010213355-018と同社直接掲載の個別票を確認。公式掲載期限は2027/1/31。",
+      "dailyHours": 7,
+      "weeklyHours": 35,
+      "hoursLabel": "9:00〜17:00、休憩60分。平日週5日・週35時間",
+      "pay": "月15万9,900円〜。下限の単純年換算191万8,800円（賞与・残業代等を除く）。350万円の目安を約158万円下回る",
+      "holidays": 120,
+      "holidaysLabel": "年休120日。土日祝、年末年始、夏季休暇あり",
+      "overtime": 5,
+      "overtimeLabel": "実残業月平均5時間（雇用主直接掲載）。残業代は別途支給",
+      "remote": false,
+      "priorityLabel": "週35時間の比較候補",
+      "commute": "東区香椎照葉。千早駅から路線バス。自転車通勤可。通勤の所要時間は要確認。",
+      "summary": "外来診療の事務手続きやカルテ登録、案内をチームで担う。",
+      "tasks": [
+        "カルテ登録や書類の整理",
+        "患者の受付・診療科や検査への案内",
+        "院内連携・問い合わせ対応"
+      ],
+      "fit": [
+        "週35時間・年休120日・実残業月平均5時間",
+        "未経験・無資格で応募可、文字入力程度",
+        "小児医療の診療を支える業務"
+      ],
+      "concerns": [
+        "給与下限は年収目安を大きく下回る",
+        "患者対応が主業務で電話対応もある"
+      ],
+      "checks": [
+        "賞与の有無・提示額",
+        "担当する窓口・電話対応の比重",
+        "通勤の所要時間"
+      ],
+      "grade": "B",
+      "fitScore": 75,
+      "priority": 3
+    },
+    {
+      "id": "job-0085",
+      "rank": 19.75,
+      "company": "山宗化学株式会社 福岡支店",
+      "role": "営業事務（受発注・販売管理）",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=13010-15522762&screenId=GECA110010",
+      "employment": "正社員",
+      "isNew": true,
+      "location": "福岡市博多区東光（福岡支店）",
+      "area": "博多区",
+      "companyUrl": "https://www.yamaso-chem.co.jp/",
+      "verified": "2026/12/19 ハローワーク公式13010-15522762。紹介期限2026/12/31、オンライン自主応募可。",
+      "dailyHours": 7.5,
+      "weeklyHours": 37.5,
+      "hoursLabel": "9:00〜17:30・休憩60分、実働7時間30分。通常週37時間30分",
+      "pay": "月19万2,100円〜26万290円、基本給17万6,100円〜22万4,290円。前年賞与6.96か月を基本給で換算した年額目安353.1万〜468.5万円。初年度や支給額は要確認",
+      "holidays": 127,
+      "holidaysLabel": "年休127日、土日祝、夏季・年末年始休暇",
+      "overtime": 1,
+      "overtimeLabel": "実残業月平均1時間、固定残業なし",
+      "remote": null,
+      "priorityLabel": "低残業・休日日数を優先した比較候補",
+      "commute": "JR博多駅から徒歩10分。車通勤不可。通勤の所要時間は要確認。",
+      "summary": "化学製品の営業事務で受発注や販売管理を担う。",
+      "tasks": [
+        "受発注と在庫・納期の確認",
+        "販売管理システムへの入力",
+        "伝票・請求関連業務、電話・取引先対応"
+      ],
+      "fit": [
+        "実残業月平均1時間、年休127日",
+        "Excelや販売・受発注データを扱う"
+      ],
+      "concerns": [
+        "週37時間30分",
+        "初年度賞与と繁忙月の残業により実際の条件は変動"
+      ],
+      "checks": [
+        "高卒以上・Word/Excel、キャリア形成に関する応募詳細は個別票",
+        "初年度賞与・提示給",
+        "繁忙期と電話対応・業務改善の比重"
+      ],
+      "grade": "B+",
+      "fitScore": 87,
+      "priority": 2
+    },
+    {
+      "id": "job-0086",
+      "rank": 29.75,
+      "company": "株式会社ミカサ",
+      "role": "本社所属 総合職（公共施設の管理事務・集計）",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jgshNo=qWlTKLs7lLt4Obdxo2nJtA%3D%3D&kjKbn=1&kjNo=4001076118161&ksNo=&newArrived=&screenId=GECA110020&tatZngy=1",
+      "employment": "正社員",
+      "isNew": true,
+      "location": "福岡市博多区博多駅東（本社）",
+      "area": "博多区",
+      "companyUrl": "https://www.mikasakk.co.jp/",
+      "verified": "2026/12/19 ハローワーク公式40010-76118161。紹介期限2027/2/28、オンライン自主応募可。",
+      "dailyHours": 7.75,
+      "weeklyHours": 38.75,
+      "hoursLabel": "8:30〜17:15・休憩60分、実働7時間45分。通常週38時間45分",
+      "pay": "月21.6万〜23.4万円、賞与前年2か月。前年実績の年額目安302.4万〜327.6万円で、350万円の目安より約22万〜48万円低い",
+      "holidays": 120,
+      "holidaysLabel": "年休120日、土日祝・年末年始",
+      "overtime": 5,
+      "overtimeLabel": "実残業月平均5時間、固定残業なし。特別条項あり",
+      "remote": null,
+      "priorityLabel": "低残業・集計業務の比較候補",
+      "commute": "博多駅筑紫口から徒歩5分。通勤の所要時間は要確認。",
+      "summary": "指定管理の公共施設を本社から支え、報告と給与計算を取りまとめる。",
+      "tasks": [
+        "施設からの報告書の確認・取りまとめ",
+        "給与計算・公共施設の管理事務",
+        "事業計画や施設運営に関する調整"
+      ],
+      "fit": [
+        "実残業月平均5時間",
+        "Excel・Wordを用いる公共施設の運営管理事務"
+      ],
+      "concerns": [
+        "年収目安を下回る",
+        "現場・対外調整の比重、繁忙期に特別条項を使った実績は要確認",
+        "研修や現場応援ではシフト勤務になる場合あり"
+      ],
+      "checks": [
+        "39歳以下・高卒以上、Excel・Word、普通免許（AT限定可）",
+        "初年度賞与と提示額",
+        "勤務先変更の範囲と管理事務・現場支援の比重"
       ],
       "grade": "B",
       "fitScore": 78,
