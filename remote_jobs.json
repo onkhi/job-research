@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "jobs": [
     {
       "company": "合同会社キャリア＆パートナーズ",
@@ -80,8 +80,8 @@
       "priority": 1,
       "companyUrl": "https://yat-inc.com/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016230348/",
-      "remotePolicy": "全国完全在宅、選考・入社後も出社不要。週1回オンラインミーティング、PC貸与、在宅勤務手当月1万円。定例出張・時差要件は要確認。",
-      "remoteEvidence": "2026/12/1 doda個別求人の勤務地欄・仕事内容に全国出社不要、選考から入社後も出社不要と記載。",
+      "remotePolicy": "全国完全在宅、選考・研修・入社後も出社不要。Zoom・チャットによる研修、週1回のオンラインミーティング、PC貸与、在宅勤務手当月1万円。定例出張の有無・単月上限と時差要件は要確認。",
+      "remoteEvidence": "2026/12/19 doda 3016230348の全国・出社不要記載と、エン転職1445335の選考・研修時の出社不要、Zoom・チャットによる研修を照合。https://employment.en-japan.com/desc_1445335/?arearoute=9",
       "summary": "制作会社の一般事務。学歴・経験不問。",
       "tasks": [
         "事務処理",
