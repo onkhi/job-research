@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "jobs": [
     {
       "company": "合同会社キャリア＆パートナーズ",
@@ -116,7 +116,7 @@
       "holidays": 130,
       "holidaysLabel": "年間休日130日以上・土日祝",
       "overtime": 1.5,
-      "overtimeLabel": "月平均1.5時間以下（求人票記載）・固定残業要確認",
+      "overtimeLabel": "月平均1.5時間以下（求人票記載、在籍約10人の平均）。職種別実績と固定残業の有無は要確認。",
       "remote": true,
       "fullRemote": true,
       "officeDaysPerMonth": 0,
@@ -126,7 +126,7 @@
       "fitScore": 86,
       "priority": 2,
       "priorityLabel": "業務内容と在宅制度を確認",
-      "verified": "2026/12/17 エンゲージ個別票17881921を再確認。本文では全国勤務可・オンライン研修と記載。勤務地欄には東京事業所があり、必須対面の単月上限は未確認。",
+      "verified": "2026/12/21 エンゲージ個別票17881921の応募導線、国内からの在宅勤務、オンライン研修、実残業の月平均1.5時間以下（在籍約10人の集計）を再確認。必須対面の月上限と固定残業の有無は要確認。",
       "companyUrl": "https://fair-growth.manus.space/",
       "jobUrl": "https://en-gage.net/yuta00x00_saiyo/work_17881921/",
       "summary": "SNSの企画・運用に加え、数値分析やAIを活用した制作改善に取り組む未経験可の募集。",
