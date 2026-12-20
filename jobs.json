@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-21",
   "jobs": [
     {
       "id": "job-0001",
@@ -215,7 +215,7 @@
       "fitScore": 94,
       "priority": 1,
       "priorityLabel": "キャリアアップ",
-      "verified": "2026/12/7 doda個別求人取得。掲載予定2026/12/16まで、応募導線あり。残業月10時間程度、Kintone導入・改善業務。",
+      "verified": "2026/12/21 同番号doda本文を照合。掲載予定の2026/12/16は経過。取得した本文には応募依頼の表示が残るため、現在の受付状況は要確認。",
       "isNew": false,
       "companyUrl": "https://worldss.co.jp/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3015981246/",
@@ -1563,7 +1563,7 @@
       "employment": "正社員",
       "dailyHours": 8,
       "weeklyHours": 40,
-      "hoursLabel": "8:30〜17:30／実働8時間・当番制あり",
+      "hoursLabel": "通常8:30〜17:30（休憩60分、実働8時間）。習熟後は朝当番7:30〜16:30・夜当番9:30〜18:30の交代制あり",
       "pay": "想定年収300〜420万円／月18.7〜25.7万円",
       "holidays": 126,
       "holidaysLabel": "2026年126日・年2回程度土曜出勤あり",
@@ -1574,7 +1574,7 @@
       "fitScore": 83,
       "priority": 2,
       "priorityLabel": "経験要件・勤務条件を確認",
-      "verified": "2026/12/3 エンゲージ個別求人取得。応募導線あり。",
+      "verified": "2026/12/21 雇用主のエンゲージ個別票を再確認。習熟後の朝・夜当番の時間と、障害・保守時の休日対応を確認。実残業平均は要確認。",
       "companyUrl": "https://www.raymay.co.jp/",
       "jobUrl": "https://en-gage.net/user/search/desc/17869813/",
       "summary": "社内のIT環境を管理し、システムの導入改善に携わる増員募集。",
@@ -4005,7 +4005,7 @@
       "role": "福岡市立こども病院 外来クラーク",
       "jobUrl": "https://solasto-career.com/iryo/recruit/fukuoka/fukuokashi/town/fukuokashi-higashiku/fukuoka-childrens-hospital/4010213355-018/",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "location": "福岡市東区香椎照葉（福岡市立こども病院）",
       "area": "東区",
       "companyUrl": "https://www.solasto.co.jp/",
@@ -4052,7 +4052,7 @@
       "role": "営業事務（受発注・販売管理）",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=13010-15522762&screenId=GECA110010",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "location": "福岡市博多区東光（福岡支店）",
       "area": "博多区",
       "companyUrl": "https://www.yamaso-chem.co.jp/",
@@ -4098,7 +4098,7 @@
       "role": "本社所属 総合職（公共施設の管理事務・集計）",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jgshNo=qWlTKLs7lLt4Obdxo2nJtA%3D%3D&kjKbn=1&kjNo=4001076118161&ksNo=&newArrived=&screenId=GECA110020&tatZngy=1",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "location": "福岡市博多区博多駅東（本社）",
       "area": "博多区",
       "companyUrl": "https://www.mikasakk.co.jp/",
@@ -4137,6 +4137,144 @@
       "grade": "B",
       "fitScore": 78,
       "priority": 3
+    },
+    {
+      "company": "博多瓦斯化学有限会社",
+      "role": "一般事務（伝票・データ入力）",
+      "area": "博多区",
+      "location": "福岡市博多区諸岡",
+      "companyUrl": "https://hakata-gas.com/company/",
+      "employment": "正社員",
+      "isNew": true,
+      "dailyHours": 6.75,
+      "weeklyHours": 33.75,
+      "hoursLabel": "9:00〜17:00・休憩75分、実働6時間45分。通常週5日で33時間45分",
+      "pay": "月19.6万〜21.6万円。前年賞与2か月（基本給16万〜18万円）で単純年換算267.2万〜295.2万円。350万円の目安より約55万〜83万円低い",
+      "holidays": 120,
+      "holidaysLabel": "年休120日。日祝ほか、隔週土曜勤務は同じ週に振替。年末年始休暇",
+      "overtime": 0,
+      "overtimeLabel": "ハローワーク同番号転載の時間外労働なし・固定なしを確認",
+      "remote": null,
+      "priorityLabel": "週35時間以内・残業の少なさを重視した比較候補",
+      "commute": "JR笹原駅徒歩1分（募集ページ）。通勤の所要時間は要確認。",
+      "verified": "2026/12/21 マイナビ転職の応募導線（掲載予定2027/1/28）とハローワーク40010-67743861の同番号転載を照合。",
+      "summary": "LPガス関連事業の一般事務。取引データの入力、書類整理、問い合わせ対応を担う。",
+      "tasks": [
+        "データ入力と伝票・書類整理",
+        "社内システムを使った事務",
+        "電話・来客対応"
+      ],
+      "fit": [
+        "無期の正社員で週33時間45分相当",
+        "時間外労働なし、年休120日"
+      ],
+      "concerns": [
+        "年収の目安との差",
+        "隔週土曜出勤と対人対応"
+      ],
+      "checks": [
+        "PC入力、経験不問。応募詳細は個別票を参照",
+        "賞与の算定、試用時は基本給と交通費",
+        "電話・来客対応の割合および土曜振替の取り方"
+      ],
+      "jobUrl": "https://tenshoku.mynavi.jp/jobinfo-489116-4-1-1/",
+      "rank": 29.875,
+      "grade": "B",
+      "fitScore": 79,
+      "priority": 3,
+      "id": "job-0087"
+    },
+    {
+      "company": "株式会社JCM",
+      "role": "EC販売サイト管理運営（売上数値管理）",
+      "area": "博多区",
+      "location": "福岡市博多区博多駅前（福岡営業所）",
+      "companyUrl": "https://jcm55.com/",
+      "employment": "正社員",
+      "isNew": true,
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:00〜18:00・休憩60分、実働8時間。通常週5日で40時間",
+      "pay": "月25万〜30万円、前年賞与1か月。前年水準で325万〜390万円の目安。試用3か月は月20万円、残業代別途",
+      "holidays": 121,
+      "holidaysLabel": "年休121日、土日祝、会社カレンダーによる",
+      "overtime": 0,
+      "overtimeLabel": "公式求人票で時間外労働なし・固定なし",
+      "remote": null,
+      "priorityLabel": "低残業・売上データとEC運用の比較候補",
+      "commute": "博多駅徒歩5分。通勤の所要時間は要確認。",
+      "verified": "2026/12/21 ハローワーク公式40010-67157361のHTML・PDFを照合。紹介期限2027/1/31。",
+      "summary": "ECモールの商品・売上データや運営の改善を担当する。",
+      "tasks": [
+        "ECモールと売上データの運用",
+        "販促・生産管理・商品画像編集",
+        "SNS更新、搬入時の荷物補助"
+      ],
+      "fit": [
+        "時間外労働なし・年休121日",
+        "売上管理、Excelを使う業務"
+      ],
+      "concerns": [
+        "週40時間、試用期間の給与低下",
+        "商品画像編集・対人対応・現場補助の比率"
+      ],
+      "checks": [
+        "Excel四則演算・表の活用と普通免許（AT限定可）",
+        "試用後の提示額・賞与・業務割合",
+        "会社カレンダーと通勤の所要時間"
+      ],
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=kyujinhyoBtn&kjhyoDtiID=&kjhyoKjKbn=1&kjhyoKjNo=4001067157361&kjhyoKsNo=&screenId=GECA110020#page=1",
+      "rank": 27,
+      "grade": "B+",
+      "fitScore": 83,
+      "priority": 2,
+      "id": "job-0088"
+    },
+    {
+      "company": "宇信グリーンエナジー株式会社",
+      "role": "一般事務（データ入力・請求書・業務運用）",
+      "area": "博多区",
+      "location": "福岡市博多区東月隈",
+      "companyUrl": "https://www.yuxinpv.jp/",
+      "employment": "正社員",
+      "isNew": true,
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:00〜18:00・休憩60分、実働8時間。通常週5日で40時間",
+      "pay": "月23万〜25万円。月給のみの年換算276万〜300万円で350万円の目安より50万〜74万円低い。賞与制度あり・前年実績なし",
+      "holidays": 125,
+      "holidaysLabel": "年休125日、土日祝、年末年始・お盆",
+      "overtime": 0,
+      "overtimeLabel": "ハローワーク公式で時間外労働なし・固定なし",
+      "remote": null,
+      "priorityLabel": "年休125日・低残業の比較候補",
+      "commute": "東月隈の事業所。車通勤可・駐車場あり。駐車費、通勤の所要時間は要確認。",
+      "verified": "2026/12/21 ハローワーク公式40010-75122961の条件・2027/2/28紹介期限・オンライン自主応募可を確認。",
+      "summary": "太陽光発電事業の事務で、データ入力、見積・請求書作成と書類管理を担当する。",
+      "tasks": [
+        "データ入力、書類・見積書・請求書の作成",
+        "書類の保管と整理、営業事務",
+        "電話・メール・来客対応、展示会の準備補助"
+      ],
+      "fit": [
+        "時間外労働なし・年休125日",
+        "基本的なWord・Excel操作を使用、専門知識は入社後に習得"
+      ],
+      "concerns": [
+        "週40時間で年換算は目安未満",
+        "少人数拠点での対人対応と業務範囲"
+      ],
+      "checks": [
+        "提示額と初年度の賞与",
+        "展示会・電話対応の頻度",
+        "公共交通・車での通勤時間と駐車条件"
+      ],
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jgshNo=fcmA3p1qxdG1vpv2RVkziA%3D%3D&kjKbn=1&kjNo=4001075122961&ksNo=&newArrived=&screenId=GECA110020&tatZngy=1",
+      "rank": 30,
+      "grade": "B",
+      "fitScore": 77,
+      "priority": 3,
+      "id": "job-0089"
     }
   ]
 }
