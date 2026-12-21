@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "jobs": [
     {
       "id": "job-0001",
@@ -1042,7 +1042,7 @@
       "holidays": 126,
       "holidaysLabel": "年休126日・完全土日祝",
       "overtime": 10,
-      "overtimeLabel": "エンジニア組織 月平均10時間",
+      "overtimeLabel": "エンジニア組織の実残業は月平均約10時間。固定残業15時間分・超過分は別途支給。",
       "remote": false,
       "grade": "A−",
       "fitScore": 87,
@@ -4145,7 +4145,7 @@
       "location": "福岡市博多区諸岡",
       "companyUrl": "https://hakata-gas.com/company/",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 6.75,
       "weeklyHours": 33.75,
       "hoursLabel": "9:00〜17:00・休憩75分、実働6時間45分。通常週5日で33時間45分",
@@ -4191,7 +4191,7 @@
       "location": "福岡市博多区博多駅前（福岡営業所）",
       "companyUrl": "https://jcm55.com/",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 8,
       "weeklyHours": 40,
       "hoursLabel": "9:00〜18:00・休憩60分、実働8時間。通常週5日で40時間",
@@ -4237,7 +4237,7 @@
       "location": "福岡市博多区東月隈",
       "companyUrl": "https://www.yuxinpv.jp/",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 8,
       "weeklyHours": 40,
       "hoursLabel": "9:00〜18:00・休憩60分、実働8時間。通常週5日で40時間",
@@ -4275,6 +4275,54 @@
       "fitScore": 77,
       "priority": 3,
       "id": "job-0089"
+    },
+    {
+      "company": "株式会社すこやか工房",
+      "role": "販売促進企画（売上・施策データの集計分析）",
+      "area": "博多区",
+      "location": "福岡市博多区冷泉町",
+      "companyUrl": "https://corp.sukoyaka.co.jp/",
+      "employment": "正社員",
+      "isNew": true,
+      "dailyHours": 8,
+      "weeklyHours": null,
+      "hoursLabel": "9:30〜18:30または10:00〜19:00・休憩60分、実働8時間。1か月単位の変形制。開始時刻の選択と時短は相談可。時短適用時の週所定は要確認。",
+      "pay": "月20.77万〜31.15万円。賞与前年3か月（公式個別票）。企業採用案内では年300万〜400万円程度。初年度と短時間時の金額は要確認。",
+      "holidays": 120,
+      "holidaysLabel": "年休120日・原則土日祝。会社カレンダーにより年数回の土曜出勤あり。",
+      "overtime": 10,
+      "overtimeLabel": "個別求人票は実残業月平均10時間・固定5時間分。企業採用案内の月平均約1時間との差は対象期間・部署を要確認。",
+      "remote": null,
+      "priorityLabel": "データ集計と販促改善の比較候補",
+      "commute": "公式求人票は地下鉄祇園駅から徒歩5分。通勤の所要時間は要確認。",
+      "verified": "2026/12/22 ハローワーク公式40010-76275361のHTML・PDFと会社公式募集要項を確認。2027/2/28紹介期限、オンライン自主応募可。",
+      "summary": "健康食品の通販事業で、売上や販促施策のデータを集計・分析し、販促の企画と検証を担当する。",
+      "tasks": [
+        "売上予測、施策別の数値集計と効果分析",
+        "販促ツールや広告施策の企画・改善",
+        "広告代理店との調整、媒体調査、イベント企画"
+      ],
+      "fit": [
+        "データ集計と検証結果を企画の改善につなげる仕事",
+        "公式個別票で月平均実残業10時間、年休120日を確認",
+        "基本PC操作が必要。営業・販促・通販の経験は歓迎要件"
+      ],
+      "concerns": [
+        "通常は1日8時間で、土曜出勤が年に数回ある",
+        "広告代理店との調整や撮影・イベントなど社外対応を含む",
+        "残業実績と賞与表記に媒体差"
+      ],
+      "checks": [
+        "短時間正社員での週所定・勤務日数・提示年収",
+        "部署の実残業、繁忙期、休日時のイベント担当",
+        "集計・分析と社外調整の業務比率"
+      ],
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=40010-76275361&screenId=GECA110010",
+      "rank": 30.125,
+      "grade": "B",
+      "fitScore": 77,
+      "priority": 3,
+      "id": "job-0090"
     }
   ]
 }
