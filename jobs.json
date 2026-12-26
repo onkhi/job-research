@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-27",
   "jobs": [
     {
       "id": "job-0001",
@@ -12,7 +12,7 @@
       "dailyHours": 7.67,
       "weeklyHours": 38.33,
       "hoursLabel": "実働7時間40分／週約38時間20分",
-      "pay": "月29.2万円〜・1年目モデル約460万円",
+      "pay": "月29.2万円〜。正社員としての社会人経験が3年以上の場合、初年度モデル約460万円（諸手当により変動）。",
       "holidays": 122,
       "holidaysLabel": "年休122日・基本土日祝",
       "overtime": null,
@@ -22,7 +22,7 @@
       "fitScore": 98,
       "priority": 1,
       "priorityLabel": "最優先",
-      "verified": "2026/12/6 マイナビ個別求人確認。応募受付表示あり、掲載終了予定2027/1/18。",
+      "verified": "2026/12/27 マイナビ個別求人を再確認。応募フォームあり、掲載終了予定2027/1/18、学校行事で土日祝に出勤する場合は振替休日あり。",
       "isNew": false,
       "companyUrl": "https://www.higashifukuoka.ed.jp/",
       "jobUrl": "https://tenshoku.mynavi.jp/jobinfo-349647-3-4-1/",
@@ -45,8 +45,8 @@
       ],
       "checks": [
         "経理・DX寄りの配属希望を伝えられるか",
-        "年収モデルの適用条件",
-        "月1回勤務の振替休日と実際の残業時間"
+        "初年度の個別提示額とモデル年収の適用条件",
+        "学校行事以外の休日出勤の振替と月平均の実残業"
       ]
     },
     {
@@ -598,7 +598,7 @@
       "dailyHours": 7.83,
       "weeklyHours": 39.17,
       "hoursLabel": "9:00〜17:50・実働7時間50分",
-      "pay": "年収350〜500万円・月24〜35万円",
+      "pay": "予定年収350万〜450万円・月24万〜30万円",
       "holidays": 121,
       "holidaysLabel": "年休121日・土日祝",
       "overtime": 10,
@@ -608,7 +608,7 @@
       "fitScore": 90,
       "priority": 1,
       "priorityLabel": "優先応募候補",
-      "verified": "2026/12/8 doda個別求人確認。更新12/1、掲載予定2027/1/27まで、応募導線あり。",
+      "verified": "2026/12/27 doda個別求人再確認。掲載終了予定2027/1/27、月平均実残業10時間程度、予定年収350万〜450万円。",
       "isNew": false,
       "companyUrl": "https://transcosmos.com/ja/",
       "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016302827/",
@@ -4283,7 +4283,7 @@
       "location": "福岡市博多区冷泉町",
       "companyUrl": "https://corp.sukoyaka.co.jp/",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 8,
       "weeklyHours": null,
       "hoursLabel": "9:30〜18:30または10:00〜19:00・休憩60分、実働8時間。1か月単位の変形制。開始時刻の選択と時短は相談可。時短適用時の週所定は要確認。",
@@ -4323,6 +4323,99 @@
       "fitScore": 77,
       "priority": 3,
       "id": "job-0090"
+    },
+    {
+      "company": "九州電気管理協同組合",
+      "role": "一般事務（正社員）",
+      "area": "博多区",
+      "location": "福岡市博多区博多駅南",
+      "companyUrl": "https://kdkk.jp/",
+      "employment": "正社員",
+      "isNew": true,
+      "dailyHours": 7,
+      "weeklyHours": 35,
+      "hoursLabel": "9:00〜17:00・休憩60分。土日祝休、通常週5日で35時間。",
+      "pay": "月16.6万円。前年度賞与3.5か月を含む参考年額257.3万円。目安350万円との差は約92.7万円。初年度は要確認。",
+      "holidays": 127,
+      "holidaysLabel": "年間127日・土日祝、夏季・年末年始。",
+      "overtime": 0,
+      "overtimeLabel": "公式個別票は時間外労働なし・固定残業代なし。ただし事業所PR欄は年度末・年度初めに若干の残業があり得ると記載。",
+      "remote": null,
+      "priorityLabel": "週35時間・残業なしの給与比較候補",
+      "commute": "JR博多駅から徒歩10分。車通勤不可。通勤の総所要時間は要確認。",
+      "verified": "2026/12/27 ハローワーク公式40010-70508961、2027/1/31紹介期限。ハローワーク紹介による応募。",
+      "summary": "電気設備の保安管理を担う協同組合の一般事務。見積書・契約書・請求書作成と電話対応を担当。",
+      "tasks": [
+        "見積書・請求書・契約書作成",
+        "Word・Excelを使う一般事務と電話対応"
+      ],
+      "fit": [
+        "週35時間、年休127日、時間外労働なし",
+        "高卒以上、Word・Excel基本操作。経験不問",
+        "年齢上限44歳（長期勤続によるキャリア形成）。"
+      ],
+      "concerns": [
+        "賞与前年実績込みでも目安より約93万円低い",
+        "営業事務と電話対応を含む"
+      ],
+      "checks": [
+        "初年度賞与の算定と支給額",
+        "電話対応と書類作成の業務比率",
+        "年度末・年度初めの時間外労働の実績"
+      ],
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=40010-70508961&screenId=GECA110010",
+      "rank": 30.25,
+      "grade": "B",
+      "fitScore": 77,
+      "priority": 3,
+      "id": "job-0091"
+    },
+    {
+      "company": "九州総合サービス株式会社",
+      "role": "総合職（社内SE・管理事務等）",
+      "area": "博多区・西区",
+      "location": "福岡市博多区美野島または西区姪浜駅南（管理事務・社内SE）",
+      "companyUrl": "https://www.kyu-sou.co.jp/",
+      "employment": "正社員",
+      "isNew": true,
+      "dailyHours": 7.83,
+      "weeklyHours": 39.17,
+      "hoursLabel": "標準8:40〜17:30、実働7時間50分。通常週5日で39時間10分。職種によってシフトあり。",
+      "pay": "月22.5万円〜＋諸手当、賞与年2回。求人票では入社1年目4.1か月（夏季は金一封）、2年目5.8か月。初年度の提示年収は要確認。",
+      "holidays": 120,
+      "holidaysLabel": "年休120日以上。完全週休2日（土日）、祝日休。",
+      "overtime": 5,
+      "overtimeLabel": "募集票記載の月平均実残業5時間程度。時間外手当あり。配属部署の実績は要確認。",
+      "remote": null,
+      "priorityLabel": "残業が少ない社内IT・管理事務の比較候補",
+      "commute": "美野島の勤務地は美野島三丁目バス停、姪浜駅南の勤務地は地下鉄姪浜駅徒歩3分。勤務地・通勤所要は要確認。",
+      "verified": "2026/12/27 マイナビ個別票と同一転載を確認。マイナビ掲載終了予定は2027/1/21。",
+      "summary": "電力・ガスなどの業務を支える会社の総合職。社内SEではPC設定、社内システム運用、従業員への利用支援を担当。",
+      "tasks": [
+        "PCの初期設定",
+        "社内システムの運用支援と従業員の問い合わせ対応",
+        "総務と連携した事務支援"
+      ],
+      "fit": [
+        "募集平均の実残業月5時間程度、年休120日以上",
+        "業務未経験可。普通自動車免許（AT可）とWord・Excelの基本操作が必要"
+      ],
+      "concerns": [
+        "社内SE専用の採用枠ではなく、管理事務・機械オペレーションも含む",
+        "社内SEと管理事務には美野島・姪浜駅南の2拠点がある"
+      ],
+      "checks": [
+        "応募時に社内SE・博多区配属を希望できる範囲",
+        "担当部署の実残業と繁忙期",
+        "Microsoft 365やPower Automateの利用範囲",
+        "普通自動車免許（AT限定可）の応募条件"
+      ],
+      "jobUrl": "https://tenshoku.mynavi.jp/jobinfo-452378-5-6-1/",
+      "rank": 26.5,
+      "grade": "B+",
+      "fitScore": 83,
+      "priority": 2,
+      "id": "job-0092"
     }
   ]
 }
