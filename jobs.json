@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "jobs": [
     {
       "id": "job-0001",
@@ -4425,7 +4425,7 @@
       "location": "福岡市東区馬出",
       "companyUrl": "https://hgm-japan.com/about/secretariat/",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 7,
       "weeklyHours": 35,
       "hoursLabel": "9:00〜17:00、休憩60分。土日祝休・通常週5日で35時間。",
@@ -4474,7 +4474,7 @@
       "location": "福岡市中央区天神",
       "companyUrl": "https://en-gage.net/fukuson_saiyo1/",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 7,
       "weeklyHours": 35,
       "hoursLabel": "9:00〜17:00・休憩60分、通常週5日で35時間。",
@@ -4521,7 +4521,7 @@
       "location": "福岡市博多区博多駅東",
       "companyUrl": "https://www.cstnet.co.jp/",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 8,
       "weeklyHours": 40,
       "hoursLabel": "8:50〜18:00・休憩70分、通常週5日で40時間。",
@@ -4570,7 +4570,7 @@
       "location": "福岡市東区香椎浜ふ頭",
       "companyUrl": "https://www.hanewfoods.com/group/h-kyusyu/index.php",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 8,
       "weeklyHours": 40,
       "hoursLabel": "8:30〜17:30・休憩60分、週5日換算40時間。",
@@ -4611,6 +4611,57 @@
       "grade": "B",
       "fitScore": 78,
       "priority": 3
+    },
+    {
+      "id": "job-0097",
+      "rank": 25.625,
+      "company": "篠原アソシエイツ株式会社",
+      "role": "社内ヘルプデスク・IT運用担当",
+      "area": "中央区",
+      "location": "福岡市中央区警固2-12-5 篠原CPAビル3F",
+      "employment": "正社員",
+      "dailyHours": 7.75,
+      "weeklyHours": 38.75,
+      "hoursLabel": "8:45〜17:30・休憩60分・実働7時間45分、通常週5日で週38時間45分",
+      "pay": "想定年収300万〜450万円、月給22万〜30万円（固定残業20時間分を含む）",
+      "holidays": 127,
+      "holidaysLabel": "年休127日・土日祝休",
+      "overtime": null,
+      "overtimeLabel": "求人に残業10時間以内、平常時0〜10時間程度の記載。月平均実績・繁忙期は要確認。固定残業20時間とは別。",
+      "remote": "勤続3年以上で会社裁量により在宅勤務可",
+      "companyUrl": "https://shinohara-cpa.com/group/shinohara-associates/",
+      "jobUrl": "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016361766/",
+      "verified": "2026/12/29 doda求人3016361766の掲載予定（2027/2/7まで）と同一募集の転職EX 41518814を照合。月平均実残業と経験要件は要確認。",
+      "summary": "約70名の士業グループを支える社内IT。ヘルプデスク、M365アカウント管理、ベンダー窓口、Power Automate保守と改善提案を担当。",
+      "tasks": [
+        "PC・スマートフォンのトラブル対応",
+        "入退社・異動時のアカウントと権限管理",
+        "M365・ネットワーク運用",
+        "Power Automateフロー保守・IT改善提案",
+        "外部ベンダーとの調整"
+      ],
+      "fit": [
+        "業務改善・Power Automate・M365経験との相性",
+        "実働7時間45分・年休127日",
+        "予定年収300万〜450万円"
+      ],
+      "concerns": [
+        "社内ヘルプデスク経験が必須",
+        "固定残業20時間を含むため実残業の繁忙期確認が必要",
+        "週38時間45分で理想の週30〜35時間を超える",
+        "在宅は勤続3年以上で条件付き"
+      ],
+      "checks": [
+        "実残業の直近実績と繁忙期",
+        "Power Automateの実務利用範囲",
+        "社内問い合わせ件数と対人負荷",
+        "給与内訳と固定残業超過分"
+      ],
+      "grade": "B+",
+      "fitScore": 81,
+      "priority": 2,
+      "priorityLabel": "社内IT・業務改善の比較候補（経験・残業要確認）",
+      "isNew": true
     }
   ]
 }
