@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "jobs": [
     {
       "id": "job-0001",
@@ -3354,7 +3354,7 @@
       "fitScore": 87,
       "priority": 2,
       "priorityLabel": "時短正社員・提示額を確認",
-      "verified": "2026/12/10 ハローワーク公式求人詳細・求人票（40010-70664361）を確認。紹介期限2027/1/31、オンライン自主応募可。",
+      "verified": "2026/12/10 ハローワーク公式求人詳細・求人票（40010-70664361）を確認。紹介期限2027/1/31、オンライン自主応募可。 2026/12/30 同一採用枠とみられるフルタイム版40010-70665661を再確認（短時間版の条件は変更なし）。",
       "isNew": false,
       "companyUrl": "https://www.3s-style.com/",
       "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&fullPart=1&iNFTeikyoRiyoDtiID=&jGSHNo=rTAjfIdfeV7HzOiFq4a2tQ%3D%3D&kJKbn=1&kJNo=4001070664361&kSNo=&newArrived=&screenId=GECA110010&shogaiKbn=0&tatZngy=1",
@@ -4661,7 +4661,56 @@
       "fitScore": 81,
       "priority": 2,
       "priorityLabel": "社内IT・業務改善の比較候補（経験・残業要確認）",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "company": "キャル株式会社（福岡オフィス）",
+      "role": "ヘルプデスク／テクニカルサポート",
+      "area": "博多区",
+      "location": "福岡市博多区博多駅前3-27-22 ガーデン博多駅前ビル3F（プロジェクト先勤務あり）",
+      "employment": "正社員",
+      "dailyHours": 8,
+      "weeklyHours": 40,
+      "hoursLabel": "9:00〜18:00・休憩60分・実働8時間／週40時間",
+      "pay": "月26.2万〜28万円（固定残業20時間分を含む）、賞与年2回・前年度実績5万〜28万円（年1回の場合あり）",
+      "holidays": 125,
+      "holidaysLabel": "年間休日125日",
+      "overtime": 10,
+      "overtimeLabel": "月平均10時間（固定残業20時間とは区別）",
+      "remote": false,
+      "companyUrl": "https://www.cal.co.jp",
+      "jobUrl": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?action=dispDetailBtn&kJKbn=1&kJNo=40010-74023961&screenId=GECA110010",
+      "summary": "無線AP交換、社内問い合わせ対応、トラブル対応、キッティング等を担う博多区のヘルプデスク・テクニカルサポート。",
+      "tasks": [
+        "無線アクセスポイント交換",
+        "社内問い合わせ・トラブル対応",
+        "PCキッティング",
+        "ヘルプデスク・テクニカルサポート"
+      ],
+      "fit": [
+        "実残業月平均10時間、年休125日",
+        "IT未経験可、基本PC操作",
+        "博多駅徒歩5分（事業所）"
+      ],
+      "concerns": [
+        "週40時間で短時間勤務条件に合わない",
+        "実際の配属先・通勤経路は未確定",
+        "固定残業20時間分、特別条項は月80時間・年6回まで。繁忙期の実績を要確認",
+        "賞与変動、月給ベース年314.4万〜336万円"
+      ],
+      "checks": [
+        "配属先と転居・客先勤務の有無",
+        "配属先別の実残業、特別条項発動実績",
+        "給与内訳・賞与・問い合わせ対応の比率"
+      ],
+      "id": "job-0098",
+      "rank": 31.25,
+      "verified": "2026/12/30 ハローワーク公式求人40010-74023961を確認。紹介期限2027/2/28。別職種のRPA開発求人40010-69605761とは異なる募集。",
+      "isNew": true,
+      "grade": "B",
+      "fitScore": 76,
+      "priority": 3,
+      "priorityLabel": "IT未経験可・勤務時間と配属先要確認の比較候補"
     }
   ]
 }
