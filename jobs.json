@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "jobs": [
     {
       "id": "job-0001",
@@ -4719,7 +4719,7 @@
       "location": "福岡市（博多駅東表記、天神駅徒歩6分表記もあり、顧客先配属のため要確認）",
       "companyUrl": "https://opterra.co.jp/",
       "employment": "正社員",
-      "isNew": true,
+      "isNew": false,
       "dailyHours": 8,
       "weeklyHours": 40,
       "hoursLabel": "9:00〜18:00・休憩1時間・実働8時間。平均勤務日数は月19〜20日。",
